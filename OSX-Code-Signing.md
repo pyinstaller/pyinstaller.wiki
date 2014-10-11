@@ -13,7 +13,19 @@
 ## Sign an App Bundle
 1. `codesign` tool requires the signing certificate to be present in the Keychain.
 1. Find out the certificate _Common Name_ that you used for creating the certificate. In my case it was `Code Signing Test`.
-1. Use the following command to sign the .app bundle that pyinstaller created:
+1. Make sure `Info.plist` contais items `CFBundleIdentifier` and `CFBundleName`. These two are essential for _codesign_. They should look like this:
+  ```xml
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.mycompany.osx.signingtest</string>
+    <key>CFBundleName</key>
+    <string>CodeSignTest</string>
+</dict>
+</plist>
+  ```
+
+1. Use your certificate name in the following command to sign the .app bundle that pyinstaller created:
 
 `codesign -s "Code Signing Test" MyAppName.app`
 
