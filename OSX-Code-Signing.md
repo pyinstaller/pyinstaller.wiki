@@ -8,10 +8,37 @@
 1. Use Apple Keychain utility: Open Applications > Utilities > Keychain Access.
 1. From the Keychain Access menu, choose Certificate Assistant > Create a Certificate.
 1. Pick up a unique name for the certificate e.g. `Code Signing Test`
-1. Follow the rest of the wizard. or the Apple [Code Signing Guide](https://developer.apple.com/library/mac/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html)
+1. Follow the rest of the wizard or the Apple [Code Signing Guide](https://developer.apple.com/library/mac/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html).
 
 ## Sign an App Bundle
 1. `codesign` tool requires the signing certificate to be present in the Keychain.
-1. Find out the certificate `Common Name` that you used for creating the certificate. In my case it was `Code Signing Test`
+1. Find out the certificate _Common Name_ that you used for creating the certificate. In my case it was `Code Signing Test`.
 1. Use the following command to sign the .app bundle that pyinstaller created:
-`codesign -s "Code Signing Test`
+
+`codesign -s "Code Signing Test" MyAppName.app`
+
+## Common Issues
+Some common error messages of `codesign` utility and how to solve them.
+
+`code object is not signed at all`
+* Codesign requires by default to have all subcomponents (Frameworks, plugins, etc.) already signed independently. This means that any of your subcomponents are not signed.
+* With option `--deep` you can force codesign to sign even subcomponents.
+* You can find more information at:
+  * https://stackoverflow.com/questions/17263967/codesign-of-dropbox-api-fails-in-xcode-4-6-3-code-object-is-not-signed-at-all
+  * http://furbo.org/2013/10/17/code-signing-and-mavericks/
+
+`User interaction is not allowed.`
+* This basically means that _codesign_ utility is not allowed to access certificates stored in Keychain.
+* Enable access to Keychain:
+  
+  `security unlock-keychain ${HOME}/Library/Keychains/login.keychain`
+* Verifies access to Keychain:
+  
+  `security show-keychain-info ${HOME}/Library/Keychains/login.keychain`
+* If you still get this message even after unlocking Keychain, you probably need to allow codesign to access your certificate:
+  1. Run the Keychain Access GUI
+  1. Right clicking on your private key _Code Signing Test_ and select _Get Info_.
+  1. Selecting the _Access Control_ tab and then select the _Allow all applications to access this item_ radio or the list of _Always allow access by these applications_ list.
+* You can find more information at:
+  * http://www.egeek.me/2013/02/23/jenkins-and-xcode-user-interaction-is-not-allowed/
+  * https://stackoverflow.com/questions/577750/running-xcodebuild-from-a-forked-terminal/
