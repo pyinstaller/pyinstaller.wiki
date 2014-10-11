@@ -62,3 +62,13 @@ security show-keychain-info ${HOME}/Library/Keychains/login.keychain
 * You can find more information at:
   * http://www.egeek.me/2013/02/23/jenkins-and-xcode-user-interaction-is-not-allowed/
   * https://stackoverflow.com/questions/577750/running-xcodebuild-from-a-forked-terminal/
+
+## PyInstaller Fix Implementation
+PyInstaller breaks OSX code signing because it appends python code at the end of the binary. Appending data at the end of executable breaks the Mach-o format structure. `codesign` utility complains with the following messages.
+
+`the __LINKEDIT segment does not cover the end of the file (can't be processed)`
+
+fix __LINKEDIT - File Size (offset + size = exe size on the filesystem), VM Size - same as 'File Size'
+fix LC_SYMTAB - String Table Size - last data in mach-o file (offset + size = exe size on the filesystem) - The data appended to the executable will be part of the 'String Table' (Last data section in Mach-O file).
+
+`file not in an order that can be processed (link edit information does not fill the __LINKEDIT segment)`
