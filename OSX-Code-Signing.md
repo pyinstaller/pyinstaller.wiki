@@ -23,11 +23,13 @@
     <string>CodeSignTest</string>
 </dict>
 </plist>
-  ```
+```
 
 1. Use your certificate name in the following command to sign the .app bundle that pyinstaller created:
 
-`codesign -s "Code Signing Test" MyAppName.app`
+  ```
+codesign -s "Code Signing Test" MyAppName.app
+```
 
 ## Common Issues
 Some common error messages of `codesign` utility and how to solve them.
@@ -43,10 +45,16 @@ Some common error messages of `codesign` utility and how to solve them.
 * This basically means that _codesign_ utility is not allowed to access certificates stored in Keychain.
 * Enable access to Keychain:
   
-  `security unlock-keychain ${HOME}/Library/Keychains/login.keychain`
+  ```bash
+security unlock-keychain ${HOME}/Library/Keychains/login.keychain
+```
+
 * Verifies access to Keychain:
   
-  `security show-keychain-info ${HOME}/Library/Keychains/login.keychain`
+  ```bash
+security show-keychain-info ${HOME}/Library/Keychains/login.keychain
+```
+
 * If you still get this message even after unlocking Keychain, you probably need to allow codesign to access your certificate:
   1. Run the Keychain Access GUI
   1. Right clicking on your private key _Code Signing Test_ and select _Get Info_.
