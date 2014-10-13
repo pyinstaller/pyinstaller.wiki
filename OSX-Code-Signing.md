@@ -72,3 +72,17 @@ fix __LINKEDIT - File Size (offset + size = exe size on the filesystem), VM Size
 fix LC_SYMTAB - String Table Size - last data in mach-o file (offset + size = exe size on the filesystem) - The data appended to the executable will be part of the 'String Table' (Last data section in Mach-O file).
 
 `file not in an order that can be processed (link edit information does not fill the __LINKEDIT segment)`
+
+```python
+from macholib.MachO import MachO
+
+exe_data = MachO('executable')
+# Fat binary cound contain multiple architectures.
+for h in exe_data.headers:
+    # Access Mach-O load commands
+    for c in h.commands:
+        # 'c' is a tupple (command_metadata, segment, [section1, section2])
+        c[0].get_cmd_name()
+    # The 4th (last) 'LC_SEGMENT_64' is the __LINKEDIT segment.
+    linkedit = h.commands[3]
+```
