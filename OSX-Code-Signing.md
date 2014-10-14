@@ -68,10 +68,11 @@ PyInstaller breaks OSX code signing because it appends python code at the end of
 
 `the __LINKEDIT segment does not cover the end of the file (can't be processed)`
 
-fix __LINKEDIT - File Size (offset + size = exe size on the filesystem), VM Size - same as 'File Size'
-fix LC_SYMTAB - String Table Size - last data in mach-o file (offset + size = exe size on the filesystem) - The data appended to the executable will be part of the 'String Table' (Last data section in Mach-O file).
-
 `file not in an order that can be processed (link edit information does not fill the __LINKEDIT segment)`
+
+* Fix __LINKEDIT - File Size (offset + File size == exe size), VM Size- same as 'File Size'
+* Fix LC_SYMTAB - String Table Size - last data in mach-o file (offset + size = exe size on the filesystem) - The data appended to the executable will be part of the 'String Table' (Last data section in Mach-O file).
+* Example of using macholib library.
 
 ```python
 from macholib.MachO import MachO
@@ -85,4 +86,10 @@ for h in exe_data.headers:
         c[0].get_cmd_name()
     # The 4th (last) 'LC_SEGMENT_64' is the __LINKEDIT segment.
     linkedit = h.commands[3]
+
+# Change some header parameters.
+# Write changes back.
+file_object = open(exe_data.filename, 'rb+')
+exe_data.write(file_object)
+file_object.close()
 ```
