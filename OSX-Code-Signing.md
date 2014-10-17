@@ -18,7 +18,7 @@
 <plist version="1.0">
 <dict>
     <key>CFBundleIdentifier</key>
-    <string>com.mycompany.osx.signingtest</string>
+    <string>com.mycompany.department.appname</string>
     <key>CFBundleName</key>
     <string>CodeSignTest</string>
 </dict>
