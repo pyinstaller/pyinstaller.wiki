@@ -1,5 +1,7 @@
 This page describes some details about the migration process and related issues.
 
+* Script that was used for ticket migration: https://github.com/matysek/trac-hub
+
 * It was not possible to preserve the original date or map all users to github. In every migrated ticket you will find items _Original Date_ and _Original Reporter_:
 
   ```
@@ -15,4 +17,9 @@ Original reporter: UsuallyUserName
   * The IDs in commit messages for ID 1-156 won't point to the correct issue.
 
 ## Trac ID Mapping Table
+TODO
+
+## Wholes in ID Range
+Due spam Trac continues some ranges of IDs without issues. For this case were created empty issues on github.
+
 TODO
