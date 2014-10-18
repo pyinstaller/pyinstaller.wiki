@@ -21,14 +21,13 @@ Table with old ticket IDs in Trac and their new ID in github issues.
 
 <table>
 <tr><th>Trac ID</th><th>Github ID</th></tr>
-<tr><td>1-156</td><td></td></tr>
+<tr><td>1-112</td><td>956-1042</td></tr><
+<tr><td>138-156</td><td>1043-1061</td></tr>
 <tr><td>395</td><td>396</td></tr>
 <tr><td>396</td><td>397</td></tr>
 <tr><td>397</td><td>398</td></tr>
-<tr><td>398</td><td>?</td></tr>
-<tr><td>970</td><td></td></tr>
-<tr><td>980</td><td></td></tr>
-<tr><td>1083</td><td></td></tr>
+<tr><td>980</td><td>1062</td></tr>
+<tr><td>1083</td><td>1063</td></tr>
 <tr><td></td><td></td></tr>
 </table>
 
@@ -41,5 +40,6 @@ Due spam Trac continues some ranges of IDs without issues. For this case were cr
 <tr><td>214-219</td></tr>
 <tr><td>243-285</td></tr>
 <tr><td>288-292</td></tr>
+<tr><td>916-955</td></tr>
 <tr><td></td></tr>
 </table>
