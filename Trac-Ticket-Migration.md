@@ -27,7 +27,7 @@ Table with old ticket IDs in Trac and their new ID in github issues.
 <tr><td>396</td><td>397</td></tr>
 <tr><td>397</td><td>398</td></tr>
 <tr><td>980</td><td>1062</td></tr>
-<tr><td>1083</td><td>1063</td></tr>
+<tr><td>1083</td><td>1065</td></tr>
 <tr><td></td><td></td></tr>
 </table>
 
