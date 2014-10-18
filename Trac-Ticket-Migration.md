@@ -17,9 +17,26 @@ Original reporter: UsuallyUserName
   * The IDs in commit messages for ID 1-156 won't point to the correct issue.
 
 ## Trac ID Mapping Table
-TODO
+Table with old ticket IDs in Trac and their new ID in github issues.
+
+<table>
+<tr><th>Trac ID</th><th>Github ID</th></tr>
+<tr><td></td><td></td></tr>
+<tr><td>395</td><td>396</td></tr>
+<tr><td>396</td><td>397</td></tr>
+<tr><td>397</td><td>398</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 ## Wholes in ID Range
 Due spam Trac continues some ranges of IDs without issues. For this case were created empty issues on github.
 
-TODO
+<table>
+<tr><th></th><th></th></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+</table>
