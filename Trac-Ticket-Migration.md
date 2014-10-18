@@ -12,6 +12,7 @@ Original reporter: UsuallyUserName
   * PyInstaller already has **156** pull requests.
   * Only tickets with ID **157+** will be preserved.
   * Tickets with lower IDs will be also migrated but their ID will be different.
+  * The IDs in commit messages for ID 1-156 won't point to the correct issue.
 
 ## Trac ID Mapping Table
 TODO
