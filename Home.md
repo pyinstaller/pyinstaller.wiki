@@ -1,3 +1,8 @@
+## Bug Reports
+**Please have a look at [[If Things Go Wrong|FAQ]] and [[How to Report Bugs]], which will help us a lot on solving the bug.**
+
+Look at the list of [[open bugs|https://github.com/pyinstaller/pyinstaller/issues]] 
+
 ## TODO - sort out format the following
 = Welcome to !PyInstaller official website =
 
