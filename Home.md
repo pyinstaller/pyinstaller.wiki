@@ -1,5 +1,5 @@
 ## Bug Reports
-**Please have a look at [[If Things Go Wrong|FAQ]] and [[How to Report Bugs]], which will help us a lot on solving the bug.**
+**Please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]], which will help us a lot on solving the bug.**
 
 Look at the list of [[open bugs|https://github.com/pyinstaller/pyinstaller/issues]] 
 
