@@ -1,10 +1,8 @@
 ## TODO formatting
 
-= How to Report Bugs =
-
 If you submit enough information about your problem, we will be able to help you quicker.
 
-== Before submitting a report: Make sure it's a bug ==
+## Before submitting a report: Make sure it's a bug
 
  * Start with a clean Installation of the most recent release.
  * Remove the config and cache files by simple deleting the directory
@@ -13,7 +11,7 @@ If you submit enough information about your problem, we will be able to help you
   * on Mac OS X: `~/Library/Application Support/pyinstaller`
  * for !PyInstaller prior to version 1.5 delete `config.dat` and `bincache*` in !PyInstallers installation directory
 
-== Before submitting a report: Make sure everything is packaged ==
+## Before submitting a report: Make sure everything is packaged
 
 If a program get packaged fine, but the resulting application crashes, this most often is caused by missing files in the package. If you get !ImportErrors of `File not found` messages, you can be very sure, this is the case.
 
@@ -45,7 +43,7 @@ If a program get packaged fine, but the resulting application crashes, this most
 
 If the problem still pertains, it looks like a bug :-\
 
-== When submitting a bug: Information we need ==
+## When submitting a bug: Information we need
 
  * What is the exact problem?
    * Does the error occur when bundling the application or when running it?
