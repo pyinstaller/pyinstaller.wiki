@@ -35,6 +35,18 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 <tr><td>pyexpat</td><td>OK</td><td></td></tr>
 <tr><td>PyGame</td><td>OK</td><td></td></tr>
 <tr><td>pygments</td><td>OK</td><td></td></tr>
+<tr><td>PyGTK</td><td>OK</td><td></td></tr>
+<tr><td>pyodbc</td><td>OK</td><td></td></tr>
+<tr><td>PyOpenGL 2.x</td><td>OK</td><td></td></tr>
+<tr><td>PyOpenGL 3.x</td><td>OK</td><td></td></tr>
+<tr><td>PyQt4</td><td>OK</td><td>Full support, including plugins. See [[Recipe PyQt4 API Version]]</td></tr>
+<tr><td>PyQt5</td><td>OK</td><td>Full support, including plugins.</td></tr>
+<tr><td>PyQwt 5</td><td>OK</td><td></td></tr>
+<tr><td>PySerial</td><td>OK</td><td></td></tr>
+<tr><td>[Python for .NET](http://pythonnet.sourceforge.net/)</td><td>OK</td><td>Reported to work correctly with 2.0.</td></tr>
+<tr><td>PySide</td><td>partial</td><td>Qt plugins are not handled.</td></tr>
+<tr><td>pandas</td><td>OK</td><td></td></tr>
+<tr><td>PyWin32</td><td>OK</td><td></td></tr>
 <tr><td></td><td>OK</td><td></td></tr>
 <tr><td></td><td>OK</td><td></td></tr>
 <tr><td></td><td>OK</td><td></td></tr>
@@ -44,16 +56,7 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 
 </table>
 
-|| PyGTK+    || [[span('''OK''', style=background:palegreen)]] || see #14 for how to include themes ||
-|| pyodbc    || [[span('''OK''', style=background:palegreen)]] || ||
-|| PyOpenGL 2.x || [[span('''OK''', style=background:palegreen)]] ||  ||
-|| PyOpenGL 3.x || [[span('''OK''', style=background:palegreen)]] || Works correctly since 3.0 rc1 ||
-|| !PyQt 3   || [[span('''OK''', style=background:palegreen)]] || ||
-|| !PyQt 4   || [[span('''OK''', style=background:palegreen)]] || Full support, including plugins (they are automatically handled by !PyInstaller). Open bug reports: #159, #363, #374, #376. See also wiki:Recipe/PyQtChangeApiVersion. See [http://tech.xster.net/tips/deploy-pyqt-applications-on-mac-os-x-with-pyinstaller/ deploy pyqt app on Mac with pyinstaller]. ||
-|| !PyQwt 5  || [[span('''OK''', style=background:palegreen)]] || Automatically detects the correct numeric library it has been compiled with. ||
-|| !PySerial || [[span('''OK''', style=background:palegreen)]] || ||
-|| [http://pythonnet.sourceforge.net/ Python for .NET] || [[span('''OK''', style=background:palegreen)]] || Reported to work correctly in 2.0. ||
-|| !PySide   || [[span('''OK''', style=background:palegreen)]] || simply follow current reccomendations for PyQt4 and for including images (toolbar icons etc..) be sure to create a qt resource file and generate a .py file from that using pyside-rcc.exe ||
+
 || pandas || [[span('''OK''', style=background:palegreen)]] || ||
 || pytz || '''OK''' || development branch ||
 || pywin32 || '''OK''' || ||
