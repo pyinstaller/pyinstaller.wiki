@@ -9,7 +9,7 @@ We would like to thank Gordon !McMillan who wrote the original Python Installer,
 ## Mailing List
 
  * [PyInstaller Mailing List](http://groups-beta.google.com/group/PyInstaller), also available at [Gmane](http://dir.gmane.org/gmane.comp.python.pyinstalle), [The Mail Archive](http://www.mail-archive.com/pyinstaller@googlegroups.com/) and [Nabble](http://pyinstaller.47505.n6.nabble.com/)
- * To subscribe to the mailing list, send an empty e-mail to mailto:pyinstaller+subscribe@googlegroups.com (you don't need a Google Account nor GMail! It's just a regular mailing list, use any e-mail address you wish)
+ * To subscribe to the mailing list, send an empty e-mail to mailto:pyinstaller+subscribe@googlegroups.com (you don't need a Google account)
 
 ## IRC Channel
 
