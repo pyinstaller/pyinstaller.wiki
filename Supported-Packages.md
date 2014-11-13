@@ -43,28 +43,19 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 <tr><td>PyQt5</td><td>OK</td><td>Full support, including plugins.</td></tr>
 <tr><td>PyQwt 5</td><td>OK</td><td></td></tr>
 <tr><td>PySerial</td><td>OK</td><td></td></tr>
-<tr><td>[Python for .NET](http://pythonnet.sourceforge.net/)</td><td>OK</td><td>Reported to work correctly with 2.0.</td></tr>
+<tr><td><a href="http://pythonnet.sourceforge.net/">Python for .NET</a></td><td>OK</td><td>Reported to work correctly with 2.0.</td></tr>
 <tr><td>PySide</td><td>partial</td><td>Qt plugins are not handled.</td></tr>
 <tr><td>pandas</td><td>OK</td><td></td></tr>
+<tr><td>pytz</td><td>OK</td><td></td></tr>
 <tr><td>PyWin32</td><td>OK</td><td></td></tr>
-<tr><td></td><td>OK</td><td></td></tr>
-<tr><td></td><td>OK</td><td></td></tr>
-<tr><td></td><td>OK</td><td></td></tr>
-<tr><td></td><td>OK</td><td></td></tr>
-<tr><td></td><td>OK</td><td></td></tr>
+<tr><td>pywinauto</td><td>OK</td><td></td></tr>
+<tr><td>pywintypes</td><td>OK</td><td></td></tr>
+<tr><td>SciPy</td><td>OK</td><td></td></tr>
+<tr><td>setuptools</td><td>OK</td><td></td></tr>
+<tr><td>SIP</td><td>OK</td><td></td></tr>
+<tr><td>sphinx</td><td>OK</td><td></td></tr>
+<tr><td>SQLAlchemy</td><td>OK</td><td></td></tr>
+<tr><td>wxPython</td><td>OK</td><td>Remember to use windowed mode to get correct theming.</td></tr>
 <tr><td></td><td>OK</td><td></td></tr>
 
 </table>
-
-
-|| pandas || [[span('''OK''', style=background:palegreen)]] || ||
-|| pytz || '''OK''' || development branch ||
-|| pywin32 || '''OK''' || ||
-|| pywinauto  || [[span('''OK''', style=background:palegreen)]] || ||
-|| pywintypes || [[span('''OK''', style=background:palegreen)]] || ||
-|| SciPy || '''OK''' || development branch ||
-|| setuptools || [[span('''OK''', style=background:palegreen)]] || ||
-|| SIP        || [[span('''OK''', style=background:palegreen)]] || ||
-|| sphinx || '''OK''' || development branch ||
-|| SQLAlchemy || [[span('''OK''', style=background:palegreen)]] || ||
-|| wxPython   || [[span('''OK''', style=background:palegreen)]] || Remember to use windowed mode to get correct theming. ||
