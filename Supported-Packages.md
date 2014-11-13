@@ -10,6 +10,14 @@ As for the packages in the '''Python standard library''' we only list the except
 
 This list is largely incomplete. You are encouraged to try anyway (and then report your results on the [[WikiStart#MailingList|mailing list]] so that we can update this list!). If you find a mistake or want to do some additions, please write to the mailing list. 
 
+<table>
+<tr><th>Name</th><th>Status</th><th>Notes</th></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
+
 || babel     || [[span('''OK''', style=background:palegreen)]] || Fully supported, including "localedata" external data files (automatically handled). ||
 || chardet   || [[span('''OK''', style=background:palegreen)]] || ||
 || ctypes    || [[span('''OK''', style=background:palegreen)]] || Features/CtypesDependencySupport in !PyInstaller 1.4+ ||
