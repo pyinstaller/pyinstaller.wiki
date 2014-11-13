@@ -3,7 +3,9 @@ This list tracks compatibility status of third-party packages with PyInstaller.
 
 **Most packages will work out of the box with PyInstaller.**
 
-Even if they are not listed here. This is especially true for pure Python packages and for packages not requiring additional files. As for the packages in the **Python standard library** we only list the exceptions that don't work correctly; thus, if not listed, it works correctly.
+This is especially true for pure Python packages and for packages not requiring additional files.
+
+As for the packages in the **Python standard library** we only list the exceptions that don't work correctly; thus, if not listed, it works correctly.
 
 This list is largely incomplete. You are encouraged to try anyway. If you find a mistake or want to do some additions, please edit this table or write to [the mailing list](Community#mailing-list).
 
@@ -33,6 +35,10 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 <tr><td>pyexpat</td><td>OK</td><td></td></tr>
 <tr><td>PyGame</td><td>OK</td><td></td></tr>
 <tr><td>pygments</td><td>OK</td><td></td></tr>
+<tr><td></td><td>OK</td><td></td></tr>
+<tr><td></td><td>OK</td><td></td></tr>
+<tr><td></td><td>OK</td><td></td></tr>
+<tr><td></td><td>OK</td><td></td></tr>
 <tr><td></td><td>OK</td><td></td></tr>
 <tr><td></td><td>OK</td><td></td></tr>
 
