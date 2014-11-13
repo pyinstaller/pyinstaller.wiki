@@ -13,35 +13,34 @@ This list is largely incomplete. You are encouraged to try anyway (and then repo
 <table>
 <tr><th>Name</th><th>Status</th><th>Notes</th></tr>
 <tr><td>babel</td><td>OK</td><td>Fully supported, including "localedata" external data files (automatically handled).</td></tr>
-<tr><td>chardet</td><td></td>OK<td></td></tr>
-<tr><td>ctypes</td><td>OK</td><td>Features/CtypesDependencySupport in !PyInstaller 1.4+</td></tr>
-<tr><td>cx_Oracle</td>OK<td></td><td></td></tr>
-<tr><td>Django</td><td>OK</td><td>Preliminar support, see [[Recipe Executable From Django]] for howto</td></tr>
+<tr><td>chardet</td><td>OK</td><td></td></tr>
+<tr><td>ctypes</td><td>OK</td><td>Features/CtypesDependencySupport in PyInstaller 1.4+</td></tr>
+<tr><td>cx_Oracle</td><td>OK</td><td></td></tr>
+<tr><td>Django</td><td>OK</td><td>see [[Recipe Executable From Django]]</td></tr>
 <tr><td>docutils</td><td>OK</td><td></td></tr>
-<tr><td></td><td>OK</td><td></td></tr>
+<tr><td>ElementTree</td><td>OK</td><td></td></tr>
+<tr><td>Filelike</td><td>OK</td><td></td></tr>
+<tr><td>gadfly</td><td>OK</td><td></td></tr>
+<tr><td>Greenlet</td><td>OK</td><td></td></tr>
+<tr><td>idlelib</td><td>OK</td><td></td></tr>
+<tr><td>inspyred</td><td>OK</td><td></td></tr>
+<tr><td>IPython</td><td>OK</td><td></td></tr>
+<tr><td>lxml</td><td>OK</td><td></td></tr>
+<tr><td>Mako</td><td>OK</td><td></td></tr>
+<tr><td>matplotlib</td><td>OK</td><td>Fully supported, including external data files (automatically packaged by PyInstaller).</td></tr>
+<tr><td>numpy</td><td>OK</td><td></td></tr>
+<tr><td>paste</td><td>OK</td><td></td></tr>
+<tr><td>Pillow</td><td>OK</td><td></td></tr>
+<tr><td>psycopg2</td><td>OK</td><td></td></tr>
+<tr><td>pyenchant</td><td>OK</td><td>Windows only</td></tr>
+<tr><td>pyexpat</td><td>OK</td><td></td></tr>
+<tr><td>PyGame</td><td>OK</td><td></td></tr>
+<tr><td>pygments</td><td>OK</td><td></td></tr>
 <tr><td></td><td>OK</td><td></td></tr>
 <tr><td></td><td>OK</td><td></td></tr>
 
 </table>
 
-|| !ElementTree || [[span('''OK''', style=background:palegreen)]] || ||
-|| Filelike  || [[span('''OK''', style=background:palegreen)]] || ||
-|| gadfly    || [[span('''OK''', style=background:palegreen)]] || ||
-|| Greenlet  || [[span('''OK''', style=background:palegreen)]] || ||
-|| idlelib || '''OK''' || development branch ||
-|| inspyred || '''OK''' || development branch ||
-|| IPython || '''OK''' || development branch ||
-|| lxml      || [[span('''OK''', style=background:palegreen)]] || ||
-|| Mako      || [[span('''OK''', style=background:palegreen)]] || ||
-|| Matplotlib || [[span('''OK''', style=background:palegreen)]] || Fully supported, including external data files (automatically packaged by !PyInstaller). ||
-|| numpy     || [[span('''OK''', style=background:palegreen)]] || ||
-|| paste     || [[span('''OK''', style=background:palegreen)]] || ||
-|| PIL       || [[span('''OK''', style=background:palegreen)]] || ||
-|| psycopg2  || [[span('''OK''', style=background:palegreen)]] || ||
-|| pyenchant || [[span('''OK''', style=background:palegreen)]] || Windows only for now. ||
-|| pyexpat   || [[span('''OK''', style=background:palegreen)]] || ||
-|| !PyGame    || '''OK''' || ||
-|| pygments  || [[span('''OK''', style=background:palegreen)]] || ||
 || PyGTK+    || [[span('''OK''', style=background:palegreen)]] || see #14 for how to include themes ||
 || pyodbc    || [[span('''OK''', style=background:palegreen)]] || ||
 || PyOpenGL 2.x || [[span('''OK''', style=background:palegreen)]] ||  ||
