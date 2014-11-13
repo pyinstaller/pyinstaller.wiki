@@ -12,20 +12,18 @@ This list is largely incomplete. You are encouraged to try anyway (and then repo
 
 <table>
 <tr><th>Name</th><th>Status</th><th>Notes</th></tr>
-<tr><td>babel</td><td>OK</td><td></td></tr>
-<tr><td></td><td></td>OK<td></td></tr>
-<tr><td></td><td></td>OK<td></td></tr>
-<tr><td></td><td></td>OK<td></td></tr>
-<tr><td></td><td></td>OK<td></td></tr>
-<tr><td></td><td></td>OK<td></td></tr>
+<tr><td>babel</td><td>OK</td><td>Fully supported, including "localedata" external data files (automatically handled).</td></tr>
+<tr><td>chardet</td><td></td>OK<td></td></tr>
+<tr><td>ctypes</td><td>OK</td><td>Features/CtypesDependencySupport in !PyInstaller 1.4+</td></tr>
+<tr><td>cx_Oracle</td>OK<td></td><td></td></tr>
+<tr><td>Django</td><td>OK</td><td>Preliminar support, see [[Recipe Executable From Django]] for howto</td></tr>
+<tr><td>docutils</td><td>OK</td><td></td></tr>
+<tr><td></td><td>OK</td><td></td></tr>
+<tr><td></td><td>OK</td><td></td></tr>
+<tr><td></td><td>OK</td><td></td></tr>
+
 </table>
 
-|| babel     || [[span('''OK''', style=background:palegreen)]] || Fully supported, including "localedata" external data files (automatically handled). ||
-|| chardet   || [[span('''OK''', style=background:palegreen)]] || ||
-|| ctypes    || [[span('''OK''', style=background:palegreen)]] || Features/CtypesDependencySupport in !PyInstaller 1.4+ ||
-|| cx_Oracle || [[span('''OK''', style=background:palegreen)]] || ||
-|| Django    || [[span('''OK''', style=background:palegreen)]] || Preliminar support, see Recipe/DjangoApplication for howto ||
-|| docutils || '''OK''' || development branch ||
 || !ElementTree || [[span('''OK''', style=background:palegreen)]] || ||
 || Filelike  || [[span('''OK''', style=background:palegreen)]] || ||
 || gadfly    || [[span('''OK''', style=background:palegreen)]] || ||
