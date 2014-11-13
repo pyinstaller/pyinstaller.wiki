@@ -12,10 +12,12 @@ This list is largely incomplete. You are encouraged to try anyway (and then repo
 
 <table>
 <tr><th>Name</th><th>Status</th><th>Notes</th></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>babel</td><td>OK</td><td></td></tr>
+<tr><td></td><td></td>OK<td></td></tr>
+<tr><td></td><td></td>OK<td></td></tr>
+<tr><td></td><td></td>OK<td></td></tr>
+<tr><td></td><td></td>OK<td></td></tr>
+<tr><td></td><td></td>OK<td></td></tr>
 </table>
 
 || babel     || [[span('''OK''', style=background:palegreen)]] || Fully supported, including "localedata" external data files (automatically handled). ||
