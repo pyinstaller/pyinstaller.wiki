@@ -20,17 +20,21 @@ a = Entrypoint('myCoolApp', 'console_scripts', 'myEntryPoint')
 
 For this to work, place the following snippet into your .spec file:
 ```python
-def Entrypoint(dist, group, name, distributions,
+def Entrypoint(dist, group, name, 
                scripts=None, pathex=None, hiddenimports=None,
                hookspath=None, excludes=None, runtime_hooks=None):
     import pkg_resources
 
+    # get toplevel packages of distribution from metadata
     def get_toplevel(dist):
         distribution = pkg_resources.get_distribution(dist)
-        return list(distribution.get_metadata('top_level.txt').split())
+        if distribution.has_metadata('top_level.txt'):
+            return list(distribution.get_metadata('top_level.txt').split())
+        else:
+            return []
 
-    packages = []
-    for distribution in distributions:
+    packages = hiddenimports or []
+    for distribution in hiddenimports:
         packages += get_toplevel(distribution)
 
     scripts = scripts or []
@@ -50,3 +54,6 @@ def Entrypoint(dist, group, name, distributions,
 
     return Analysis([script_path] + scripts, pathex, hiddenimports, hookspath, excludes, runtime_hooks)
 ```
+
+### Note
+This recipe contains possible workaround to [#1086](https://github.com/pyinstaller/pyinstaller/issues/1086)
