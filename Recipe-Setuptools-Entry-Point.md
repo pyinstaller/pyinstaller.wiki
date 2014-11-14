@@ -1,12 +1,12 @@
 ## Packaging from setuptools entry point
 
-setuptools/pkg_resources have a feature called [Automatic Script Creation](http://peak.telecommunity.com/DevCenter/setuptools#automatic-script-creation). If your Python package is using this feature to create console or gui scripts, you will have a hard time packaging this with PyInstaller. The reason for this is that the generated script basically looks like this one:
+setuptools/pkg_resources have a feature called [Automatic Script Creation](https://pythonhosted.org/setuptools/setuptools.html?highlight=creation#automatic-script-creation). If your Python package is using this feature to create console or gui scripts, you will have a hard time packaging this with PyInstaller. The reason for this is that the generated script basically looks like this one:
 
 ```python
 from pkg_resources import load_entry_point
 load_entry_point('myCoolApp==0.4.3', 'console_scripts', 'myEntryPoint')()
 ```
-So it does not import you module, but out-tasks this to `load_entry_point`. PyInstaller can not detect this when passed the script.
+So it does not import your module, but out-tasks this to `load_entry_point`. PyInstaller can not detect this when passed the script.
 
 ### The Recipe
 
@@ -16,9 +16,9 @@ Now instead of running `Analysis()` on your _script_, simply run `Entrypoint()` 
 a = Entrypoint('myCoolApp', 'console_scripts', 'myEntryPoint')
 ```
 
-`Entrypoint()` automatically creates and analysis a script which basically does the same has the one show on the top of this page – but using a syntax, !PyInstaller can analyze.
+`Entrypoint()` automatically creates and analysis a script which basically does the same has the one show on the top of this page – but using a syntax PyInstaller can analyze.
 
-For this to work, put the following snippet into you .spec file:
+For this to work, place the following snippet into your .spec file:
 ```python
 def Entrypoint(dist, group, name, distributions,
                scripts=None, pathex=None, hiddenimports=None,
