@@ -1,13 +1,13 @@
 This page lists code examples for some modules needing special care and some common
 issues. Please have a look at [[Supported Packages]], too.
 
-* [[Recipe PyQt4 API Version]]
 * [[Recipe Collect Data Files]]
 * [[Recipe Executable From Django]]
 * [[Recipe Gtk Application]]
 * [[Recipe Multiprocessing]]
-* [[Recipe Setuptools Entry Point]]
 * [[Recipe OSX Code Signing]]
+* [[Recipe PyQt4 API Version]]
+* [[Recipe Setuptools Entry Point]]
 * [[Recipe Win Code Signing]]
 
 To create a new recipe, create a [new wiki page](_new) with title like `Recipe XYZ` and add a link to the new recipe to this page.
