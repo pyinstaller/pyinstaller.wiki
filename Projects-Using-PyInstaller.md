@@ -1,0 +1,17 @@
+Let us know if PyInstaller works for your project.
+
+* [Banta](http://www.moongate.com.ar/) - Application to help with accounting, point of sale, inventory etc.
+* [Bitmask](https://leap.se/de/docs/client) - desktop client for the services offered by the [LEAP Platform](https://leap.se/de/docs/platform)
+* [CurveExpert](http://www.curveexpert.net/) - A cross-platform solution for curve fitting and data analysis.
+* [GNUmed](http://www.gnumed.org/) - Open source Electronic Medical Record software.
+* [Gourmet Recipe Manager](http://grecipe-manager.sf.net) - A recipe-organizer.
+* [GSDView](http://gsdview.sourceforge.net/) - A viewer for geo-spatial data.
+* [isk-daemon](http://www.imgseek.net/isk-daemon) - Open source database server capable of adding content-based (visual) image searching to any image related website or software.
+* [OpenLP](http://openlp.org/) - Free church presentation software, or lyrics projection software.
+* [pdfposter, pdfbook, pdfjoin](http://pythonhosted.org/pdftools.pdfposter/)
+* [Promethease](http://www.promethease.com) - Tool to build a report based on [SNPedia](http://www.snpedia.com/) and a file of genotypes.
+* [PyCAM](http://pycam.sourceforge.net/) - Toolpath Generator for 3-Axis CNC Machining
+* [PyLANs](https://launchpad.net/pylans) - A peer-2-peer virtual lan (VPN) program.
+* [SOFA](http://www.sofastatistics.com/) - User-friendly, open-source statistics, analysis, and reporting package.
+* [Volatility Framework](https://code.google.com/p/volatility/) - An advanced memory forensics framework.
+* [Woo](https://launchpad.net/woo) - Framework primarily for mechanics granular materials.
