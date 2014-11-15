@@ -7,5 +7,7 @@ issues. Please have a look at [[Supported Packages]], too.
 * [[Recipe Gtk Application]]
 * [[Recipe Multiprocessing]]
 * [[Recipe Setuptools Entry Point]]
+* [[Recipe OSX Code Signing]]
+* [[Recipe Win Code Signing]]
 
 To create a new recipe, create a [new wiki page](_new) with title like `Recipe XYZ` and add a link to the new recipe to this page.
