@@ -1,3 +1,4 @@
+App bundles created by PyInstaller could be code signed on OS X.
 ## Create self-signed certificate for codesign
 1. Use Apple Keychain utility: Open Applications > Utilities > Keychain Access.
 1. From the Keychain Access menu, choose Certificate Assistant > Create a Certificate.
@@ -7,7 +8,7 @@
 ## Sign an App Bundle
 1. `codesign` tool requires the signing certificate to be present in the Keychain.
 1. Find out the certificate _Common Name_ that you used for creating the certificate. In my case it was `Code Signing Test`.
-1. Make sure `Info.plist` contais items `CFBundleIdentifier` and `CFBundleName`. These two are essential for _codesign_. They should look like this:
+1. Make sure `Info.plist` contais items `CFBundleIdentifier` and `CFBundleName`. These two are essential for _codesign_. You could use PyInstaller option `--osx-bundle-identifier` to specify the identifier. By default it is the first script's basename. They should look like this:
   ```xml
 <plist version="1.0">
 <dict>
