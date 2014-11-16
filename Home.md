@@ -2,7 +2,7 @@ PyInstaller is a program that converts (packages) Python programs into stand-alo
 
 The main goal of PyInstaller is to be **compatible with 3rd-party packages out-of-the-box**. This means that with PyInstaller, all the required tricks to make external packages work are already **integrated within PyInstaller itself** so that there is no user intervention required. You'll never be required to look for tricks in wikis and apply custom modification to your files or your setup scripts. As an example, libraries like **PyQt, Django or matplotlib** are supported, without having to handle plugins or external data files manually. Check our compatibility list of [[Supported Packages]] for details.
 
-Feel free to join us in the effort! Please consult our [Milestones](https://github.com/pyinstaller/pyinstaller/milestones) to check our plans. Also usage reports are welcomed: let us know if PyInstaller works for you and how, or what problems you found in using it.
+Feel free to [join us in the effort](../Community). Please consult our [Milestones](https://github.com/pyinstaller/pyinstaller/milestones) to check our plans. Also usage reports are welcomed: let us know if PyInstaller works for you and how, or what problems you found in using it.
 
 Check our list of [[Projects Using PyInstaller]].
 
