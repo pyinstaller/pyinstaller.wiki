@@ -8,6 +8,7 @@ issues. Please have a look at [[Supported Packages]], too.
 * [[Recipe OSX Code Signing]]
 * [[Recipe PyQt4 API Version]]
 * [[Recipe Setuptools Entry Point]]
+* [[Recipe sys.getfilesystemencoding]]
 * [[Recipe Win Code Signing]]
 
 To create a new recipe, create a [new wiki page](_new) with title like `Recipe XYZ` and add a link to the new recipe to this page.
