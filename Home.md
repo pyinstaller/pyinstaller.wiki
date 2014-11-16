@@ -17,4 +17,22 @@ Look at the list of [[open bugs|https://github.com/pyinstaller/pyinstaller/issue
  * Manual for development version: [HTML](http://htmlpreview.github.io/?https://github.com/pyinstaller/pyinstaller/blob/develop/doc/Manual.html), [PDF](https://github.com/pyinstaller/pyinstaller/blob/develop/doc/Manual.pdf?raw=true)
  * See the list of [[Supported Packages]]
  * Read our [[FAQ]] and have a look at the [[Recipes]]
- * If your packed application does not run as expected, please read [[If Things Go Wrong]
+ * If your packed application does not run as expected, please read [[If Things Go Wrong]]
+
+### Downloads
+The latest stable version is [PyInstaller 2.1](https://pypi.python.org/pypi/PyInstaller/2.1). See [Changelog](https://github.com/pyinstaller/pyinstaller/releases/tag/v2.1) for details.
+
+Install latest stable version by issuing the command
+```bash
+pip install pyinstaller
+```
+or download directly from [PyPI page](https://pypi.python.org/pypi/PyInstaller/2.1).
+
+[Older (obsolete) packages](http://sourceforge.net/projects/pyinstaller/files/)
+
+#### Development Version
+<table>
+<tr><th>branch</th><th>Python</th><th>ZIP</th><th>Github Branch</th></tr>
+<tr><td>develop</td><td>2.6 - 2.7</td><td><a href="https://github.com/pyinstaller/pyinstaller/archive/develop.zip">dev.zip</a></td><td><a href="https://github.com/pyinstaller/pyinstaller">https://github.com/pyinstaller/pyinstaller</a></td></tr>
+<tr><td>python3</td><td>3.3 - 3.4</td><td><a href="https://github.com/pyinstaller/pyinstaller/archive/python3.zip">py3.zip</a></td><td><a href="https://github.com/pyinstaller/pyinstaller/tree/python3">https://github.com/pyinstaller/pyinstaller/tree/python3</a></td></tr>
+</table>
