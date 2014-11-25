@@ -15,7 +15,7 @@ it is **critical** to understand this:
     * adapting your application to be frozen (see the manual)
     * If generic parts of your application are effected (e.g. commonly used packages like Tkinter, GTK, QT), adding a runtime-hook will help others users
 
-Prior to solving _"Type 2"_ problems, yo need to ensure there are no _"Type 1"_ problems. You first of all you need to find out which type of problem you are facing. See [Before submitting a report](../How-to-Report-Bugs#before-submitting-a-report) for how to do this.
+Prior to solving _"Type 2"_ problems, you need to ensure there are no _"Type 1"_ problems. You first of all you need to find out which type of problem you are facing. See [Before submitting a report](../How-to-Report-Bugs#before-submitting-a-report) for how to do this.
 
 Please note: If your application is complex, there may be several _"Type 1"_ and several _"Type 2"_ problems.
 
