@@ -10,7 +10,7 @@ Please read the [Python library manual about multiprocessing.freeze_support](htt
 
 ## Multiprocessing code fails when using a --onefile executable on Windows
 
-NB: This problem is specific to Windows, which does not support `spawn()`. I does not occur on other (Posix) platforms like all flavors of Unix and Mac OS X.
+NB: This problem is specific to Windows, which does not support `spawn()`. It does not occur on other (Posix) platforms like all flavors of Unix and Mac OS X.
 
 For using python module _multiprocess_ on Windows, you need to extend your multiprocessing code as shown below. See [this thread](http://groups.google.com/group/pyinstaller/browse_thread/thread/92971b773203af57/0a2ac0a57ba7f3b0?hl=en#0a2ac0a57ba7f3b0) about the background and ticket https://github.com/pyinstaller/pyinstaller/issues/182 for more information.
 
