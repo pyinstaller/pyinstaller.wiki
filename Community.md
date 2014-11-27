@@ -8,7 +8,7 @@ git clone git://github.com/pyinstaller/pyinstaller.git
 
 ### Contributions
 
-We are happy about contributions. [[Howto Contribute]] should provide all information you need.
+We are happy about contributions. [[How to Contribute]] should provide all information you need.
 
 ### Development
 
