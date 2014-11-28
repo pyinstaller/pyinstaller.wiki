@@ -8,21 +8,21 @@ it is **critical** to understand this:
     * fixing a bug in PyInstaller.<br/><br/>
 
     To check if all your files are frozen, use `utils/archive_viewer.py`. See
-    [Make sure everything is packaged](../How-to-Report-Bugs#make-sure-everything-is-packaged) for more information.
+    [Make sure everything is packaged](How-to-Report-Bugs#make-sure-everything-is-packaged) for more information.
 
 2. **You application can not import some module, list modules, find data files, etc.**<br/>This kind of problems has to be solved within our application by:
 
     * adapting your application to be frozen (see the manual)
     * If generic parts of your application are effected (e.g. commonly used packages like Tkinter, GTK, QT), adding a runtime-hook will help others users
 
-Prior to solving _"Type 2"_ problems, you need to ensure there are no _"Type 1"_ problems. You first of all you need to find out which type of problem you are facing. See [Before submitting a report](../How-to-Report-Bugs#before-submitting-a-report) for how to do this.
+Prior to solving _"Type 2"_ problems, you need to ensure there are no _"Type 1"_ problems. You first of all you need to find out which type of problem you are facing. See [Before submitting a report](How-to-Report-Bugs#before-submitting-a-report) for how to do this.
 
 Please note: If your application is complex, there may be several _"Type 1"_ and several _"Type 2"_ problems.
 
 1. **PyInstaller crashes when packaging my program.**<br/> Please try the development version ([zip](https://github.com/pyinstaller/pyinstaller/zipball/develop), [tar.gz](https://github.com/pyinstaller/pyinstaller/tarball/develop)) first. If even this version does not work, it looks like a bug. Please have a look at HowtoReportBugs, which will help us a lot on solving the problem.
 
-2. **I get an `ImportError` when running the packaged version. What should I do?** Please make sure, all modules required by you application are packaged. See [Make sure everything is packaged](../How-to-Report-Bugs#make-sure-everything-is-packaged) for more information.
+2. **I get an `ImportError` when running the packaged version. What should I do?** Please make sure, all modules required by you application are packaged. See [Make sure everything is packaged](How-to-Report-Bugs#make-sure-everything-is-packaged) for more information.
 
-3. **My program crashes when running the packaged version. What should I do?**<br/> Please make sure, all data files required by you application are packaged. See [Make sure everything is packaged](../How-to-Report-Bugs#make-sure-everything-is-packaged)  for more information.
+3. **My program crashes when running the packaged version. What should I do?**<br/> Please make sure, all data files required by you application are packaged. See [Make sure everything is packaged](How-to-Report-Bugs#make-sure-everything-is-packaged)  for more information.
 
 4. **I made it work by implementing a hook. Do you want it?**<br/> Yes, we'll happily integrate any hook which may be of interest for others. Please [open a ticket](https://github.com/pyinstaller/pyinstaller/issues/new) and attach the hook.
