@@ -1,0 +1,55 @@
+This page describes the release process for PyInstaller.
+
+## TODO: This page has still to be rewritten to reflect the new workflow, as described [[Development Workflow]]
+
+### Preparation
+
+1. Discuss plan for next release in mailing list.
+1. Create new milestone.
+1. Assign new tickets to this milestone.
+1. Implement and close all tickets in a specific milestone.
+
+### Release
+
+1. Be sure that the current code configures and compiles.
+1. Recompile binary bootloaders for every supported OS (32bit and 64bit)
+   * _Windows_: Visual Studio 2008 / Mingw-w64 for _python3_ branch
+   * _Linux_: LSB 4.0 (Linux Standard Base)
+   * _Mac OS X_: clang from XCode
+1. Run tests on Win, Linux and Mac (32bit and 64bit) with different python versions.
+1. Update doc/CHANGES.txt file.
+1. Update the manual and man pages. Commit these changes.
+1. Create a branch for release preparation: `git flow release start 2.1`
+1. Remove  `'dev', git.get_repo_revision()` from version in `PyInstaller.__init__.py`. Commit to git, but do not push yet.
+1. Force rebuilding doc/source/_definitions.txt: `make -B -C doc/source/ _definitions.txt`
+1. Build html and pdf manuals with new version: `make -C doc/source/ doc`. Commit to git, but do not push yet.
+1. Optional: Build binaries of some real app with new version
+1. Finish release preparation: `git flow release finish`. This will tags the release. Do not push.
+1. Use the this [helper-script](https://github.com/pyinstaller/deploy) to buid the release-files:
+   1. Clone your local repo to ensure that everything is there and all .git files are removed.
+   1. Build release files (.tgz, .zip, ...).
+1. Test release files.
+1. Upload release files to pypi and sourceforge.
+1. Update wiki, FAQ.
+1. Announce new release on:
+    * [PyInstaller Mailing List](http://groups-beta.google.com/group/PyInstaller)
+    * comp.lang.python, comp.lang.python.announce
+    * [Freshmeat](http://freshmeat.net/projects/pyinstaller)
+    * [PyPi](http://pypi.python.org/pypi/PyInstaller)
+1. Update Github issues with new version number for bug reporting for this new version.
+1. Increment PyInstaller version in `develop`, restore `'dev', git.get_repo_revision()` in version in `PyInstaller.__init__.py` and commit change as "Post-release version bump."
+1. Now push your changes to origin: `git push ; git push --tags`
+1. Merge released state of ''develop'' branch to ''master'' branch.
+```bash
+git checkout master
+  Switched to branch 'master'
+# Use commit message like {{{Finished release 2.1.}}}
+git merge --no-ff develop
+  Merge made by recursive.
+  (Summary of changes)
+# Create a signed tag in git.
+git tag -s v2.1 -m 'PyInstaller 2.1'
+# Push tags back to 'origin' remote location.
+git push --tags
+```
+How a release on github should look like: https://github.com/pyinstaller/pyinstaller/releases/tag/v2.1
