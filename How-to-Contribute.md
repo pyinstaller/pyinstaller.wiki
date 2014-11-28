@@ -7,7 +7,7 @@ and the earlier we will be able to incorporate them :-)
 Some thing to keep in mind:
 * Supported Python version for PyInstaller 2.2 dev is Python 2.6 and 2.7. You code should be compatible with this version. For Python 3.x there is [python3 branch](https://github.com/pyinstaller/pyinstaller/tree/python3).
 * Please follow your commit guidelines at [[Development Commit Messages]].
-* Commit often and in logical chunks, see [[Development#Guidlinesforcommits]].
+* Commit often and in logical chunks, see [Development guidelines for commits](Development#guidelines-for-commits).
 
 If you plan to contribute frequently, just ask for write access to the main git repository. We would be glad to welcome you in the team!
 
