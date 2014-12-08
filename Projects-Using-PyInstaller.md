@@ -14,4 +14,5 @@ Let us know if PyInstaller works for your project.
 * [PyLANs](https://launchpad.net/pylans) - A peer-2-peer virtual lan (VPN) program.
 * [SOFA](http://www.sofastatistics.com/) - User-friendly, open-source statistics, analysis, and reporting package.
 * [Volatility Framework](https://code.google.com/p/volatility/) - An advanced memory forensics framework.
+* [Web Archiving Integration Layer (WAIL)](http://matkelly.com/wail/) ([src](https://github.com/machawk1/wail)) - Cross-platform PC-based personal web archiving suite wrapping Internet Archive's [Wayback](https://github.com/iipc/openwayback) and [Heritrix](https://github.com/internetarchive/heritrix3).
 * [Woo](https://launchpad.net/woo) - Framework primarily for mechanics granular materials.
