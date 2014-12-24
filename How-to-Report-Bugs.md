@@ -12,7 +12,7 @@ If you submit enough information about your problem, we will be able to help you
   * on Mac OS X: `~/Library/Application Support/pyinstaller`
  * for !PyInstaller prior to version 1.5 delete `config.dat` and `bincache*` in !PyInstallers installation directory
 
-### Make sure everything is packaged
+### Make sure everything is packaged correctly
 
 If a program get packaged fine, but the resulting application crashes, this most often is caused by missing files in the package. If you get !ImportErrors of `File not found` messages, you can be very sure, this is the case.
 
