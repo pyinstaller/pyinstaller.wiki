@@ -8,7 +8,7 @@ it is **critical** to understand this:
     * fixing a bug in PyInstaller.<br/><br/>
 
     To check if all your files are frozen, use `utils/archive_viewer.py`. See
-    [Make sure everything is packaged](How-to-Report-Bugs#make-sure-everything-is-packaged) for more information.
+    [Make sure everything is packaged](How-to-Report-Bugs#make-sure-everything-is-packaged-correctly) for more information.
 
 2. **You application can not import some module, list modules, find data files, etc.**<br/>This kind of problems has to be solved within our application by:
 
