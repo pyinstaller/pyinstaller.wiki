@@ -3,6 +3,7 @@ Let us know if PyInstaller works for your project.
 * [Banta](http://www.moongate.com.ar/) - Application to help with accounting, point of sale, inventory etc.
 * [Bitmask](https://leap.se/de/docs/client) - desktop client for the services offered by the [LEAP Platform](https://leap.se/de/docs/platform)
 * [CurveExpert](http://www.curveexpert.net/) - A cross-platform solution for curve fitting and data analysis.
+* [fan](https://github.com/nikola/fan) - A movie compilation and playback app for Windows.
 * [GNUmed](http://www.gnumed.org/) - Open source Electronic Medical Record software.
 * [Gourmet Recipe Manager](http://grecipe-manager.sf.net) - A recipe-organizer.
 * [GSDView](http://gsdview.sourceforge.net/) - A viewer for geo-spatial data.
