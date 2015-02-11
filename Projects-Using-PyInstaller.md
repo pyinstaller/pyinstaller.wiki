@@ -3,6 +3,7 @@ Let us know if PyInstaller works for your project.
 * [Banta](http://www.moongate.com.ar/) - Application to help with accounting, point of sale, inventory etc.
 * [Bitmask](https://leap.se/de/docs/client) - desktop client for the services offered by the [LEAP Platform](https://leap.se/de/docs/platform)
 * [CurveExpert](http://www.curveexpert.net/) - A cross-platform solution for curve fitting and data analysis.
+* [Encompass](https://github.com/mazaclub/encompass) - Lightweight Multicoin, extendable wallet
 * [fan](https://github.com/nikola/fan) - A movie compilation and playback app for Windows.
 * [GNUmed](http://www.gnumed.org/) - Open source Electronic Medical Record software.
 * [Gourmet Recipe Manager](http://grecipe-manager.sf.net) - A recipe-organizer.
@@ -14,6 +15,7 @@ Let us know if PyInstaller works for your project.
 * [Promethease](http://www.promethease.com) - Tool to build a report based on [SNPedia](http://www.snpedia.com/) and a file of genotypes.
 * [PyCAM](http://pycam.sourceforge.net/) - Toolpath Generator for 3-Axis CNC Machining
 * [PyLANs](https://launchpad.net/pylans) - A peer-2-peer virtual lan (VPN) program.
+* [Tate](https://github.com/tate) - Mazacoin lightweight wallet
 * [SOFA](http://www.sofastatistics.com/) - User-friendly, open-source statistics, analysis, and reporting package.
 * [Volatility Framework](https://code.google.com/p/volatility/) - An advanced memory forensics framework.
 * [Web Archiving Integration Layer (WAIL)](http://matkelly.com/wail/) ([src](https://github.com/machawk1/wail)) - Cross-platform PC-based personal web archiving suite wrapping Internet Archive's [Wayback](https://github.com/iipc/openwayback) and [Heritrix](https://github.com/internetarchive/heritrix3).
