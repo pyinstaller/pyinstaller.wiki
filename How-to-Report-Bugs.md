@@ -66,6 +66,8 @@ If the problem still pertains, it looks like a bug :-\
 
  * A minimal example program which shows the error. Ideally this is a one-liner :-)
    * For details how an example should look like see http://sscce.org/.
+   * A very good example is https://gist.github.com/ronen/024cdae9ff2d50488438. This one helped us
+     reproducing and fixing a quite complex problem within approx 1 hour.
 
  * Did you try implementing a hook or run-time-hook (rthook) to solve the problem? If so, please include the hook file.
 
