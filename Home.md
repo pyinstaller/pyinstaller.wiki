@@ -1,4 +1,8 @@
-[**Experimental Python 3 support**](https://github.com/pyinstaller/pyinstaller/tree/python3)
+|News   | |
+|-------|--------------------------|
+[**Experimental Python 3 support**](https://github.com/pyinstaller/pyinstaller/tree/python3) | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
+
+## About ##
 
 PyInstaller is a program that converts (packages) Python programs into stand-alone executables, under Windows, Linux, Mac OS X, Solaris and AIX. Many packages are supported "out of the box". Check our compatibility list of [[Supported Packages]]. For more details about PyInstaller see [About page](About).
 
