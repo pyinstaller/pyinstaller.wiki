@@ -19,7 +19,7 @@ Let's say that your Django project is called `mysite`. If you used the `django-a
 ```
 Use PyInstaller:
 ```bash
-$ pyinstallery --name=mysite myproject_dir/manage.py
+$ pyinstaller --name=mysite myproject_dir/manage.py
 ```
 Notice that I'm using the `--name` option when invoking `pyinstaller` to make sure I end up with a packaged executable called `mysite` (and not `manage`.
 
