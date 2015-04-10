@@ -10,6 +10,7 @@ Let us know if PyInstaller works for your project.
 * [GSDView](http://gsdview.sourceforge.net/) - A viewer for geo-spatial data.
 * [isk-daemon](http://www.imgseek.net/isk-daemon) - Open source database server capable of adding content-based (visual) image searching to any image related website or software.
 * [Kivy](http://kivy.org) - Cross-platform Python Framework for NUI Development.
+* [monitowl-agent](https://github.com/whitehats/monitowl-agent) - [MonitOwl.com](http://monitowl.com) Agent software.
 * [OpenLP](http://openlp.org/) - Free church presentation software, or lyrics projection software.
 * [pdfposter, pdfbook, pdfjoin](http://pythonhosted.org/pdftools.pdfposter/)
 * [Promethease](http://www.promethease.com) - Tool to build a report based on [SNPedia](http://www.snpedia.com/) and a file of genotypes.
