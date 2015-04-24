@@ -56,6 +56,7 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 <tr><td>sphinx</td><td>OK</td><td></td></tr>
 <tr><td>SQLAlchemy</td><td>OK</td><td></td></tr>
 <tr><td>wxPython</td><td>OK</td><td>Remember to use windowed mode to get correct theming.</td></tr>
+<tr><td><a href="https://www.torproject.org/projects/obfsproxy.html.en">obfsproxy</a></td><td>OK</td><td>Works with PyInstaller 2.1+ developmental branch.</td></tr>
 <tr><td></td><td>OK</td><td></td></tr>
 
 </table>
