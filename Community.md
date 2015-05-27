@@ -16,7 +16,7 @@ For information about the _"core"_ development, including tools and processes, p
 
 ### Mailing List
 
- * [PyInstaller Mailing List](http://groups-beta.google.com/group/PyInstaller), also available at [Gmane](http://dir.gmane.org/gmane.comp.python.pyinstalle), [The Mail Archive](http://www.mail-archive.com/pyinstaller@googlegroups.com/) and [Nabble](http://pyinstaller.47505.n6.nabble.com/)
+ * [PyInstaller Mailing List](http://groups-beta.google.com/group/PyInstaller), also available at [Gmane](http://dir.gmane.org/gmane.comp.python.pyinstaller), [The Mail Archive](http://www.mail-archive.com/pyinstaller@googlegroups.com/) and [Nabble](http://pyinstaller.47505.n6.nabble.com/)
  * To subscribe to the mailing list, send an empty e-mail to [pyinstaller+subscribe@googlegroups.com](mailto:pyinstaller+subscribe@googlegroups.com) (you don't need a Google account)
 
 ### IRC Channel
