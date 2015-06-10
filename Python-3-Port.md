@@ -1,0 +1,47 @@
+## Current Priority
+(Priority might change over time.)
+
+**Improve and stabilize test suite.**
+
+## Status
+* separate codebase for Python 2 and Python 3
+* feature parity with Python 2 version
+* test suite broken
+* built-in support for many third-packages not working
+* only some features are working and not on all supported platforms
+
+## Goals
+* single codebase for Python 2 and Python 3
+* support Python 3.3 and later by keeping compatible with Python 2.7 (or even 2.6)
+* full unicode support
+  * unicode module-names
+  * building on non-ascii pathnames
+  * running in non-ascii pathnames
+* port all features from Python 2 version
+* port support for many third-packages
+* stability under Windows, Linux and Mac OS X
+* drop legacy and a lot of platform-specific code
+* long-term readable and maintainable codebase
+* extensive test suite
+* introduce continuous integration process
+* enhancements to the modulegraph package
+* coordinate effort with community needs
+
+
+# Test Suite Todo
+* use [AppVeyor](http://www.appveyor.com/) to run tests on Windows
+  * list of tools available on AppVeyor: http://www.appveyor.com/docs/installed-software
+* use [Travis](http://www.appveyor.com/) to run tests on Linux
+* use [Tox]() to manage virtualenvs and run tests with several python versions
+* use [Nose Framework]() to run tests
+* divide tests into groups
+  * _unit_ - simple unit tests
+  * _freeze_ - Create exe from .py file and run the exe, check exit code of exe
+
+## Questions
+* Is there any Python library for managing subprocesses and stdin/out/err?
+  * Would be useful for _freeze_ tests.
+* What config format for tests to use?
+
+## Resources
+* *http://tomassetti.me/continous-integration-on-linux-and-windows-travis-and-appveyor/*
