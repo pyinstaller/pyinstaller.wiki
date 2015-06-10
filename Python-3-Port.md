@@ -31,8 +31,8 @@
 # Test Suite Todo
 * use [AppVeyor](http://www.appveyor.com/) to run tests on Windows
   * list of tools available on AppVeyor: http://www.appveyor.com/docs/installed-software
-* use [Travis](http://www.appveyor.com/) to run tests on Linux
-* use [Tox]() to manage virtualenvs and run tests with several python versions
+* use [Travis](https://travis-ci.org/) to run tests on Linux
+* use [Tox](https://testrun.org/tox/latest/) to manage virtualenvs and run tests with several python versions
 * use [Nose Framework]() to run tests
 * divide tests into groups
   * _unit_ - simple unit tests
@@ -44,4 +44,12 @@
 * What config format for tests to use?
 
 ## Resources
-* *http://tomassetti.me/continous-integration-on-linux-and-windows-travis-and-appveyor/*
+* **http://tomassetti.me/continous-integration-on-linux-and-windows-travis-and-appveyor/**
+* https://github.com/sympy/sympy/wiki/Using-Tox
+* https://github.com/redis/hiredis-py
+* https://github.com/Mindwerks/worldengine
+* https://pypi.python.org/pypi/tox/2.0.2
+* https://testrun.org/tox/latest/
+* https://nose.readthedocs.org/en/latest/
+* http://www.voidspace.org.uk/python/articles/testing/user-stories.shtml
+* https://github.com/yahoo/redislite
