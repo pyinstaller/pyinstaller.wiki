@@ -4,10 +4,9 @@ Let us know if PyInstaller works for your project.
 * [Bitmask](https://leap.se/de/docs/client) - desktop client for the services offered by the [LEAP Platform](https://leap.se/de/docs/platform)
 * [CurveExpert](http://www.curveexpert.net/) - A cross-platform solution for curve fitting and data analysis.
 * [Encompass](https://github.com/mazaclub/encompass) - Lightweight Multicoin, extendable wallet
-* [fan](https://github.com/nikola/fan) - A movie compilation and playback app for Windows.
 * [GNUmed](http://www.gnumed.org/) - Open source Electronic Medical Record software.
-* [Gourmet Recipe Manager](http://grecipe-manager.sf.net) - A recipe-organizer.
-* [GSDView](http://gsdview.sourceforge.net/) - A viewer for geo-spatial data.
+* [Gourmet Recipe Manager](http://thinkle.github.io/gourmet/) - A recipe-organizer.
+* [GSDView](https://github.com/avalentino/gsdview) - A viewer for geo-spatial data.
 * [isk-daemon](http://www.imgseek.net/isk-daemon) - Open source database server capable of adding content-based (visual) image searching to any image related website or software.
 * [Kivy](http://kivy.org) - Cross-platform Python Framework for NUI Development.
 * [monitowl-agent](https://github.com/whitehats/monitowl-agent) - [MonitOwl.com](http://monitowl.com) Agent software.
