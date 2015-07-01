@@ -8,6 +8,17 @@ Some thing to keep in mind:
 * Supported Python version for PyInstaller 2.2 dev is Python 2.6 and 2.7. You code should be compatible with this version. For Python 3.x there is [python3 branch](https://github.com/pyinstaller/pyinstaller/tree/python3).
 * Please follow your commit guidelines at [[Development Commit Messages]].
 * Commit often and in logical chunks, see [Development guidelines for commits](Development#guidelines-for-commits).
+* Every `.py` file should contain comment header
+```python
+#-----------------------------------------------------------------------------
+# Copyright (c) 2005-2015, PyInstaller Development Team.
+#
+# Distributed under the terms of the GNU General Public License with exception
+# for distributing bootloader.
+#
+# The full license is in the file COPYING.txt, distributed with this software.
+#-----------------------------------------------------------------------------
+```
 
 If you plan to contribute frequently, just ask for write access to the main git repository. We would be glad to welcome you in the team!
 
