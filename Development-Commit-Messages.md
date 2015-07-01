@@ -27,11 +27,11 @@
 
 Please use one of our standard prefixes for the subject:
 
-`Add` or `Add:` for new feature without a bug report
-`Fix` or `Fix:` for small fixes without a bug report 
-`Enh:` for enhancement without a bug report
-`Issue #1234:` Modifications related to a issue. Use "Issue" instead of "Ticket", this saves one character :-)
-`Clean` or `Clean:`  for modifications improving code structure, not changing !PyInstaller functionality
+* `Add` or `Add:` for new feature without a bug report
+* `Fix` or `Fix:` for small fixes without a bug report 
+* `Enh:` for enhancement without a bug report
+* `Issue #1234:` Modifications related to a issue. Use "Issue" instead of "Ticket", this saves one character :-)
+* `Clean` or `Clean:`  for modifications improving code structure, not changing !PyInstaller functionality
 
 ### Please set the correct Author
 
