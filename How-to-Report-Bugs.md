@@ -21,7 +21,7 @@ If a program get packaged fine, but the resulting application crashes, this most
  * **Note:** Try solving the problem in `--onedir` mode. This is much easier since you can easily see what gets collected.
  * **Note:** The tool `pyi-archive_viewer` can be used to look into the packed application (the .exe file) and verify all required modules and data-files are there. You'll have to look into `outPYZ*.pyz`, too. Please see the the manual for [how to use pyi-archive_viewer](http://pythonhosted.org/PyInstaller/#using-pyi-archive-viewer).
 
- * If you do not have any idea about _what_ is missing, try looking at the files and dlls you program is using.
+ * If you do not have any idea about _what_ is missing, try looking at the files and dlls your program is using.
    * On Unix/Linux use `strace -e trace=open` (or `... trace=file`) to see which files are fail reading.
      Mind redirecting stderr into a file (`2>/tmp/trace.log`).
    * On Windows use one of these tools:
