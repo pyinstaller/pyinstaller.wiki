@@ -9,6 +9,8 @@ If you submit enough information about your problem, we will be able to help you
   * on Windows: `%APPDATA%\pyinstaller` (or `~\Application Data\pyinstaller`)
   * on Mac OS X: `~/Library/Application Support/pyinstaller`
  * for PyInstaller prior to version 1.5 delete `config.dat` and `bincache*` in PyInstallers installation directory
+ * Please try latest development version. Even the last PyInstaller release 2.1 is quite a bit outdated. Simply use `pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip` for installing it.
+
 
 ### Make sure everything is packaged correctly
 
@@ -74,6 +76,6 @@ If the problem still pertains, it looks like a bug :-\
  * Please include any other information which you think may by helpful for fixing, while reducing as much a possible.
    Please add logfiles as attachments.
 
- * Please try latest development version and let us know if the bug is already fixed there.
+ * Please try latest development version and let us know if the bug is already fixed there. Simply use `pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip` for installing it.
 
 Thanks a lot!
