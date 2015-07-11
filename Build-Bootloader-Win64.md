@@ -1,3 +1,4 @@
+# TODO: Update it for python3 branch, add mingw instructions or move this tutorial to manual.
 # Building the PyInstaller Bootloaders on Windows x64 with free of charge software
 ## Prerequisites
 
