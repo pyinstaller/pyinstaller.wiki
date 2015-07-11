@@ -27,6 +27,22 @@
 * enhancements to the modulegraph package
 * coordinate effort with community needs
 
+# Python 2 compatibility
+With Python 3 we would like to still support Python 2.7. The main obstacle is the bootloader:
+* At the moment one bootloader works with all supported Python 3 dll.
+* The goal is to have one bootloader that will work with Python 2 and Python 3 dlls.
+* The bootloader uses the Python C api to bootstrap the Python interpreter.
+  * https://docs.python.org/3/c-api/init.html
+  * https://docs.python.org/2/c-api/init.html
+* The C api in Python 3 is fully unicode.
+* Python 3 uses in C api calls type `wchar_t*` instead of `char*` for example:
+```
+// Python 2
+void Py_SetPythonHome(char *home)
+// Python 3
+void Py_SetPythonHome(wchar_t *home)
+```
+* The main issue in Python 2 and 3 support is thus to detect Python version at run-time and choose the appropriate C api function for the detected Python version - either with char or wchar_t type.
 
 # Test Suite Todo
 * use [AppVeyor](http://www.appveyor.com/) to run tests on Windows
