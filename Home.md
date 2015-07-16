@@ -18,7 +18,7 @@ Look at the list of [[open bugs|https://github.com/pyinstaller/pyinstaller/issue
 ### Documentation
 
  * Manual for stable release 2.1: [HTML](http://pythonhosted.org/PyInstaller/), [PDF](http://sourceforge.net/projects/pyinstaller/files/2.1/Manual.pdf/download)
- * Manual for development version: [HTML](http://htmlpreview.github.io/?https://github.com/pyinstaller/pyinstaller/blob/develop/doc/Manual.html), [PDF](https://github.com/pyinstaller/pyinstaller/blob/develop/doc/Manual.pdf?raw=true)
+ * Manual for development version: [HTML](http://htmlpreview.github.io/?https://github.com/pyinstaller/pyinstaller/blob/python3/doc/Manual.html), [PDF](https://github.com/pyinstaller/pyinstaller/blob/python3/doc/Manual.pdf?raw=true)
  * See the list of [[Supported Packages]]
  * Read our [[FAQ]] and have a look at the [[Recipes]]
  * If your packed application does not run as expected, please read [[If Things Go Wrong]]
