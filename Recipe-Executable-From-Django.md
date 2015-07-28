@@ -1,4 +1,4 @@
-Since PyInstaller 2.1, you can build an executable from a project using Django 1.4. PyInstaller will take care of a _lot_ of magic needed to correctly build Django applications. For instance, it will parse all your files and find all the dotted-names strings that refers to module names (eg: within `settings.py` and make sure that all those modules are packaged.
+Since PyInstaller 2.1, you can build an executable from a project using Django 1.4. PyInstaller will take care of a _lot_ of magic needed to correctly build Django applications. For instance, it will parse all your files and find all the dotted-names strings that refers to module names (eg: within `settings.py`) and make sure that all those modules are packaged.
 
 You should be able to run PyInstaller over the `manage.py` script directly.
 
