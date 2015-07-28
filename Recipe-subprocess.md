@@ -19,12 +19,17 @@ if getattr(sys, 'frozen', False):
 else:
     isFrozen = False
 
-# Create a set of arguments which make a ``subprocess.popen`` (and
+# Create a set of arguments which make a ``subprocess.Popen`` (and
 # variants) call work with or without Pyinstaller, ``--noconsole`` or
 # not, on Windows and Linux. Typical use::
 #
 #   subprocess.call(['program_to_run', 'arg_1'], **subprocess_args())
-def subprocess_args():
+#
+# When calling ``check_output``::
+#
+#   subprocess.check_output(['program_to_run', 'arg_1'],
+#                           **subprocess_args(False))
+def subprocess_args(include_stdout=True):
     if hasattr(subprocess, 'STARTUPINFO'):  # windows only
         # On Windows, subprocess calls will pop up a command window by default
         # when run from Pyinstaller with the ``--noconsole`` option. Avoid this
@@ -39,19 +44,35 @@ def subprocess_args():
         if isFrozen and sys.platform.startswith('linux'):
             # Optional: prepend the path to the frozen executable, if other
             # utilities in a multipackage Pyinstaller bundle are there.
-            env = {'PATH': os.path.dirname(sys.executable) + ':' + os.environ['PATH']}
+            env = {'PATH': os.path.dirname(sys.executable) + ':' +
+                   os.environ['PATH']}
         else:
             env = None
 
+    # ``subprocess.check_output`` doesn't allow specifying ``stdout``::
+    #
+    #   Traceback (most recent call last):
+    #     File "test_subprocess.py", line 58, in <module>
+    #       **subprocess_args(stdout=None))
+    #     File "C:\Python27\lib\subprocess.py", line 567, in check_output
+    #       raise ValueError('stdout argument not allowed, it will be overridden.')
+    #   ValueError: stdout argument not allowed, it will be overridden.
+    #
+    # So, add it only if it's needed.
+    if include_stdout:
+        ret = {'stdout:': subprocess.PIPE}
+    else:
+        ret = {}
+
     # On Windows, running this from the binary produced by Pyinstaller
     # with the ``--noconsole`` option requires redirecting everything
-    # (stdin, stdout, stderr) to avoid a OSError exception
+    # (stdin, stdout, stderr) to avoid an OSError exception
     # "[Error 6] the handle is invalid."
-    return {'stdin': subprocess.PIPE,
-            'stderr': subprocess.PIPE,
-            'stdout': subprocess.PIPE,
-            'startupinfo': si,
-            'env': env }
+    ret.update({'stdin': subprocess.PIPE,
+                'stderr': subprocess.PIPE,
+                'startupinfo': si,
+                'env': env })
+    return ret
 
 # A simple test routine. Compare this output when run by Python, Pyinstaller,
 # and Pyinstaller ``--noconsole``.
@@ -60,9 +81,9 @@ if __name__ == '__main__':
     # option when running with ``--noconsole``.
     with open('out.txt', 'w') as f:
         try:
-            p = subprocess.Popen(['python', '--help'],  **subprocess_args())
-            stdout, stderr = p.communicate()
-            f.write(stdout + stderr)
+            txt = subprocess.check_output(['python', '--help'],
+                                          **subprocess_args(False))
+            f.write(txt)
         except OSError as e:
             f.write('Failed: ' + str(e))
 ```
