@@ -93,3 +93,4 @@ void Py_SetPythonHome(wchar_t *home)
 * https://nose.readthedocs.org/en/latest/
 * http://www.voidspace.org.uk/python/articles/testing/user-stories.shtml
 * https://github.com/yahoo/redislite
+* https://packaging.python.org/en/latest/index.html
