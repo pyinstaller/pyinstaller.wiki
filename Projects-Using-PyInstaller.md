@@ -6,6 +6,7 @@ Let us know if PyInstaller works for your project.
 * [Encompass](https://github.com/mazaclub/encompass) - Lightweight Multicoin, extendable wallet
 * [GNUmed](http://www.gnumed.org/) - Open source Electronic Medical Record software.
 * [Gourmet Recipe Manager](http://thinkle.github.io/gourmet/) - A recipe-organizer.
+* [GRR Rapid Response](https://github.com/google/grr) - An incident response framework focused on remote live forensics.
 * [GSDView](https://github.com/avalentino/gsdview) - A viewer for geo-spatial data.
 * [isk-daemon](http://www.imgseek.net/isk-daemon) - Open source database server capable of adding content-based (visual) image searching to any image related website or software.
 * [Kivy](http://kivy.org) - Cross-platform Python Framework for NUI Development.
