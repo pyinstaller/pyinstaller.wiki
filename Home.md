@@ -38,5 +38,5 @@ or download directly from [PyPI page](https://pypi.python.org/pypi/PyInstaller/2
 <table>
 <tr><th>branch</th><th>Python</th><th>ZIP</th><th>Github Branch</th></tr>
 <tr><td>develop</td><td>2.6 - 2.7</td><td><a href="https://github.com/pyinstaller/pyinstaller/archive/develop.zip">dev.zip</a></td><td><a href="https://github.com/pyinstaller/pyinstaller">https://github.com/pyinstaller/pyinstaller</a></td></tr>
-<tr><td>python3</td><td>3.3 - 3.4</td><td><a href="https://github.com/pyinstaller/pyinstaller/archive/python3.zip">py3.zip</a></td><td><a href="https://github.com/pyinstaller/pyinstaller/tree/python3">https://github.com/pyinstaller/pyinstaller/tree/python3</a></td></tr>
+<tr><td>python3</td><td>2.7, 3.3 - 3.4</td><td><a href="https://github.com/pyinstaller/pyinstaller/archive/python3.zip">py3.zip</a></td><td><a href="https://github.com/pyinstaller/pyinstaller/tree/python3">https://github.com/pyinstaller/pyinstaller/tree/python3</a></td></tr>
 </table>
