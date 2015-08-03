@@ -78,4 +78,14 @@ If the problem still pertains, it looks like a bug :-\
 
  * Please try latest development version and let us know if the bug is already fixed there. Simply use `pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip` for installing it.
 
+* Please try to trace your program (attach the trace.txt file), using the following
+
+```
+> sxstrace trace -logfile:trace.log
+> (run your program here)
+> (press ENTER to stop tracing)
+> sxstrace parse -logfile:trace.log -outfile:trace.txt
+> start trace.txt
+``` 
+
 Thanks a lot!
