@@ -78,7 +78,14 @@ If the problem still pertains, it looks like a bug :-\
 
  * Please try latest development version and let us know if the bug is already fixed there. Simply use `pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip` for installing it.
 
-* Please try to trace your program (attach the trace.txt file), using the following
+### Errors specific to Windows
+
+Errors that mention any of the following will indicate a problem with the bundling of Windows Side-by-side Assemblies with your built application:
+
+* Side-by-side configuration is incorrect
+* Error code 14001
+
+To get more information about Windows Side-by-Side errors, please run the following commands in the Windows command shell and include the resulting trace.txt with your error report:
 
 ```
 > sxstrace trace -logfile:trace.log
@@ -86,6 +93,9 @@ If the problem still pertains, it looks like a bug :-\
 > (press ENTER to stop tracing)
 > sxstrace parse -logfile:trace.log -outfile:trace.txt
 > start trace.txt
-``` 
+```
+
+Additional information about Side-by-side errors will be available in the *Event Viewer*, under the log *Application*, with the labels *Error* and *SideBySide*. Also include the information from the log entry if possible.
+
 
 Thanks a lot!
