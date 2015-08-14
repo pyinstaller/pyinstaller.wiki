@@ -27,8 +27,6 @@ class _Popen(multiprocessing.forking.Popen):
         if hasattr(sys, 'frozen'):
             # We have to set original _MEIPASS2 value from sys._MEIPASS
             # to get --onefile mode working.
-            # Last character is stripped in C-loader. We have to add
-            # '/' or '\\' at the end.
             os.putenv('_MEIPASS2', sys._MEIPASS)
         try:
             super(_Popen, self).__init__(*args, **kw)
