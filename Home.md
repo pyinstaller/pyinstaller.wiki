@@ -1,6 +1,8 @@
 |News   | |
 |-------|--------------------------|
-[**Experimental Python 3 support**](https://github.com/pyinstaller/pyinstaller/tree/python3) | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
+[**Python 3 support almost working**](https://github.com/pyinstaller/pyinstaller/tree/python3) | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
+||Pull requests accepted only for [python3 branch](https://github.com/pyinstaller/pyinstaller/tree/python3).|
+||Please for now test only `python3` branch even with Python 2.7
 
 ## About ##
 
