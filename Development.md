@@ -57,10 +57,11 @@ More information to come here.
  * [pythonz: a Python installation manager](https://github.com/saghul/pythonz/)
 
 ####Python Distributions
-* [Portable Python](http://www.portablepython.com/)
 * [ActivePython](http://www.activestate.com/activepython)
-* [Enthought Canopy](https://store.enthought.com/)
 * [Anaconda](http://continuum.io/)
+* [Enthought Canopy](https://store.enthought.com/)
+* [Python(x,y)](https://python-xy.github.io/)the scientific Python distribution
+* [WinPython](https://winpython.github.io/)
 
 ---
 
