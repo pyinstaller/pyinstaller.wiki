@@ -6,6 +6,11 @@ Frequently asked questions.
     1. **Can I package Windows binaries while running under Linux?**<br/> No, this is not supported. Please use [Wine](http://www.winehq.org/) for this, PyInstaller runs fine in Wine. You may also want to have a look at [this thread in the mailinglist](http://groups.google.com/group/pyinstaller/browse_thread/thread/bdeab706503f067b/b87dd487528a5962). In version 1.4 we had build in some support for this, but it showed to work only half. It would require some Windows system on another partition and would only work for pure Python programs. As soon as you want a decent GUI (gtk, qt, wx), you would need to install Windows libraries anyhow. So it's _much_ easier to just use Wine.
     1. **Can I package OS X binaries while running under Linux?**<br/> This is currently not possible at all. Sorry! If you want to help out, you are very welcome.
 1. **Does PyInstaller build a real installer like NSIS or InstallShield?**<br/> No, despite its name (which has more to do with its historical roots), PyInstaller is used to transform a Python program into a native executable form which does not require existing Python installations to run. Building an installer program is totally outside the scope of PyInstaller.
+1. **What file sizes can I expect for packaged binaries?**<br/>Here are a few examples for Windows apps built with onefile:  
+`Python 2.7`, "hello world" app: 3.3MB  
+`Python 3.4`, "hello world" app: 4.9MB  
+`Python 2.7`, medium sized app using `PySide`, `numpy`, `PyOpenGL`, and others: 27.4MB  
+`onefile` apps are pretty slim, since they can compress the python libraries. `onedir` apps can be 50-100% larger.  
 
 ### License
 
