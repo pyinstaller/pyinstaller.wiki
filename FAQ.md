@@ -10,7 +10,8 @@ Frequently asked questions.
 `Python 2.7`, "hello world" app: 3.3MB  
 `Python 3.4`, "hello world" app: 4.9MB  
 `Python 2.7`, medium sized app using `PySide`, `numpy`, `PyOpenGL`, and others: 27.4MB  
-`onefile` apps are pretty slim, since they can compress the python libraries. `onedir` apps can be 50-100% larger.  
+`onefile` apps are pretty slim, since they can compress the python libraries. `onedir` apps can be 50-100% larger. 
+Many Python packages conditionally import some other packages. So to achieve slim apps it is recommended create a `virtualenv` with only dependencies required by your app.
 
 ### License
 
