@@ -62,6 +62,7 @@ More information to come here.
 * [Enthought Canopy](https://store.enthought.com/)
 * [Python(x,y)](https://python-xy.github.io/)the scientific Python distribution
 * [WinPython](https://winpython.github.io/)
+* [Pyzo](http://www.pyzo.org/)
 
 ---
 
