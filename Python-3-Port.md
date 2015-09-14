@@ -5,7 +5,7 @@
 
 ## Status
 * single codebase for Python 2 and Python 3
-* support Python 3.3 and later by keeping compatible with Python 2.7 (or even 2.6)
+* support Python 3.3 and later by keeping compatible with Python 2.7
 * unicode support
   * unicode module-names (python 3 only)
   * running in non-ascii pathnames
@@ -28,18 +28,12 @@
 * coordinate effort with community needs
 
 # Test Suite Todo
-* use [AppVeyor](http://www.appveyor.com/) to run tests on Windows
-  * list of tools available on AppVeyor: http://www.appveyor.com/docs/installed-software
-* use [Travis](https://travis-ci.org/) to run tests on Linux
 * use [Tox](https://testrun.org/tox/latest/) to manage virtualenvs and run tests with several python versions
 * use [Nose Framework]() to run tests. - links
   * https://github.com/nose-devs/nose2/wiki/Plugins
   * https://github.com/nose-devs/nose2
   * https://nose2.readthedocs.org/en/latest/plugins/outcomes.html
   * https://nose2.readthedocs.org/en/latest/such_dsl.html
-* divide tests into groups
-  * _unit_ - simple unit tests
-  * _functional_ - Create exe from .py file and run the exe, check exit code of exe
 * try behavior-driven tramework [Behave](https://pythonhosted.org/behave/index.html) - https://en.wikipedia.org/wiki/Behavior-driven_development
 * examples of test organization:
   * https://github.com/thedrow/nose2-testsuite
