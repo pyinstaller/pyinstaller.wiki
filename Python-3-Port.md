@@ -18,7 +18,6 @@
 ## Goals
 * unicode support
   * building on non-ascii pathnames
-
 * port all features from Python 2 version
 * port support for many third-packages
 * stability under Windows, Linux and Mac OS X
