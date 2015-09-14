@@ -1,48 +1,32 @@
 ## Current Priority
 (Priority might change over time.)
 
-**Improve and stabilize test suite.**
+**Fix [remaining issues](https://github.com/pyinstaller/pyinstaller/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22PyInstaller+3.0%22) for PyInstaller 3.0 release.**
 
 ## Status
-* separate codebase for Python 2 and Python 3
-* feature parity with Python 2 version
-* test suite broken
-* built-in support for many third-packages not working
-* only some features are working and not on all supported platforms
-
-## Goals
 * single codebase for Python 2 and Python 3
 * support Python 3.3 and later by keeping compatible with Python 2.7 (or even 2.6)
-* full unicode support
-  * unicode module-names
-  * building on non-ascii pathnames
+* unicode support
+  * unicode module-names (python 3 only)
   * running in non-ascii pathnames
+* feature parity with Python 2 version
+* test suite mostly working
+* built-in support for some third-packages not working
+* only some features are working and not on all supported platforms
+* continuous integration provided by Travis-CI and AppVeyor 
+
+## Goals
+* unicode support
+  * building on non-ascii pathnames
+
 * port all features from Python 2 version
 * port support for many third-packages
 * stability under Windows, Linux and Mac OS X
 * drop legacy and a lot of platform-specific code
 * long-term readable and maintainable codebase
 * extensive test suite
-* introduce continuous integration process
 * enhancements to the modulegraph package
 * coordinate effort with community needs
-
-# Python 2 compatibility
-With Python 3 we would like to still support Python 2.7. The main obstacle is the bootloader:
-* At the moment one bootloader works with all supported Python 3 dll.
-* The goal is to have one bootloader that will work with Python 2 and Python 3 dlls.
-* The bootloader uses the Python C api to bootstrap the Python interpreter.
-  * https://docs.python.org/3/c-api/init.html
-  * https://docs.python.org/2/c-api/init.html
-* The C api in Python 3 is fully unicode.
-* Python 3 uses in C api calls type `wchar_t*` instead of `char*` for example:
-```
-// Python 2
-void Py_SetPythonHome(char *home)
-// Python 3
-void Py_SetPythonHome(wchar_t *home)
-```
-* The main issue in Python 2 and 3 support is thus to detect Python version at run-time and choose the appropriate C api function for the detected Python version - either with char or wchar_t type.
 
 # Test Suite Todo
 * use [AppVeyor](http://www.appveyor.com/) to run tests on Windows
