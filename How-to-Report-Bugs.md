@@ -76,7 +76,7 @@ If the problem still pertains, it looks like a bug :-\
  * Please include any other information which you think may by helpful for fixing, while reducing as much a possible.
    Please add logfiles as attachments.
 
- * Please try latest development version and let us know if the bug is already fixed there. Simply use `pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip` for installing it.
+ * Please try latest development version and let us know if the bug is already fixed there. Simply use `pip install --pre pyinstaller` to install the prerelease version, or `pip install https://github.com/pyinstaller/pyinstaller/archive/python3.zip` to install the latest git version.
 
 ### Errors specific to Windows
 
