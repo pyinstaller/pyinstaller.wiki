@@ -45,7 +45,7 @@ If a program get packaged fine, but the resulting application crashes, this most
    * In `build/pyi.*/YourProject/warn*.txt` you'll find the warnings, esp. missing modules. If the module is listed here, try to solve the warning.
    * Is it a _hidden import_? Then try a writing hook. Please see the manual for more information about [_hidden imports_](http://pythonhosted.org/PyInstaller/#listing-hidden-imports) and [_hooks_](http://pythonhosted.org/PyInstaller/#using-hook-files). Please submit the hook it may be of interest for others, too.
 
- * Repackage you application in verbose/debug mode. For this, pass the option `--debug` to `pyi-makespec` resp. `pyinstaller` or use `EXE(..., debug=1, ...)` in your .spec file.
+ * Repackage you application in verbose/debug mode. For this, pass the option `--debug` to `pyi-makespec` or `pyinstaller` or use `EXE(..., debug=1, ...)` in your .spec file.
 
 If the problem still pertains, it looks like a bug :-\
 
