@@ -9,7 +9,7 @@ If you submit enough information about your problem, we will be able to help you
   * on Windows: `%APPDATA%\pyinstaller` (or `~\Application Data\pyinstaller`)
   * on Mac OS X: `~/Library/Application Support/pyinstaller`
  * for PyInstaller prior to version 1.5 delete `config.dat` and `bincache*` in PyInstallers installation directory
- * Please try latest development version. Even the last PyInstaller release 2.1 is quite a bit outdated. Simply use `pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip` for installing it.
+ * Please try latest development version. Even the last PyInstaller release 2.1 is quite a bit outdated. Simply use `pip install --pre pyinstaller` to install the prerelease version, or `pip install https://github.com/pyinstaller/pyinstaller/archive/python3.zip` to install the latest git version.
 
 
 ### Make sure everything is packaged correctly
