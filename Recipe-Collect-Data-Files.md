@@ -1,4 +1,4 @@
-Put the following snippet into you .spec file:
+Put the following snippet into your .spec file:
 ```python
 def Datafiles(*filenames, **kw):
     import os
@@ -21,7 +21,7 @@ Now collect your datafiles ...
 docfiles = Datafiles('LICENSE-GPLv3.txt', 'doc/pdfposter.html')
 dbfile = Datafiles('db/countries.db', strip_path=False) # keep the path of this file
 ```
-... and add the collected file to the `COLLECT()`
+... and add the collected files to the `COLLECT()` call: 
 ```python
 coll = COLLECT(exe,
                a.binaries,
