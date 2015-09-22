@@ -33,9 +33,13 @@ Many Python packages conditionally import some other packages. So to achieve sli
    * [myppy](https://github.com/cloudmatrix/myppy)
    * _Linux in Linux_ like [Gentoo Prefix](http://www.gentoo.org/proj/en/gentoo-alt/prefix/)
    * Other Python distributions like [ActiveState](http://www.activestate.com/activepython/), [Enthought Canopy](https://enthought.com/products/canopy/) or [Anaconda](https://store.continuum.io/cshop/anaconda/).
+   * [pyenv](https://github.com/yyuu/pyenv)
+     * you would need to specify `PYTHON_CONFIGURE_OPTS="--enable-shared"` when building a Python version for PyInstaller
 1. **How to set up manageable Python environment on Mac OS X?**<br/> Mac OS X does not have any package management system like it is in many Linux distributions. To manually compile all libraries you need for application is a pain. To ease this process you could try any of the following package management system for Mac OS X:
    * [MacPorts](https://www.macports.org/)
    * [Homebrew](http://mxcl.github.com/homebrew/)
+   * [pyenv] (https://github.com/yyuu/pyenv)
+     * you would need to specify `PYTHON_CONFIGURE_OPTS="--enable-shared"` when building a Python version for PyInstaller
 1. **Created binary does not work on Mac OS X and I get message like**<br/>`This program needs access to the screen. Please run with 'pythonw', not 'python', and only when you are logged in on the main display of your Mac.`<br/>This happens when you develop a GUI application for Mac. For GUI applications you need to use the precompiled bootloader linked with graphical Mac OS Xlibraries. You could do that with option `--windowed`.
 1. **How to create application bundle (.app) on Mac OS X?**<br/> The .app bundle is created automatically with the `--windowed` option.
 
