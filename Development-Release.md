@@ -27,6 +27,15 @@ Source code from git with local modifications
 3.1.1.dev0+9d0e0ad-mod
 ```
 
+### Full Release Process
+
+1. Create release on github:
+  1. Go to the [PyInstaller release page](https://github.com/pyinstaller/pyinstaller/releases)
+  1. Edit the latest `tag` details.
+  1. Copy there changelog for the current release.
+  1. Upload there `tar.gz/zip` archive that was uploaded to [PYPI](https://pypi.python.org/pypi/PyInstaller)
+
+
 ## TODO: This page has still to be rewritten to reflect the new workflow, as described [[Development Workflow]]
 
 ### Preparation
