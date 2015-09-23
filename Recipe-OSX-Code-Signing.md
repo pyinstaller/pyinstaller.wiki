@@ -8,7 +8,7 @@ App bundles created by PyInstaller can be code signed on OS X.
 ## Sign an App Bundle
 1. `codesign` tool requires the signing certificate to be present in the Keychain.
 1. Find out the certificate _Common Name_ that you used for creating the certificate. In my case it was `Code Signing Test`.
-1. Make sure `Info.plist` contais items `CFBundleIdentifier` and `CFBundleName`. These two are essential for _codesign_. You could use PyInstaller option `--osx-bundle-identifier` to specify the identifier. By default it is the first script's basename. They should look like this:
+1. Make sure `Info.plist` contains items `CFBundleIdentifier` and `CFBundleName`. These two are essential for _codesign_. You could use PyInstaller option `--osx-bundle-identifier` to specify the identifier. By default it is the first script's basename. They should look like this:
   ```xml
 <plist version="1.0">
 <dict>
@@ -73,7 +73,7 @@ PyInstaller breaks OSX code signing because it appends python code at the end of
 from macholib.MachO import MachO
 
 exe_data = MachO('executable')
-# Fat binary cound contain multiple architectures.
+# Fat binary could contain multiple architectures.
 for h in exe_data.headers:
     # Access Mach-O load commands
     for c in h.commands:
@@ -88,7 +88,7 @@ file_object = open(exe_data.filename, 'rb+')
 exe_data.write(file_object)
 file_object.close()
 ```
-* At run-time the bootloader has to skip the signiture segment that is appended at the end of exe file by `codesign` tool.
+* At run-time the bootloader has to skip the signature segment that is appended at the end of exe file by `codesign` tool.
 
 ## Other Links
 * Related [discussion on PyInstaller mailing list](https://groups.google.com/forum/#!topic/PyInstaller/Rp6UUSJ7dP4)
