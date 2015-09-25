@@ -1,4 +1,4 @@
-(Provided by Marcin Barczyński in issue#1108)
+(Provided by Marcin Barczyński in issue #1108)
 
 When the PyInstaller bootloader begins execution of the main script,
 there are open file descriptors that point to the executable file itself.
@@ -10,8 +10,9 @@ close failed in file object destructor:
 IOError: [Errno 9] Bad file descriptor
 ```
 To prevent this, find these file descriptors and note them in the ``files_preserve`` value of the context:
-```
+```python
 import daemon
+import psutil
 import sys
 fds_to_myself = []
 if getattr(sys, 'frozen', False):
