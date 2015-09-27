@@ -1,8 +1,7 @@
 |News   | |
 |-------|--------------------------|
-[**Python 3 support almost working**](https://github.com/pyinstaller/pyinstaller/tree/python3) | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
-||Pull requests accepted only for [python3 branch](https://github.com/pyinstaller/pyinstaller/tree/python3).|
-||Please for now test only `python3` branch even with Python 2.7
+[**Python 3 support almost working**](https://github.com/pyinstaller/pyinstaller/tree/develop) | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
+||Pull requests accepted only for [develop branch](https://github.com/pyinstaller/pyinstaller/tree/develop).|
 
 ## About ##
 
@@ -20,7 +19,7 @@ Look at the list of [[open bugs|https://github.com/pyinstaller/pyinstaller/issue
 ### Documentation
 
  * Manual for stable release 2.1: [HTML](http://pythonhosted.org/PyInstaller/), [PDF](http://sourceforge.net/projects/pyinstaller/files/2.1/Manual.pdf/download)
- * Manual for development version: [HTML](http://htmlpreview.github.io/?https://github.com/pyinstaller/pyinstaller/blob/python3/doc/Manual.html), [PDF](https://github.com/pyinstaller/pyinstaller/blob/python3/doc/Manual.pdf?raw=true)
+ * Manual for development version: [HTML](http://htmlpreview.github.io/?https://github.com/pyinstaller/pyinstaller/blob/develop/doc/Manual.html), [PDF](https://github.com/pyinstaller/pyinstaller/blob/develop/doc/Manual.pdf?raw=true)
  * See the list of [[Supported Packages]]
  * Read our [[FAQ]] and have a look at the [[Recipes]]
  * If your packed application does not run as expected, please read [[If Things Go Wrong]]
@@ -28,7 +27,7 @@ Look at the list of [[open bugs|https://github.com/pyinstaller/pyinstaller/issue
 ### Downloads
 The latest stable version is [PyInstaller 2.1](https://pypi.python.org/pypi/PyInstaller/2.1). See [Changelog](https://github.com/pyinstaller/pyinstaller/releases/tag/v2.1) for details.
 
-**Please note:** The latest stable version (PyInstaller 2.1) only supports Python up to 2.7. For Python 3 please use the `python3` branch (see just below).
+**Please note:** The latest stable version (PyInstaller 2.1) only supports Python up to 2.7. For Python 3 please use the development version (see just below).
 
 Install latest stable version by issuing the command
 ```bash
@@ -36,9 +35,9 @@ pip install pyinstaller #  only supports Python up to 2.7
 ```
 or download directly from [PyPI page](https://pypi.python.org/pypi/PyInstaller/2.1).
 
-To install the `python3` branch, which supports Python 2.7, 3.3 and 3.4 use
+To install the `develop` branch, which supports Python 2.7, 3.3 and 3.4 use
 ```
-pip install https://github.com/pyinstaller/pyinstaller/archive/python3.zip
+pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip
 ```
 
 [Older (obsolete) packages](http://sourceforge.net/projects/pyinstaller/files/)
@@ -47,5 +46,4 @@ pip install https://github.com/pyinstaller/pyinstaller/archive/python3.zip
 
 branch | Python | ZIP | Github Branch
 ----|----|----|---
-develop | 2.6 - 2.7 | [develop.zip](https://github.com/pyinstaller/pyinstaller/archive/develop.zip) | https://github.com/pyinstaller/pyinstaller
-python3 | 2.7, 3.3 - 3.4 | [python3.zip](https://github.com/pyinstaller/pyinstaller/archive/python3.zip) | https://github.com/pyinstaller/pyinstaller/tree/python3
+develop | 2.7, 3.3 - 3.4 | [develop.zip](https://github.com/pyinstaller/pyinstaller/archive/develop.zip) | https://github.com/pyinstaller/pyinstaller/tree/develop
