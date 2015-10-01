@@ -31,17 +31,17 @@ Source code from git with local modifications
 
 Prerelease is useful if you want to publish PyInstaller to [PYPI](https://pypi.python.org/pypi/PyInstaller) for testing. This prereleases might be installed by users. This command will install latest prerelease available on PYPI: `pip` install --pre PyInstaller`.
 
-1. Run the following script. It will asks you a few questions. It also creates git tag, tarball and uploads tarball to PYPI.
+* Run the following script. It will asks you a few questions. It also creates git tag, tarball and uploads tarball to PYPI.
 ```
 ./scripts/do_release
 ```
-1. Increment `devN` version number in file `./PyInstaller/__init__.py`. For example `3.0.dev6 -> 3.0.dev7`
-1. Commit the changed version.
-1. Push new version and new prerelease git tag to github:
+* Increment `devN` version number in file `./PyInstaller/__init__.py`. For example `3.0.dev6 -> 3.0.dev7`
+* Commit the changed version.
+* Push new version and new prerelease git tag to github:
 ```
 git push --follow-tags
 ```
-1 Copy download source tarball from [PYPI](https://pypi.python.org/pypi/PyInstaller and append it to [github release page](https://github.com/pyinstaller/pyinstaller/releases)
+* Copy download source tarball from [PYPI](https://pypi.python.org/pypi/PyInstaller and append it to [github release page](https://github.com/pyinstaller/pyinstaller/releases)
 
 
 ### Full Release Process
