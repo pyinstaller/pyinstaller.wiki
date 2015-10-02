@@ -56,4 +56,4 @@ def Entrypoint(dist, group, name,
 ```
 
 ### Note
-This recipe contains possible workaround to [#1086](https://github.com/pyinstaller/pyinstaller/issues/1086)
+This recipe contains possible workaround to [#1086](https://github.com/pyinstaller/pyinstaller/issues/1086) & [#305](https://github.com/pyinstaller/pyinstaller/issues/305)
