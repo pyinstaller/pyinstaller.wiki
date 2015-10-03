@@ -46,6 +46,8 @@ git push --follow-tags
 
 ### Full Release Process
 
+1. Update `doc/CHANGES.rst`. Where to look for possible changes? You can look in pull requests, issues, commits, mailing list or even PyInstaller cli options (new/removed options).
+1. Update `doc/CREDITS.rst`. Based on merged pull requests, this file should be updated according to that.
 1. Create release on github:
   1. Go to the [PyInstaller release page](https://github.com/pyinstaller/pyinstaller/releases)
   1. Edit the latest `tag` details.
