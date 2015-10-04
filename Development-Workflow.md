@@ -71,12 +71,12 @@ git push origin develop
 
 Releases are tagged on branch `master` with the prefix "v" and following this structure:
 ```
-v1.5-a1  # when using alpha versions
-v1.5-b1  # when using beta versions
-v1.5-rc1
-v1.5-rc2
-v1.5
-v1.5.1-rc1
-v1.5.1
+1.5-a1  # when using alpha versions
+1.5-b1  # when using beta versions
+1.5-rc1
+1.5-rc2
+1.5
+1.5.1-rc1
+1.5.1
 ```
 **TBD**: How to tag. Put this into [[Development Release]].
