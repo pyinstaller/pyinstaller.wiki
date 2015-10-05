@@ -1,11 +1,11 @@
 |News   | |
 |-------|--------------------------|
-[**Python 3 support almost working**](https://github.com/pyinstaller/pyinstaller/tree/develop) | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
+**PyInstaller 3.0 is release, supportin Python 2.7, 3.3—3.5** | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
 ||Pull requests accepted only for [develop branch](https://github.com/pyinstaller/pyinstaller/tree/develop).|
 
 ## About ##
 
-PyInstaller is a program that converts (packages) Python programs into stand-alone executables, under Windows, Linux, Mac OS X, Solaris and AIX. Many packages are supported "out of the box". Check our compatibility list of [[Supported Packages]]. For more details about PyInstaller see [About page](About).
+PyInstaller is a program that converts (packages) Python programs into stand-alone executables, under Windows, Linux, Mac OS X, FreeBSD, Solaris and AIX. Many packages are supported "out of the box". Check our compatibility list of [[Supported Packages]]. For more details about PyInstaller see [About page](About).
 
 Feel free to [join us in the effort](Community). Please consult our [Milestones](https://github.com/pyinstaller/pyinstaller/milestones) to check our plans. Also usage reports are welcomed: let us know if PyInstaller works for you and how, or what problems you found in using it.
 
@@ -18,32 +18,30 @@ Look at the list of [[open bugs|https://github.com/pyinstaller/pyinstaller/issue
 
 ### Documentation
 
- * Manual for stable release 2.1: [HTML](http://pythonhosted.org/PyInstaller/), [PDF](http://sourceforge.net/projects/pyinstaller/files/2.1/Manual.pdf/download)
+ * Manual for stable release 3.0: [HTML](http://pythonhosted.org/PyInstaller/), [PDF](https://github.com/pyinstaller/pyinstaller/blob/master/doc/Manual.pdf?raw=true)
  * Manual for development version: [HTML](http://htmlpreview.github.io/?https://github.com/pyinstaller/pyinstaller/blob/develop/doc/Manual.html), [PDF](https://github.com/pyinstaller/pyinstaller/blob/develop/doc/Manual.pdf?raw=true)
  * See the list of [[Supported Packages]]
  * Read our [[FAQ]] and have a look at the [[Recipes]]
  * If your packed application does not run as expected, please read [[If Things Go Wrong]]
 
 ### Downloads
-The latest stable version is [PyInstaller 2.1](https://pypi.python.org/pypi/PyInstaller/2.1). See [Changelog](https://github.com/pyinstaller/pyinstaller/releases/tag/v2.1) for details.
-
-**Please note:** The latest stable version (PyInstaller 2.1) only supports Python up to 2.7. For Python 3 please use the development version (see just below).
+The latest stable version is [PyInstaller 3.0](https://pypi.python.org/pypi/PyInstaller/3.0). See [Changelog](https://github.com/pyinstaller/pyinstaller/releases/tag/v3.0) for details.
 
 Install latest stable version by issuing the command
 ```bash
-pip install pyinstaller #  only supports Python up to 2.7
+pip install pyinstaller #  supports Python 2.7, 3.4—3.5
 ```
-or download directly from [PyPI page](https://pypi.python.org/pypi/PyInstaller/2.1).
+or download directly from [PyPI page](https://pypi.python.org/pypi/PyInstaller/3.0).
 
-To install the `develop` branch, which supports Python 2.7, 3.3 and 3.4 use
+To install the `develop` branch use
 ```
 pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip
 ```
 
-[Older (obsolete) packages](http://sourceforge.net/projects/pyinstaller/files/)
+[Older (obsolete) packages](https://github.com/pyinstaller/pyinstaller/releases)
 
 #### Development Version
 
 branch | Python | ZIP | Github Branch
 ----|----|----|---
-develop | 2.7, 3.3 - 3.4 | [develop.zip](https://github.com/pyinstaller/pyinstaller/archive/develop.zip) | https://github.com/pyinstaller/pyinstaller/tree/develop
+develop | 2.7, 3.3—3.5 | [develop.zip](https://github.com/pyinstaller/pyinstaller/archive/develop.zip) | https://github.com/pyinstaller/pyinstaller/tree/develop
