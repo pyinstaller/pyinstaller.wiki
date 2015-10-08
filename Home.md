@@ -1,6 +1,6 @@
 |News   | |
 |-------|--------------------------|
-**PyInstaller 3.0 is release, supportin Python 2.7, 3.3—3.5** | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
+**PyInstaller 3.0 is released, supporting Python 2.7, 3.3—3.5** | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
 ||Pull requests accepted only for [develop branch](https://github.com/pyinstaller/pyinstaller/tree/develop).|
 
 ## About ##
