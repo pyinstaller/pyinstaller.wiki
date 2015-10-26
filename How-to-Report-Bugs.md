@@ -55,6 +55,8 @@ If the problem still pertains, it looks like a bug :-\
  * What is the exact problem?
    * Does the error occur when bundling the application or when running it?
    * If you have an import error, please submit the last part of the traceback. This helps a lot to see which modules tried to import which other one.
+   * Is there anything striking in the debug-output? For this, pass the option `--debug` to `pyi-makespec` or `pyinstaller` or use `EXE(..., debug=1, ...)` in your .spec file. If in doubt post the complete output of both the freezing and your running application.
+   * Please do *not* post pictures, but submit *text*. Pictures can not be searched nor quoted from.
 
  * Software versions you are using.
    * version of Python
