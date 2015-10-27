@@ -2,6 +2,7 @@ Let us know if PyInstaller works for your project.
 
 * [Banta](http://www.moongate.com.ar/) - Application to help with accounting, point of sale, inventory etc.
 * [Bitmask](https://leap.se/de/docs/client) - desktop client for the services offered by the [LEAP Platform](https://leap.se/de/docs/platform)
+* [Borgbackup](https://borgbackup.github.io/) - a deduplicating backup program supporting compression and authenticated encryption.
 * [CurveExpert](http://www.curveexpert.net/) - A cross-platform solution for curve fitting and data analysis.
 * [Encompass](https://github.com/mazaclub/encompass) - Lightweight Multicoin, extendable wallet
 * [GNUmed](http://www.gnumed.org/) - Open source Electronic Medical Record software.
