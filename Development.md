@@ -10,28 +10,6 @@ Please read [[Development Workflow]] and [[Development Commit Messages]].
 
 More information to come here.
 
-## pyenv and PyInstaller
-
-* clone pyenv repository `$ git clone https://github.com/yyuu/pyenv.git ~/.pyenv`
-* clone virtualenv plugin `$ git clone https://github.com/yyuu/pyenv-virtualenv.git ~/.pyenv/plugins/pyenv-virtualenv`
-* add to `.bashrc` or `.zshrc`:
-```
-# Add 'pyenv' to PATH.
-export PYENV_ROOT="$HOME/.pyenv"
-export PATH="$PYENV_ROOT/bin:$PATH"
-
-# Enable shims and autocompletion for pyenv.
-eval "$(pyenv init -)"
-# Load pyenv-virtualenv automatically by adding
-# # the following to ~/.zshrc:
-#
-eval "$(pyenv virtualenv-init -)"
-```
-* Install python version `$ pyenv install 3.5.0`
-* virtualenv `$ pyenv virtualenv 3.5.0 venvname`
-* activate virtualenv `$ pyenv activate venvname`
-* deactivate virtualenv `$ pyenv deactivate`
-
 ##Guidelines for commits
 
 * **Commit often and in logical chunks**<br/>A commit should be one (and just one) logical unit. It  should be something that someone might want to patch or revert in its entirety, and never piecewise. If it could be useful in pieces, make separate commits.
@@ -55,6 +33,31 @@ eval "$(pyenv virtualenv-init -)"
 * Only push when your tree passes validation: see TestingPatches.
 
 * Discuss anything you think might be controversial before pushing it.
+
+## pyenv and PyInstaller
+
+* clone pyenv repository `$ git clone https://github.com/yyuu/pyenv.git ~/.pyenv`
+* clone virtualenv plugin `$ git clone https://github.com/yyuu/pyenv-virtualenv.git ~/.pyenv/plugins/pyenv-virtualenv`
+* add to `.bashrc` or `.zshrc`:
+```
+# Add 'pyenv' to PATH.
+export PYENV_ROOT="$HOME/.pyenv"
+export PATH="$PYENV_ROOT/bin:$PATH"
+
+# Enable shims and autocompletion for pyenv.
+eval "$(pyenv init -)"
+# Load pyenv-virtualenv automatically by adding
+# # the following to ~/.zshrc:
+#
+eval "$(pyenv virtualenv-init -)"
+```
+* Install python version with shared libpython (necessary for PyInstaller to work)
+```
+$ env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.0
+```
+* virtualenv `$ pyenv virtualenv 3.5.0 venvname`
+* activate virtualenv `$ pyenv activate venvname`
+* deactivate virtualenv `$ pyenv deactivate`
 
 ##Other Development Documentation
 
