@@ -1,7 +1,6 @@
 Let us know if PyInstaller works for your project.
 
-* [Banta](http://www.moongate.com.ar/) - Application to help with accounting, point of sale, inventory etc.
-* [Bitmask](https://leap.se/de/docs/client) - desktop client for the services offered by the [LEAP Platform](https://leap.se/de/docs/platform)
+* [Bitmask](https://leap.se/git/bitmask_client.git) - desktop client for the services offered by the [LEAP Platform](https://leap.se/de/docs/platform)
 * [Borg Backup](https://borgbackup.github.io/) - a deduplicating backup program supporting compression and authenticated encryption.
 * [CurveExpert](http://www.curveexpert.net/) - A cross-platform solution for curve fitting and data analysis.
 * [Encompass](https://github.com/mazaclub/encompass) - Lightweight Multicoin, extendable wallet
@@ -10,7 +9,7 @@ Let us know if PyInstaller works for your project.
 * [Gourmet Recipe Manager](http://thinkle.github.io/gourmet/) - A recipe-organizer.
 * [GRR Rapid Response](https://github.com/google/grr) - An incident response framework focused on remote live forensics.
 * [GSDView](https://github.com/avalentino/gsdview) - A viewer for geo-spatial data.
-* [isk-daemon](http://www.imgseek.net/isk-daemon) - Open source database server capable of adding content-based (visual) image searching to any image related website or software.
+* [isk-daemon](https://github.com/ricardocabral/iskdaemon) - Open source database server capable of adding content-based (visual) image searching to any image related website or software.
 * [Kindle Comic Converter](https://kcc.iosphe.re/) - Comic and manga converter for e-book readers.
 * [Kivy](http://kivy.org) - Cross-platform Python Framework for NUI Development.
 * [MCEdit](http://www.mcedit.net/) - Open source world editor for the popular game Minecraft.
@@ -21,7 +20,6 @@ Let us know if PyInstaller works for your project.
 * [PyCAM](http://pycam.sourceforge.net/) - Toolpath Generator for 3-Axis CNC Machining
 * [PyLANs](https://launchpad.net/pylans) - A peer-2-peer virtual lan (VPN) program.
 * [PyUpdater](https://github.com/JohnyMoSwag/PyUpdater) - Application Auto Update Framework.
-* [Tate](https://github.com/tate) - Mazacoin lightweight wallet
 * [SOFA](http://www.sofastatistics.com/) - User-friendly, open-source statistics, analysis, and reporting package.
 * [Volatility Framework](https://code.google.com/p/volatility/) - An advanced memory forensics framework.
 * [Web Archiving Integration Layer (WAIL)](http://matkelly.com/wail/) ([src](https://github.com/machawk1/wail)) - Cross-platform PC-based personal web archiving suite wrapping Internet Archive's [Wayback](https://github.com/iipc/openwayback) and [Heritrix](https://github.com/internetarchive/heritrix3).
