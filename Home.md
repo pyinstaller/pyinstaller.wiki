@@ -25,7 +25,7 @@ Look at the list of [[open bugs|https://github.com/pyinstaller/pyinstaller/issue
  * If your packed application does not run as expected, please read [[If Things Go Wrong]]
 
 ### Downloads
-The latest stable version is [PyInstaller 3.0](https://pypi.python.org/pypi/PyInstaller/3.0). See [Changelog](https://github.com/pyinstaller/pyinstaller/releases/tag/v3.0) for details.
+The latest stable version is [PyInstaller 3.0](https://pypi.python.org/pypi/PyInstaller/3.0). See [Changelog](https://github.com/pyinstaller/pyinstaller/releases/tag/3.0) for details.
 
 Install latest stable version by issuing the command
 ```bash
