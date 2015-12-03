@@ -1,4 +1,7 @@
 ## Bundling a GTK Application (in OS X)
+
+_**Note**: The current unreleased version of pyinstaller (as of 12/3/2015) should have the appropriate runtime hooks builtin, so that these steps are unnecessary when building a GTK3 app that uses PyGObject._
+
 (Published by Charles S. Sharman on the Mailinglist.)
 
 This recipe documents the steps necessary to get a working bundled OS
