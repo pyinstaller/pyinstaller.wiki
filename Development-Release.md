@@ -50,7 +50,7 @@ git push --follow-tags
 1. Recompile binary bootloaders for every supported OS (Win/Lin/OSX).
 1. Rebuild manual in `doc` directory.
   1. `cd doc/source`
-  1. `make doc`
+  1. `make DO_RELEASE=1 doc`
 1. Update `doc/CHANGES.rst`. Where to look for possible changes? You can look in pull requests, issues, commits, mailing list or even PyInstaller cli options (new/removed options).
 1. Update `doc/CREDITS.rst`. Based on merged pull requests, this file should be updated according to that.
 1. Continous integration tests should pass.
