@@ -1,0 +1,270 @@
+This page describes the release process for PyInstaller.
+
+Version Scheme
+===================
+
+Regarding version scheme, PyInstaller conforms to `PEP440
+<https://www.python.org/dev/peps/pep-0440/>`_. The Version scheme looks
+like::
+
+    N.N[.N][.devN][+commit[.mod]]
+
+Releases::
+
+    3.0
+    3.0.1
+    3.1
+    3.1.1
+
+Prereleases::
+
+    3.0.dev0
+    3.0.1.dev1
+
+Source code from git::
+
+    3.1.1.dev0+9d0e0ad
+
+Source code from git with local modifications::
+
+    3.1.1.dev0+9d0e0ad.mod
+
+
+Preparation
+=============
+
+1. Get yourself an account at PyPI_ and TestPyPI_. Fill both
+   credentials in your `~/.pypirc` file, as `described in the Python
+   Wiki <https://wiki.python.org/moin/TestPyPI>`_.
+
+   * In difference to this description, list `pypitest` *first*. This
+     will make `zest.releaser` push the release there first giving you
+     a chance for last minute fixes.
+
+
+.. _PyPI: https://pypi.python.org/
+.. _TestPyPI: https://testpypi.python.org/pypi
+.. |PyInstaller@PyPI| replace:: PyInstaller at PyPI
+.. _PyInstaller@PyPI: https://pypi.python.org/pyinstaller
+
+
+Doing a Prerelease
+==========================
+
+Prerelease is useful if you want to publish PyInstaller to PyPI_ for
+testing. This prereleases might be installed by users. This command
+will install latest prerelease available on PyPI: `pip` install --pre
+PyInstaller`.
+
+* Run the following script. It will asks you a few questions. It also
+  creates git tag, tarball and uploads tarball to PyPI::
+
+      ./scripts/do_release
+
+* Increment `devN` version number in file `./PyInstaller/__init__.py`.
+  For example `3.0.dev6 -> 3.0.dev7`
+* Commit the changed version.
+* Push new version and new prerelease git tag to github::
+
+   git push --follow-tags
+
+* Download source archives from |PyInstaller@PyPI|_ and append it
+  to `github release page
+  <https://github.com/pyinstaller/pyinstaller/releases>`_.
+
+
+Full Release Process
+=============================
+
+1. Prepare (see above).
+
+2. Implement and close all issues and pull requests in a specific milestone.
+
+3. Ensure everything relevant is committed and tested. ``git stash``
+   your local changes which should not go into the release.
+
+4. Recompile the binary bootloaders for every supported OS
+   (Win/Lin/OSX) and commit them. You may want to use the
+   ``Vagrantfile`` accompanying the bootloader sources to build for
+   other platforms.
+
+   Push to github.
+
+5. Continuous integration tests should pass.
+
+
+Now we start with the main release process.
+
+
+6. Set an shell variable to be able to copy-and-paste the remaining snippets, e.g.::
+
+      version=3.1
+
+7. Create the **release branch**::
+
+      git checkout -b release/$version
+
+
+8. **Update versions** in Source-code, Changelog, etc.::
+
+      prerelease # zest.releaser command
+
+   This will
+
+   - ask you a few questions - required version, ...
+   - remove `.devN` from the version string
+   - update date and version in `doc/CHANGES.rst`
+
+
+9. Rebuild the **manual** and the **man-pages** and commit them::
+
+    make DO_RELEASE=1 -C doc/source doc
+    git commit -m "Rebuild manual and man-pages for release $version" doc/
+
+
+10. Update **``doc/CHANGES.rst``** and **``doc/CREDITS.rst``**.
+
+    Where to look for possible changes? You can look in pull requests,
+    issues, commits, mailing list or even PyInstaller cli options
+    (new/removed options).
+
+    Credits should be updated based on merged pull requests.
+
+    a. Check if the files are valid reStructuredText by running::
+
+        rst2html doc/CHANGES.rst > /tmp/CHANGES.html
+        xdg-open /tmp/CHANGES.html  # opens file in your web-browser
+      
+    b. If everything is fine, commit::
+
+        git commit -m "Update CHANGES and CREDITS for release $version" doc/
+
+
+11. In the **README**, update the URLs for the manual to point to
+    pythonhosted.org, the versions in the badge-images and related
+    links::
+
+         scripts/update-readme-versions.sh $version
+
+    a. Verify the result be running::
+
+         git diff --color-words='.' README.rst
+
+    b. Again, check if the files are valid reStructuredText by running::
+
+        rst2html README.rst > /tmp/README.html
+        xdg-open /tmp/README.html  # opens file in your web-browser
+
+    c. If everything is fine, commit::
+
+        git commit -m 'Update versions in README.' README.rst 
+        README_CHANGE=$(git rev-parse --short HEAD) # remember this commit
+
+12. Adjust whatever else is required for the release *now*.
+
+
+13. Complete the release:
+
+    a. Merge branch `master` here (doing it this way saves quite some
+       file-copying)::
+
+          git merge --no-ff -m "Finished release $version." master
+
+    b. In case of a merge-conflict, resolve it using::
+
+        git gui # In the context-menu select "Use Local Version"
+        git commit -m "Finished release $version."
+
+  
+    c. Forward branch `master` there (to where it was merged to)::
+
+        git branch -f master release/$version
+
+    d. Tag the release (we are using prefix ``v``)::
+
+        git tag -s v$version -m "PyInstaller $version"
+
+
+14. Run the release script ``release`` and it will do:
+
+    - create another tag for the released version
+    - create and sign source archives and uploads them to PyPI
+
+    ::
+
+      release # zest.releaser command
+      git tag -d $version  # delete the additional tag
+
+    Submit to testpypi first! You can not change any file after you've
+    uploaded it to PyPI!
+
+
+Now we are going to perform some **post-release** steps:
+
+You are still on the release-branch :-)
+
+15. Revert the version-related to the README (using the commit we remembered earlier)::
+
+      git revert $README_CHANGE
+
+16. Run the release script ``postrelease``::
+
+      postrelease # zest.releaser command
+
+    This will
+
+    - increment version string for a new release: `3.0 -> 3.1.dev0`
+    - prepare `doc/CHANGES.rst` for the next release.
+
+
+17. Merge into branch `develop`::
+
+      git checkout develop
+      git merge --no-ff -m "Finished release $version." release/$version
+
+18. Check the diffs: it should only be version related stuff::
+
+      git diff origin/develop
+
+
+19. Push the  changes::
+
+       git push --follow-tags origin develop master
+
+
+20. Upload the documentation to pythonhosted: Run::
+
+      git checkout v$version
+      scripts/upload-manual.sh
+     
+    and follow the instructions.
+
+
+21. Create release on github:
+
+    a. Go to the `PyInstaller release page
+       <https://github.com/pyinstaller/pyinstaller/releases>`_
+
+    b. Edit the latest `tag` details.
+
+    c. Copy there changelog for the current release. This should look
+       like `this one
+       <https://github.com/pyinstaller/pyinstaller/releases/tag/3.0>`_
+
+    d. Upload there `.tar.gz`- and `.zip`-archives and GPG-signatures
+       that where uploaded to |PyInstaller@PyPI|_
+
+       Note: If you are using stuff like RequestBlocker or NoScript in
+       your web-browser, mind to allow some additional access.
+
+22. Add a new version-label for issues with color-code ``#ededed`` at
+    https://github.com/pyinstaller/pyinstaller/labels
+
+23. Update the `website <https://github.com/pyinstaller/pyinstaller.github.io>`_, 
+    the `wiki <https://github.com/pyinstaller/pyinstaller/wiki/Home/_edit>`_, and check
+    the `FAQ <https://github.com/pyinstaller/pyinstaller/wiki/FAQ/_edit>`_.
+
+24. Announce the new release on:
+
+    * `PyInstaller mailing list <http://groups.google.com/group/PyInstaller>`_
+    * Python mailing List `comp.lang.python.announce <https://www.python.org/community/lists/>`_
