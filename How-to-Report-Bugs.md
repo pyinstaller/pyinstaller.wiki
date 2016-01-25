@@ -47,7 +47,7 @@ If a program get packaged fine, but the resulting application crashes, this most
        are full qualified module names, but with extension (e.g. `mx.DateTime.mxDateTime.mxDateTime.pyd`).
    * In `build/logdict*.log` you'll find the dependencies. If the module is missing here, some dependency did not get resolved. Please search for "decorators", nor for the qualified module name. This may expose the error.
    * In `build/pyi.*/YourProject/warn*.txt` you'll find the warnings, esp. missing modules. If the module is listed here, try to solve the warning.
-   * Is it a _hidden import_? Then try a writing hook. Please see the manual for more information about [_hidden imports_](http://pythonhosted.org/PyInstaller/#listing-hidden-imports) and [_hooks_](http://pythonhosted.org/PyInstaller/#using-hook-files). Please submit the hook it may be of interest for others, too.
+   * Is it a _hidden import_? Then try a writing hook. Please see the manual for more information about [_hidden imports_](http://pythonhosted.org/PyInstaller/#listing-hidden-imports) and [_hooks_](https://pythonhosted.org/PyInstaller/#understanding-pyinstaller-hooks). Please submit the hook it may be of interest for others, too.
 
 If the problem still pertains, it looks like a bug :-\
 
