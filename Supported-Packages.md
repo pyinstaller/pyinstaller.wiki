@@ -24,6 +24,7 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 <tr><td>idlelib</td><td>OK</td><td></td></tr>
 <tr><td>inspyred</td><td>OK</td><td></td></tr>
 <tr><td>IPython</td><td>OK</td><td></td></tr>
+<tr><td>Kivy</td><td>OK</td><td></td></tr>
 <tr><td>lxml</td><td>OK</td><td></td></tr>
 <tr><td>Mako</td><td>OK</td><td></td></tr>
 <tr><td>matplotlib</td><td>OK</td><td>Fully supported, including external data files (automatically packaged by PyInstaller).</td></tr>
