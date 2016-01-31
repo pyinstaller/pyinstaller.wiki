@@ -165,29 +165,24 @@ Now we start with the main release process.
 
 13. Complete the release:
 
-    a. Merge branch `master` here (doing it this way saves quite some
-       file-copying)::
+    a. Merge into branch `master`::
 
-          git merge --no-ff -m "Finished release $version." master
+	  git checkout master
+          git merge --no-ff -m "Finished release $version." release/$version
 
     b. In case of a merge-conflict, resolve it using::
 
         git gui # In the context-menu select "Use Local Version"
         git commit -m "Finished release $version."
 
-  
-    c. Forward branch `master` there (to where it was merged to)::
-
-        git branch -f master release/$version
-
-    d. Tag the release (we are using prefix ``v``)::
+    d. Tag and sign the release (we are using prefix ``v``)::
 
         git tag -s v$version -m "PyInstaller $version"
 
 
 14. Run the release script ``release`` and it will do:
 
-    - create another tag for the released version
+    - create another (unsigned) tag for the released version
     - create and sign source archives and uploads them to PyPI
 
     ::
@@ -198,41 +193,12 @@ Now we start with the main release process.
     Submit to testpypi first! You can not change any file after you've
     uploaded it to PyPI!
 
+15. Push the  changes::
 
-Now we are going to perform some **post-release** steps:
-
-You are still on the release-branch :-)
-
-15. Revert the version-related to the README (using the commit we remembered earlier)::
-
-      git revert $README_CHANGE
-
-16. Run the release script ``postrelease``::
-
-      postrelease # zest.releaser command
-
-    This will
-
-    - increment version string for a new release: `3.0 -> 3.1.dev0`
-    - prepare `doc/CHANGES.rst` for the next release.
+       git push --follow-tags origin master
 
 
-17. Merge into branch `develop`::
-
-      git checkout develop
-      git merge --no-ff -m "Finished release $version." release/$version
-
-18. Check the diffs: it should only be version related stuff::
-
-      git diff origin/develop
-
-
-19. Push the  changes::
-
-       git push --follow-tags origin develop master
-
-
-20. Upload the documentation to pythonhosted: Run::
+16. Upload the documentation to pythonhosted: Run::
 
       git checkout v$version
       scripts/upload-manual.sh
@@ -240,7 +206,7 @@ You are still on the release-branch :-)
     and follow the instructions.
 
 
-21. Create release on github:
+17. Create release on github:
 
     a. Go to the `PyInstaller release page
        <https://github.com/pyinstaller/pyinstaller/releases>`_
@@ -251,20 +217,55 @@ You are still on the release-branch :-)
        like `this one
        <https://github.com/pyinstaller/pyinstaller/releases/tag/3.0>`_
 
-    d. Upload there `.tar.gz`- and `.zip`-archives and GPG-signatures
+    d. Upload the `.tar.gz`- and `.zip`-archives and GPG-signatures
        that where uploaded to |PyInstaller@PyPI|_
 
        Note: If you are using stuff like RequestBlocker or NoScript in
        your web-browser, mind to allow some additional access.
 
-22. Add a new version-label for issues with color-code ``#ededed`` at
+18. Add a new version-label for issues with color-code ``#ededed`` at
     https://github.com/pyinstaller/pyinstaller/labels
 
-23. Update the `website <https://github.com/pyinstaller/pyinstaller.github.io>`_, 
+19. Update the `website <https://github.com/pyinstaller/pyinstaller.github.io>`_, 
     the `wiki <https://github.com/pyinstaller/pyinstaller/wiki/Home/_edit>`_, and check
     the `FAQ <https://github.com/pyinstaller/pyinstaller/wiki/FAQ/_edit>`_.
 
-24. Announce the new release on:
+20. Announce the new release on:
 
     * `PyInstaller mailing list <http://groups.google.com/group/PyInstaller>`_
     * Python mailing List `comp.lang.python.announce <https://www.python.org/community/lists/>`_
+
+
+Now we are going to perform some **post-release** steps:
+
+20. Forward the release-branch to master and check it out::
+
+       git branch -f master release/$version
+       git checkout releasev$version
+
+21. Revert the version-related to the README (using the commit we remembered earlier)::
+
+      git revert $README_CHANGE
+
+22. Run the release script ``postrelease``::
+
+      postrelease # zest.releaser command
+
+    This will
+
+    - increment version string for a new release: `3.0 -> 3.1.dev0`
+    - prepare `doc/CHANGES.rst` for the next release.
+
+
+23. Merge into branch `develop`::
+
+      git checkout develop
+      git merge --no-ff -m "Finished release $version." release/$version
+
+24. Check the diffs: it should only be version related stuff::
+
+      git diff origin/develop
+
+25. Push the  changes::
+
+       git push --follow-tags origin develop master
