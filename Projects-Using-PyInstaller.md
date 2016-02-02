@@ -10,6 +10,7 @@ Let us know if PyInstaller works for your project.
 * [GRR Rapid Response](https://github.com/google/grr) - An incident response framework focused on remote live forensics.
 * [GSDView](https://github.com/avalentino/gsdview) - A viewer for geo-spatial data.
 * [isk-daemon](https://github.com/ricardocabral/iskdaemon) - Open source database server capable of adding content-based (visual) image searching to any image related website or software.
+* [Jpylyzer](https://github.com/openpreserve/jpylyzer) - JP2 (JPEG 2000 Part 1) validator and properties extractor.
 * [Kindle Comic Converter](https://kcc.iosphe.re/) - Comic and manga converter for e-book readers.
 * [Kivy](http://kivy.org) - Cross-platform Python Framework for NUI Development.
 * [MCEdit](http://www.mcedit.net/) - Open source world editor for the popular game Minecraft.
