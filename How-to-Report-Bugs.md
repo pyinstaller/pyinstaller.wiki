@@ -68,6 +68,7 @@ If the problem still pertains, it looks like a bug :-\
 
  * What platform and which version you are working on (Windows, Linux, OS X).
     For Linux please specify the distribution and version - for the case it works out to be relevant.
+   * If you are using Windows with Chinese, Japanese, or Korean languages, please be specific about this, due to complex Unicode issue around it.
    * If you have several platform available, please try on another one. Does the problem occur there, too?
 
  * A minimal example program which shows the error. Ideally this is a one-liner :-)
