@@ -18,8 +18,8 @@ Look at the list of [[open bugs|https://github.com/pyinstaller/pyinstaller/issue
 
 ### Documentation
 
- * Manual for stable release 3.1: [HTML](http://pythonhosted.org/PyInstaller/), [PDF](https://github.com/pyinstaller/pyinstaller/blob/master/doc/Manual.pdf?raw=true)
- * Manual for development version: [HTML](http://htmlpreview.github.io/?https://github.com/pyinstaller/pyinstaller/blob/develop/doc/Manual.html), [PDF](https://github.com/pyinstaller/pyinstaller/blob/develop/doc/Manual.pdf?raw=true)
+ * Manual for stable release 3.1.1: [HTML](http://pythonhosted.org/PyInstaller/), [PDF](https://github.com/pyinstaller/pyinstaller/blob/master/doc/Manual.pdf?raw=true)
+ * Manual for development version: [HTML](https://pyinstaller.rtfd.org/latest/), [PDF](https://media.rtfd.org/pdf/pyinstaller/latest/pyinstaller.pdf)
  * See the list of [[Supported Packages]]
  * Read our [[FAQ]] and have a look at the [[Recipes]]
  * If your packed application does not run as expected, please read [[If Things Go Wrong]]
