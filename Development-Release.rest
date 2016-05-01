@@ -269,3 +269,87 @@ Now we are going to perform some **post-release** steps:
 25. Push the  changes::
 
        git push --follow-tags origin develop master
+
+Hotfix Release Process
+=============================
+
+1.-5: see above
+
+
+6. Set an shell variable to be able to copy-and-paste the remaining
+   snippets, e.g.::
+
+      based_on=3.1
+      version=3.1.1
+
+7. Create the **release branch**::
+
+      git checkout -b release/$version v$based_on
+
+
+8. Run the release script ``postrelease`` (yes, `post`), to 
+   prepare `doc/CHANGES.rst` for the next release::
+
+      postrelease # NO NOT COMMIT!
+      prerelease # Now commit
+
+
+9. Normally there is no need to rebuild the manual.
+
+
+
+13. Complete the release:
+
+    a. Merge into branch `master`::
+
+	  git checkout master
+          git merge --no-ff -m "Finished release $version." release/$version
+
+
+14. Run the release script ``release`` and it will do:
+
+    - create another tag for the released version
+    - create and sign source archives and uploads them to PyPI
+
+    ::
+
+      release # zest.releaser command
+      git tag -d $version  # delete the additional tag
+
+    Submit to testpypi first! You can not change any file after you've
+    uploaded it to PyPI!
+
+
+Now we are going to perform some **post-release** steps:
+
+You are still on the release-branch :-)
+
+15. Revert the version-related to the README::
+
+      git revert ...
+
+16. Run the release script ``postrelease``::
+
+      postrelease # zest.releaser command
+
+    This will
+
+    - increment version string for a new release: `3.0 -> 3.1.dev0`
+    - prepare `doc/CHANGES.rst` for the next release.
+
+
+17. Merge into branch `develop`::
+
+      git checkout develop
+      git merge --no-ff -m "Finished release $version." release/$version
+
+    In case of merge-conflicts resolve everything to "Local version",
+    *except* of doc/CHANGES and doc/CREDITS.
+
+18. Check the diffs: it should only be version related stuff::
+
+      git diff origin/develop
+
+19. Push the  changes::
+
+       git push origin develop
