@@ -214,14 +214,17 @@ Now we start with the main release process.
        Note: If you are using stuff like RequestBlocker or NoScript in
        your web-browser, mind to allow some additional access.
 
-17. Add a new version-label for issues with color-code ``#ededed`` at
+17. At [readthedocs](https://readthedocs.org/dashboard/pyinstaller/versions/) mark the
+    new release tag as "active".
+
+18. Add a new version-label for issues with color-code ``#ededed`` at
     https://github.com/pyinstaller/pyinstaller/labels
 
-18. Update the `website <https://github.com/pyinstaller/pyinstaller.github.io>`_, 
+19. Update the `website <https://github.com/pyinstaller/pyinstaller.github.io>`_, 
     the `wiki <https://github.com/pyinstaller/pyinstaller/wiki/Home/_edit>`_, and check
     the `FAQ <https://github.com/pyinstaller/pyinstaller/wiki/FAQ/_edit>`_.
 
-19. Announce the new release on:
+20. Announce the new release on:
 
     * `PyInstaller mailing list <http://groups.google.com/group/PyInstaller>`_
     * Python mailing List `comp.lang.python.announce <https://www.python.org/community/lists/>`_
