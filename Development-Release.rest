@@ -45,7 +45,7 @@ Preparation
 .. _PyPI: https://pypi.python.org/
 .. _TestPyPI: https://testpypi.python.org/pypi
 .. |PyInstaller@PyPI| replace:: PyInstaller at PyPI
-.. _PyInstaller@PyPI: https://pypi.python.org/pyinstaller
+.. _PyInstaller@PyPI: https://pypi.python.org/PyInstaller
 
 
 Doing a Prerelease
@@ -116,10 +116,10 @@ Now we start with the main release process.
    - update date and version in `doc/CHANGES.rst`
 
 
-9. Rebuild the **manual** and the **man-pages** and commit them::
+9. Rebuild the **man-pages** and commit them::
 
-    make DO_RELEASE=1 -C doc/source doc
-    git commit -m "Rebuild manual and man-pages for release $version" doc/
+    make PYINSTALLER_DO_RELEASE=1 -C doc/ man
+    git commit -m "Rebuild man-pages for release $version" doc/
 
 
 10. Update **``doc/CHANGES.rst``** and **``doc/CREDITS.rst``**.
@@ -197,16 +197,7 @@ Now we start with the main release process.
 
        git push --follow-tags origin master
 
-
-16. Upload the documentation to pythonhosted: Run::
-
-      git checkout v$version
-      scripts/upload-manual.sh
-     
-    and follow the instructions.
-
-
-17. Create release on github:
+16. Create release on github:
 
     a. Go to the `PyInstaller release page
        <https://github.com/pyinstaller/pyinstaller/releases>`_
@@ -223,14 +214,14 @@ Now we start with the main release process.
        Note: If you are using stuff like RequestBlocker or NoScript in
        your web-browser, mind to allow some additional access.
 
-18. Add a new version-label for issues with color-code ``#ededed`` at
+17. Add a new version-label for issues with color-code ``#ededed`` at
     https://github.com/pyinstaller/pyinstaller/labels
 
-19. Update the `website <https://github.com/pyinstaller/pyinstaller.github.io>`_, 
+18. Update the `website <https://github.com/pyinstaller/pyinstaller.github.io>`_, 
     the `wiki <https://github.com/pyinstaller/pyinstaller/wiki/Home/_edit>`_, and check
     the `FAQ <https://github.com/pyinstaller/pyinstaller/wiki/FAQ/_edit>`_.
 
-20. Announce the new release on:
+19. Announce the new release on:
 
     * `PyInstaller mailing list <http://groups.google.com/group/PyInstaller>`_
     * Python mailing List `comp.lang.python.announce <https://www.python.org/community/lists/>`_
@@ -240,8 +231,9 @@ Now we are going to perform some **post-release** steps:
 
 20. Forward the release-branch to master and check it out::
 
-       git branch -f master release/$version
-       git checkout releasev$version
+       git checkout master
+       git branch -f release/$version master
+       git checkout release/$version
 
 21. Revert the version-related to the README (using the commit we remembered earlier)::
 
