@@ -1,7 +1,7 @@
 |News   | |
 |-------|--------------------------|
-**PyInstaller 3.1.1 is released, fixing some bugs** | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
-|PyInstaller 3.1 is released, supporting Python 2.7, 3.3—3.5 |Pull requests accepted only for [develop branch](https://github.com/pyinstaller/pyinstaller/tree/develop).|
+**PyInstaller 3.2 is released** | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
+| |Pull requests accepted only for [develop branch](https://github.com/pyinstaller/pyinstaller/tree/develop).|
 
 ## About ##
 
@@ -18,20 +18,20 @@ Look at the list of [[open bugs|https://github.com/pyinstaller/pyinstaller/issue
 
 ### Documentation
 
- * Manual for stable release 3.1.1: [HTML](http://pythonhosted.org/PyInstaller/), [PDF](https://github.com/pyinstaller/pyinstaller/blob/master/doc/Manual.pdf?raw=true)
- * Manual for development version: [HTML](https://pyinstaller.rtfd.org/latest/), [PDF](https://media.rtfd.org/pdf/pyinstaller/latest/pyinstaller.pdf)
+ * Manual for stable release 3.2: [HTML](https://pyinstaller.rtfd.io/), [PDF](https://rtfd.io/projects/pyinstaller/downloads/pdf/stable/)
+ * Manual for development version: [HTML](https://pyinstaller.rtfd.org/latest/), [PDF](https://rtfd.io/projects/pyinstaller/downloads/pdf/latest/)
  * See the list of [[Supported Packages]]
  * Read our [[FAQ]] and have a look at the [[Recipes]]
  * If your packed application does not run as expected, please read [[If Things Go Wrong]]
 
 ### Downloads
-The latest stable version is [PyInstaller 3.1.1](https://pypi.python.org/pypi/PyInstaller/3.1.1). See [Changelog](https://github.com/pyinstaller/pyinstaller/releases/tag/3.1.1) for details.
+The latest stable version is [PyInstaller 3.2](https://pypi.python.org/pypi/PyInstaller/3.2). See the [Changelog](https://github.com/pyinstaller/pyinstaller/releases/tag/v3.2) for details.
 
 Install latest stable version by issuing the command
 ```bash
 pip install pyinstaller #  supports Python 2.7, 3.4—3.5
 ```
-or download directly from [PyPI page](https://pypi.python.org/pypi/PyInstaller/3.1.1).
+or download directly from [the PyPI page](https://pypi.python.org/pypi/PyInstaller/3.2).
 
 To install the `develop` branch use
 ```
