@@ -21,7 +21,7 @@ Let us know if PyInstaller works for your project.
 * [Promethease](http://www.promethease.com) - Tool to build a report based on [SNPedia](http://www.snpedia.com/) and a file of genotypes.
 * [PyCAM](http://pycam.sourceforge.net/) - Toolpath Generator for 3-Axis CNC Machining
 * [PyLANs](https://launchpad.net/pylans) - A peer-2-peer virtual lan (VPN) program.
-* [PyUpdater](https://github.com/JohnyMoSwag/PyUpdater) - Application Auto Update Framework.
+* [PyUpdater](https://github.com/JMSwag/PyUpdater) - Application Auto Update Framework.
 * [SOFA](http://www.sofastatistics.com/) - User-friendly, open-source statistics, analysis, and reporting package.
 * [Volatility Framework](https://code.google.com/p/volatility/) - An advanced memory forensics framework.
 * [Web Archiving Integration Layer (WAIL)](http://matkelly.com/wail/) ([src](https://github.com/machawk1/wail)) - Cross-platform PC-based personal web archiving suite wrapping Internet Archive's [Wayback](https://github.com/iipc/openwayback) and [Heritrix](https://github.com/internetarchive/heritrix3).
