@@ -23,7 +23,7 @@ If a program get packaged fine, but the resulting application crashes, this most
  * Try without UPX packaging, say: use the option `--noupx`. Some libraries are known to not work with this.
 
  * **Note:** Try solving the problem in `--onedir` mode. This is much easier since you can easily see what gets collected.
- * **Note:** The tool `pyi-archive_viewer` can be used to look into the packed application (the .exe file) and verify all required modules and data-files are there. You'll have to look into `outPYZ*.pyz`, too. Please see the the manual for [how to use pyi-archive_viewer](http://pythonhosted.org/PyInstaller/#using-pyi-archive-viewer).
+ * **Note:** The tool `pyi-archive_viewer` can be used to look into the packed application (the .exe file) and verify all required modules and data-files are there. You'll have to look into `outPYZ*.pyz`, too. Please see the the manual for [how to use pyi-archive_viewer](https://pythonhosted.org/PyInstaller/advanced-topics.html#using-pyi-archive-viewer).
 
  * Repackage you application in verbose/debug mode. For this, pass the option `--debug` to `pyi-makespec` or `pyinstaller` or use `EXE(..., debug=1, ...)` in your .spec file.
 
@@ -47,7 +47,7 @@ If a program get packaged fine, but the resulting application crashes, this most
        are full qualified module names, but with extension (e.g. `mx.DateTime.mxDateTime.mxDateTime.pyd`).
    * In `build/logdict*.log` you'll find the dependencies. If the module is missing here, some dependency did not get resolved. Please search for "decorators", nor for the qualified module name. This may expose the error.
    * In `build/pyi.*/YourProject/warn*.txt` you'll find the warnings, esp. missing modules. If the module is listed here, try to solve the warning.
-   * Is it a _hidden import_? Then try a writing hook. Please see the manual for more information about [_hidden imports_](http://pythonhosted.org/PyInstaller/#listing-hidden-imports) and [_hooks_](https://pythonhosted.org/PyInstaller/#understanding-pyinstaller-hooks). Please submit the hook it may be of interest for others, too.
+   * Is it a _hidden import_? Then try a writing hook. Please see the manual for more information about [_hidden imports_](http://pythonhosted.org/PyInstaller/when-things-go-wrong.html#listing-hidden-imports) and [_hooks_](http://pythonhosted.org/PyInstaller/hooks.html). Please submit the hook it may be of interest for others, too.
 
 If the problem still pertains, it looks like a bug :-\
 
