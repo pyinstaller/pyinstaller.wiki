@@ -9,7 +9,7 @@ First, here is a sample spec file showing how to use this. Notice the reference 
 	block_cipher = None
 
 	a = Analysis(['pytz_test.py'],
-				 pathex=['..\\incpy', '\\Users\\daddy\\Dropbox\\cvs\\SecureBridge2'],
+				 pathex=['C:\\code\\pytz_test'],
 				 binaries=None,
 				 datas=None,
 				 hiddenimports=[],
