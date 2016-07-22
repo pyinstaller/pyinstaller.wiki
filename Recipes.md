@@ -12,7 +12,7 @@ issues. Please have a look at [[Supported Packages]], too.
 * [[Recipe Subprocess]]
 * [[Recipe Win Code Signing]]
 * [[Recipe Win Load External DLL]]
-
+* [[Recipe remove tkinter tcl]]
 
 
 
