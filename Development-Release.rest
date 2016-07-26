@@ -96,7 +96,7 @@ Full Release Process
 Now we start with the main release process.
 
 
-6. Set an shell variable to be able to copy-and-paste the remaining snippets, e.g.::
+6. Set a shell variable to be able to copy-and-paste the remaining snippets, e.g.::
 
       version=3.1
 
@@ -261,7 +261,7 @@ Now we are going to perform some **post-release** steps:
 
       git diff origin/develop
 
-25. Push the  changes and delete local release branch::
+25. Push the changes and delete the local release branch::
 
        git push --follow-tags origin develop master
        git branch -d release/$version
