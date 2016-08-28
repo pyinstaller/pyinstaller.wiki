@@ -5,7 +5,7 @@ Let us know if PyInstaller works for your project.
 * [Conan.io](https://conan.io/) - C/C++ portable package manager for developers.
 * [CurveExpert](http://www.curveexpert.net/) - A cross-platform solution for curve fitting and data analysis.
 * [Encompass](https://github.com/mazaclub/encompass) - Lightweight Multicoin, extendable wallet
-* [flintrock](https://github.com/nchammas/flintrock) - a command-line tool and library for launching Apache Spark clusters.
+* [Flintrock](https://github.com/nchammas/flintrock) - A command-line tool for launching Apache Spark clusters.
 * [GNUmed](http://www.gnumed.org/) - Open source Electronic Medical Record software.
 * [Gourmet Recipe Manager](http://thinkle.github.io/gourmet/) - A recipe-organizer.
 * [GRR Rapid Response](https://github.com/google/grr) - An incident response framework focused on remote live forensics.
