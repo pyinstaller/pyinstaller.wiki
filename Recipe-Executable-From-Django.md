@@ -1,4 +1,4 @@
-Since PyInstaller 2.1, you can build an executable from a project using Django 1.4. PyInstaller will take care of a _lot_ of the magic needed to correctly build Django applications. For instance, it will parse all your files and find all the dotted-names strings that refer to module names (eg: within `settings.py`) and make sure that all those modules are packaged.
+Since PyInstaller 2.1, you can build an executable from a project using Django 1.8. PyInstaller will take care of a _lot_ of the magic needed to correctly build Django applications. For instance, it will parse all your files and find all the dotted-names strings that refer to module names (eg: within `settings.py`) and make sure that all those modules are packaged.
 
 You should be able to run PyInstaller over the `manage.py` script directly.
 
@@ -8,7 +8,7 @@ The following example should clarify the required steps.
 
 Let's say that your Django project is called `mysite`. If you used the `django-admin.py` wizard, you probably have ended up with a [Django project directory structure](https://docs.djangoproject.com/en/1.8/intro/tutorial01/). PyInstaller expects a directory structure like this:
 ```
-./myproject_dir/
+mysite/
     manage.py
     mysite/
         __init__.py
@@ -19,7 +19,7 @@ Let's say that your Django project is called `mysite`. If you used the `django-a
 ```
 Use PyInstaller:
 ```bash
-$ pyinstaller --name=mysite myproject_dir/manage.py
+$ pyinstaller --name=mysite mysite/manage.py
 ```
 Notice the use of the `--name` option to make sure the output is a packaged executable called `mysite` and not `manage` from the script name.
 
@@ -27,7 +27,7 @@ Now you should have a frozen django app in the directory `./dist/mysite/`. You s
 
 To run the built-in Django test server run:
 ```
-$ ./dist/mysite/mysite.exe runserver localhost:8080
+$ ./dist/mysite/mysite.exe runserver localhost:8000
 ```
 
 ## What if it does not work?
