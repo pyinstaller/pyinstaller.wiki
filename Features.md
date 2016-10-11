@@ -5,7 +5,7 @@
    - Linux (32-bit and 64-bit)
    - Mac OS X (32-bit and 64-bit)
    - experimentally Solaris and AIX.
- * Multiversion, works under any version of Python from 2.4 up to 2.7.
+ * Multiversion, works under any version of Python from 2.4 up to 2.7 and 3.3 up to 3.5.
  * Flexible packaging mode:
    * Single directory: build a directory containing an executable plus all the external binary modules (.dll, .pyd, .so) used by the program.
    * Single file: build a single executable file, totally self-contained, which runs without any external dependency.
