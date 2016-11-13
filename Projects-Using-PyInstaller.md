@@ -4,6 +4,7 @@ Let us know if PyInstaller works for your project.
 * [Borg Backup](https://borgbackup.github.io/) - a deduplicating backup program supporting compression and authenticated encryption.
 * [Conan.io](https://conan.io/) - C/C++ portable package manager for developers.
 * [CurveExpert](http://www.curveexpert.net/) - A cross-platform solution for curve fitting and data analysis.
+* [Docker Compose](https://docs.docker.com/compose/) - A tool for defining and running multi-container Docker applications.
 * [Encompass](https://github.com/mazaclub/encompass) - Lightweight Multicoin, extendable wallet
 * [Flintrock](https://github.com/nchammas/flintrock) - A command-line tool for launching Apache Spark clusters.
 * [GNUmed](http://www.gnumed.org/) - Open source Electronic Medical Record software.
