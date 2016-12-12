@@ -1,0 +1,2 @@
+I have windows 10 env with 3.5.2 python that perfectly running under py shell. When I make .exe in windows 7 everythink working properly, but if I make exe in windows 10, pyinstaller give some dipendency error of some API*.dlls. The program running anyway but on quit return error saying that application end abnormaly.
+Can you help me?
