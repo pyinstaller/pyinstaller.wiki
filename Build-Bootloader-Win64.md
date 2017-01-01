@@ -2,6 +2,20 @@
 # Building the PyInstaller Bootloaders on Windows x64 with free of charge software
 ## Prerequisites
 
+### Windows Build Tools 2015
+[Windows Build Tools](http://landinghub.visualstudio.com/visual-cpp-build-tools) are required to build extensions 
+for Python 3.5 and above. Make sure to select both the Windows 8.1 SDK and the Windows 10 SDK options. Make sure 
+that the version of setuptools that you are using is at least 24.0. In addition, make sure that your vcvarsall.bat
+file in %PROGRAMFILES(x86)%\Microsoft Visual Studio 14.0\VC contains the following:
+
+```
+rem Vcvarsall for Visual C++ Build Tools 2015
+@echo off
+set vcprogramfiles=%ProgramFiles(x86)%
+if "%vcprogramfiles%"=="" set vcprogramfiles=%ProgramFiles%
+call "%vcprogramfiles%\Microsoft Visual C++ Build Tools\vcbuildtools.bat" %*
+```
+
 ### Visual Studio 2008 Express
 One can not build the x64 boot loader with Visual Studio 2008 Express directly, but it still needs to be installed before we can install the x64 compilers from Windows SDK v7.0. Without Studio, the SDK installation fails with the great error message "fatal error".
 I installed the ISO image from http://download.microsoft.com/download/E/8/E/E8EEB394-7F42-4963-A2D8-29559B738298/VS2008ExpressWithSP1ENUX1504728.iso
