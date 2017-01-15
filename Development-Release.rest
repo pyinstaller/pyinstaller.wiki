@@ -199,8 +199,8 @@ Now we start with the main release process.
 
 16. Create release on github:
 
-    a. Go to the `PyInstaller release page
-       <https://github.com/pyinstaller/pyinstaller/releases>`_
+    a. Go to the `PyInstaller tags page
+       <https://github.com/pyinstaller/pyinstaller/tags>`_
 
     b. Edit the latest `tag` details.
 
@@ -214,8 +214,8 @@ Now we start with the main release process.
        Note: If you are using stuff like RequestBlocker or NoScript in
        your web-browser, mind to allow some additional access.
 
-17. At [readthedocs](https://readthedocs.org/dashboard/pyinstaller/versions/) mark the
-    new release tag as "active".
+17. At `readthedocs <https://readthedocs.org/dashboard/pyinstaller/versions/> verify that
+    the new release tag as marked as "active".
 
 18. Add a new version-label for issues with color-code ``#ededed`` at
     https://github.com/pyinstaller/pyinstaller/labels
@@ -232,15 +232,14 @@ Now we start with the main release process.
 
 Now we are going to perform some **post-release** steps:
 
-20. Forward the release-branch to master and check it out::
+20. Checkout the release-branch and forward it to master::
 
-       git checkout master
-       git branch -f release/$version master
-       git checkout release/$version
+       git checkout release/$version master
+       git reset --hard master
 
 21. Revert the version-related to the README (using the commit we remembered earlier)::
 
-      git revert $README_CHANGE
+      git revert --no-edit $README_CHANGE
 
 22. Run the release script ``postrelease``::
 
