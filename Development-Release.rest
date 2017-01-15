@@ -45,7 +45,7 @@ Preparation
 .. _PyPI: https://pypi.python.org/
 .. _TestPyPI: https://testpypi.python.org/pypi
 .. |PyInstaller@PyPI| replace:: PyInstaller at PyPI
-.. _PyInstaller@PyPI: https://pypi.python.org/PyInstaller
+.. _PyInstaller@PyPI: https://pypi.python.org/pypi/PyInstaller
 
 
 Doing a Prerelease
