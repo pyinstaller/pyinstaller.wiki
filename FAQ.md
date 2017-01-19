@@ -41,7 +41,7 @@ No and yes. `PYTHONPATH` is ignored, but you could evaluate it yourself and add 
 
 4. **If I make an executable with Pyinstaller, how can I run another Python script?**<br/>
 *Q: I have created an executable with Pyinstaller. My program tries to run another Python script using `subprocess.Popen(['python', 'myscript.py'])` (or something like that). When I run the executable on a machine where python is not installed, I get an error like "command python is not recognised".*<br/>
-A: You can not run an external Python script, as PyInstaller does not provide a `python` executable. You have some options to work around this: a) make an executable out of the other script, too, b) install Python on the target machine (in which case PyInstaller would be some kind of superfluous), or c) `fork` your program and run the other script in the forked process.
+A: You can not run an external Python script, as PyInstaller does not provide a `python` executable. You have some options to work around this: a) make an executable out of the other script, too, b) install Python on the target machine (in which case PyInstaller would be some kind of superfluous), c) import the other script as a module and run the functionality from the first script, or d) `fork` your program and import and run the other script in the forked process.
 
 ## GNU/Linux
 
