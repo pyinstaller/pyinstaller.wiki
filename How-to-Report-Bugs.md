@@ -22,7 +22,7 @@ If a program get packaged fine, but the resulting application crashes, this most
 
  * Try without UPX packaging, say: use the option `--noupx`. Some libraries are known to not work with this.
 
- * **Note:** Try solving the problem in `--onedir` mode. This is much easier since you can easily see what gets collected.
+ * **Important:** *Never* use `--onefile` for debugging. Try solving the problem in `--onedir` mode. This is much easier since you can easily see what gets collected and digging into problems is much easier, too.
  * **Note:** The tool `pyi-archive_viewer` can be used to look into the packed application (the .exe file) and verify all required modules and data-files are there. You'll have to look into `outPYZ*.pyz`, too. Please see the the manual for [how to use pyi-archive_viewer](https://pythonhosted.org/PyInstaller/advanced-topics.html#using-pyi-archive-viewer).
 
  * Repackage you application in verbose/debug mode. For this, pass the option `--debug` to `pyi-makespec` or `pyinstaller` or use `EXE(..., debug=1, ...)` in your .spec file.
