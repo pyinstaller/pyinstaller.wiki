@@ -20,7 +20,7 @@ a = Entrypoint('myCoolApp', 'console_scripts', 'myEntryPoint')
 
 For this to work, place the following snippet into your .spec file:
 ```python
-def Entrypoint(dist, group, name, 
+def Entrypoint(dist, group, name,
                scripts=None, pathex=None, hiddenimports=None,
                hookspath=None, excludes=None, runtime_hooks=None):
     import pkg_resources
@@ -45,7 +45,7 @@ def Entrypoint(dist, group, name,
     # insert path of the egg at the verify front of the search path
     pathex = [ep.dist.location] + pathex
     # script name must not be a valid module name to avoid name clashes on import
-    script_path = os.path.join(WORKPATH, name + '-script.py')
+    script_path = os.path.join(workpath, name + '-script.py')
     print "creating script for entry point", dist, group, name
     with open(script_path, 'w') as fh:
         fh.write("import {0}\n".format(ep.module_name))
