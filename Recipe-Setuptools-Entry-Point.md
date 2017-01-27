@@ -33,7 +33,8 @@ def Entrypoint(dist, group, name,
         else:
             return []
 
-    packages = hiddenimports or []
+    hiddenimports = hiddenimports or []
+    packages = []
     for distribution in hiddenimports:
         packages += get_toplevel(distribution)
 
