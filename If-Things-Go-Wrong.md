@@ -23,6 +23,8 @@ Please note: If your application is complex, there may be several _"Type 1"_ and
 
 2. **I get an `ImportError` when running the packaged version. What should I do?** Please make sure, all modules required by you application are packaged. See [Make sure everything is packaged](How-to-Report-Bugs#make-sure-everything-is-packaged) for more information.
 
-3. **My program crashes when running the packaged version. What should I do?**<br/> Please make sure, all data files required by you application are packaged. See [Make sure everything is packaged](How-to-Report-Bugs#make-sure-everything-is-packaged)  for more information.
+3. **I receive `Failed to execute script`. What should I do?** Build the app without `--windowed` and run it from a command prompt to get the full error output before submitting a bug report.
 
-4. **I made it work by implementing a hook. Do you want it?**<br/> Yes, we'll happily integrate any hook which may be of interest for others. Please [open a ticket](https://github.com/pyinstaller/pyinstaller/issues/new) and attach the hook. Or even better: submit a pull-request.
+4. **My program crashes when running the packaged version. What should I do?**<br/> Please make sure, all data files required by you application are packaged. See [Make sure everything is packaged](How-to-Report-Bugs#make-sure-everything-is-packaged)  for more information.
+
+5. **I made it work by implementing a hook. Do you want it?**<br/> Yes, we'll happily integrate any hook which may be of interest for others. Please [open a ticket](https://github.com/pyinstaller/pyinstaller/issues/new) and attach the hook. Or even better: submit a pull-request.
