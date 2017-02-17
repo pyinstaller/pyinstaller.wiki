@@ -21,6 +21,7 @@ def trace_calls(frame, event, arg):
     line_no = frame.f_lineno
     filename = co.co_filename
     
+    # Example, but may be changed to something else.
     if 'multiprocessing' not in filename:
         return
     
