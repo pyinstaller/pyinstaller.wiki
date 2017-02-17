@@ -21,12 +21,14 @@ def trace_calls(frame, event, arg):
     line_no = frame.f_lineno
     filename = co.co_filename
     
-    # Example, but may be changed to something else.
+    caller_line_no = frame.f_back.f_lineno
+    caller_filename = frame.f_back.f_code.co_filename
+    
     if 'multiprocessing' not in filename:
         return
     
     #with suppress(Exception):
-    print('[{}] Call to {} on line {} of {}'.format(pid, func_name, line_no, filename))
+    print('[{}] Call to {} on line {} of {} from {} of {}'.format(pid, func_name, line_no, filename, caller_line_no, caller_filename))
     
     for i in range(frame.f_code.co_argcount):
     #    with suppress(Exception):
