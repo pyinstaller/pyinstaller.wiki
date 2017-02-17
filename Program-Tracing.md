@@ -21,14 +21,27 @@ def trace_calls(frame, event, arg):
     line_no = frame.f_lineno
     filename = co.co_filename
     
-    caller_line_no = frame.f_back.f_lineno
-    caller_filename = frame.f_back.f_code.co_filename
+    c_frame = frame
+    c_filename = filename
+    c_line_no = line_no
+    
+    with suppress(Exception):
+        for i in range(10):
+            if not (c_line_no == line_no and c_filename == filename):
+                break
+                
+            c_frame = frame.f_back
+            c_line_no = c_frame.f_lineno
+            c_filename = c_frame.f_code.co_filename
+        else:
+            c_line_no = 'UNKNOWN'
+            c_filename = 'UNKNOWN'
     
     if 'multiprocessing' not in filename:
         return
     
     #with suppress(Exception):
-    print('[{}] Call to {} on line {} of {} from {} of {}'.format(pid, func_name, line_no, filename, caller_line_no, caller_filename))
+    print('[{}] Call to {} on line {} of {} from {} of {}'.format(pid, func_name, line_no, filename, c_line_no, c_filename))
     
     for i in range(frame.f_code.co_argcount):
     #    with suppress(Exception):
