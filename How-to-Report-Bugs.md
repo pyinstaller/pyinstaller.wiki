@@ -62,19 +62,22 @@ If the problem still pertains, it looks like a bug :-\
 
  * Software versions you are using.
    * version of Python
+      If you are using some Python distribution (e.g. Anaconda), also describe this and give the version number or date.
    * exact version of PyInstaller (when using a git-checkout, please state the revision number)
    * exact version of the 3rd-party module trapping the error
       It's best to paste the download-URL. Again, if you are using a developer snapshot, please state the exact revision and/or date.
 
  * What platform and which version you are working on (Windows, Linux, OS X).
-    For Linux please specify the distribution and version - for the case it works out to be relevant.
+   * For Linux please specify the distribution and version - for the case it works out to be relevant.
    * If you are using Windows with Chinese, Japanese, or Korean languages, please be specific about this, due to complex Unicode issue around it.
    * If you have several platform available, please try on another one. Does the problem occur there, too?
 
- * A minimal example program which shows the error. Ideally this is a one-liner :-)
-   * For details how an example should look like see http://sscce.org/.
+ * A *minimal* example program which shows the error. Ideally this is a one-liner :-)
+
+    * “Minimal“ means: remove everything from your code which is not relevant for this bug, esp. don't use external programs, remote requests, etc.
    * A very good example is https://gist.github.com/ronen/024cdae9ff2d50488438. This one helped us
      reproducing and fixing a quite complex problem within approx 1 hour.
+   * For details how an example should look like see http://sscce.org/.
 
  * Did you try implementing a hook or run-time-hook (rthook) to solve the problem? If so, please include the hook file.
 
