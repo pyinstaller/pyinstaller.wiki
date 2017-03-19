@@ -4,11 +4,11 @@ If you submit enough information about your problem, we will be able to help you
 ### Make sure it's a bug
 
  * Start with a clean Installation of the most recent release.
- * Remove the config and cache files by simple deleting the directory
-  * on Linux: `$XDG_DATA_HOME/pyinstaller` or `~/.local/share/pyinstaller`
-  * on Windows: `%APPDATA%\pyinstaller` (or `~\Application Data\pyinstaller`)
-  * on Mac OS X: `~/Library/Application Support/pyinstaller`
- * for PyInstaller prior to version 1.5 delete `config.dat` and `bincache*` in PyInstallers installation directory
+ * Remove the config and cache files by simple deleting the directory:
+   * on Linux: `$XDG_DATA_HOME/pyinstaller` or `~/.local/share/pyinstaller`
+   * on Windows: `%APPDATA%\pyinstaller` (or `~\Application Data\pyinstaller`)
+   * on Mac OS X: `~/Library/Application Support/pyinstaller`
+   * for PyInstaller prior to version 1.5 delete `config.dat` and `bincache*` in PyInstallers installation directory
  * Please try latest development version. Simply use `pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip` to install the latest git version.
 
 
