@@ -19,7 +19,7 @@ Prior to solving _"Type 2"_ problems, you need to ensure there are no _"Type 1"_
 
 Please note: If your application is complex, there may be several _"Type 1"_ and several _"Type 2"_ problems.
 
-1. **PyInstaller crashes when packaging my program.**<br/> Please try the development version ([zip](https://github.com/pyinstaller/pyinstaller/zipball/develop), [tar.gz](https://github.com/pyinstaller/pyinstaller/tarball/develop)) first. If even this version does not work, it looks like a bug. Please have a look at HowtoReportBugs, which will help us a lot on solving the problem.
+1. **PyInstaller crashes when packaging my program.**<br/> Please try the development version ([zip](https://github.com/pyinstaller/pyinstaller/zipball/develop), [tar.gz](https://github.com/pyinstaller/pyinstaller/tarball/develop)) first. If even this version does not work, it looks like a bug. Please have a look at [How to Report Bugs](How-to-Report-Bugs), which will help us a lot on solving the problem.
 
 2. **I get an `ImportError` when running the packaged version. What should I do?** Please make sure, all modules required by you application are packaged. See [Make sure everything is packaged](How-to-Report-Bugs#make-sure-everything-is-packaged) for more information.
 
