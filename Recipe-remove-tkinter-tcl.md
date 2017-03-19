@@ -12,8 +12,8 @@ Notice in particular two things:
 
 1) hacking sys.modules to remove FixTk
 
-2) The list of modules in Analysis(excludes=[])
-
+2) The list of modules in Analysis (`excludes=[]`)
+```
     # -*- mode: python -*-
     
     block_cipher = None`
@@ -50,3 +50,4 @@ Notice in particular two things:
                    strip=False,
                    upx=True,
                    name='kill_tk_test')
+```
