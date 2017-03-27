@@ -10,12 +10,6 @@ import subprocess
 import os, os.path
 import sys
 
-# Determine if we're frozen with Pyinstaller or not.
-if getattr(sys, 'frozen', False):
-    isFrozen = True
-else:
-    isFrozen = False
-
 # Create a set of arguments which make a ``subprocess.Popen`` (and
 # variants) call work with or without Pyinstaller, ``--noconsole`` or
 # not, on Windows and Linux. Typical use::
