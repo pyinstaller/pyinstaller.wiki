@@ -46,7 +46,7 @@ def subprocess_args(include_stdout=True):
     #
     # So, add it only if it's needed.
     if include_stdout:
-        ret = {'stdout:': subprocess.PIPE}
+        ret = {'stdout': subprocess.PIPE}
     else:
         ret = {}
 
