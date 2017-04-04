@@ -4,7 +4,7 @@ When using the `multiprocessing` module, you **must** call
 multiprocessing.freeze_support()
 ```
 
-straight after the `if __name__ == '__main__' line` of the main module. This change is sufficient for the default (--onedir) mode.
+straight after the `if __name__ == '__main__':` line of the main module. This change is sufficient for the default (--onedir) mode.
 
 Please read the [Python library manual about multiprocessing.freeze_support](http://docs.python.org/library/multiprocessing.html#multiprocessing.freeze_support) for more information.
 
