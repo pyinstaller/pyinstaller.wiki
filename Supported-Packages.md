@@ -37,7 +37,7 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 <tr><td>PyGame</td><td>OK</td><td></td></tr>
 <tr><td>pygments</td><td>OK</td><td></td></tr>
 <tr><td>PyGTK</td><td>OK</td><td></td></tr>
-<tr><td>PyGObject (GTK3/GStreamer)</td><td>OK</td><td>Must use unreleased pyinstaller version</td></tr>
+<tr><td>PyGObject (GTK3/GStreamer)</td><td>OK</td><td>Some use cases may require using develop branch</td></tr>
 <tr><td>pyodbc</td><td>OK</td><td></td></tr>
 <tr><td>PyOpenGL 2.x</td><td>OK</td><td></td></tr>
 <tr><td>PyOpenGL 3.x</td><td>OK</td><td></td></tr>
