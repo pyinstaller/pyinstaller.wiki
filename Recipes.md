@@ -1,6 +1,13 @@
 This page lists code examples for some modules needing special care and some common
 issues. Please have a look at [[Supported Packages]], too.
 
+**All recipes are free and unencumbered software released into the public domain.**
+
+Anyone is free to copy, modify, publish, use, compile, sell, or
+distribute these recipes, either in source code form or as a compiled
+binary, for any purpose, commercial or non-commercial, and by any
+means.
+
 * [[Recipe Collect Data Files]]
 * [[Recipe Executable From Django]]
 * [[Recipe Gtk Application]]
