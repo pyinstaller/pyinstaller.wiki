@@ -59,7 +59,7 @@ $ env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.0
 * activate virtualenv `$ pyenv activate venvname`
 * deactivate virtualenv `$ pyenv deactivate`
 
-##Other Development Documentation
+## Other Development Documentation
 
 * [[Community]]
 * [[How to Contribute]]
@@ -67,11 +67,11 @@ $ env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.0
 * [[Development Release]]
 * [[Development Workflow]]
 
-##Useful Links
+## Useful Links
 
 ---
 
-###Python
+### Python
  * [PEP 273 -- Import Modules from Zip Archives](http://www.python.org/dev/peps/pep-0273/)
  * [PEP 302 -- New Import Hooks](http://www.python.org/dev/peps/pep-0302/)
  * [Porting to Python 3](http://lucumr.pocoo.org/2013/5/21/porting-to-python-3-redux/)
@@ -81,7 +81,7 @@ $ env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.0
  * [Introduction to pip and virtualenv](http://dabapps.com/blog/introduction-to-pip-and-virtualenv-python/)
  * [pythonz: a Python installation manager](https://github.com/saghul/pythonz/)
 
-####Python Distributions
+#### Python Distributions
 * [ActivePython](http://www.activestate.com/activepython)
 * [Anaconda](http://continuum.io/)
 * [Enthought Canopy](https://store.enthought.com/)
@@ -91,7 +91,7 @@ $ env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.0
 
 ---
 
-###C/C++
+### C/C++
 * [Python/C API Reference Manual](http://docs.python.org/c-api/index.html)
 * [Crossplatform filepath naming](http://www.gamedev.net/topic/628734-cross-platform-filepath-naming-conventions/)
 * [wchar_t on Win/Lin/Osx](http://www.firstobject.com/wchar_t-string-on-linux-osx-windows.htm)
@@ -102,14 +102,14 @@ $ env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.0
 
 ---
 
-###Operating Systems
+### Operating Systems
 
-####General
+#### General
 * [Dynamic Loading of Libraries](https://en.wikipedia.org/wiki/Dynamic_loading)
 
 ---
 
-####Windows
+#### Windows
 * [Windows 7 Kernel Architecture Changes - api-ms-win-core files](http://www.nirsoft.net/articles/windows_7_kernel_architecture_changes.html)
 * [Activation Contexts](http://msdn.microsoft.com/en-us/library/windows/desktop/aa374153(v=vs.85).aspx)
 * [Windows GCC (MinGW) binaries for Python developers](https://github.com/develersrl/gccwinbinaries) - ease Python extension compilation with gcc on Windows.
@@ -129,7 +129,7 @@ $ env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.0
 
 ---
 
-####Mac OS X
+#### Mac OS X
 * [Dynamic Libraries, RPATH, and Mac OS](https://blogs.oracle.com/dipol/entry/dynamic_libraries_rpath_and_mac)
 * [RPATH blog entry](https://code.google.com/p/sidelight/wiki/RpathSaver)
 * [Building with shared libs](https://wiki.ucar.edu/display/dasg/Building+with+shared+libs)
@@ -142,12 +142,12 @@ $ env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.5.0
 
 ---
 
-####Solaris
+#### Solaris
 * [Dynamic linker](http://bwachter.lart.info/solaris/solfaq.html)
 
 ---
 
-##Other tools similar to PyInstaller
+## Other tools similar to PyInstaller
 * [ptec](https://code.google.com/p/ptec/)
 * [modulegraph](http://pypi.python.org/pypi/modulegraph/)
 * [macholib](http://pypi.python.org/pypi/macholib/)
