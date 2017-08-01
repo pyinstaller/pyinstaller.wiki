@@ -37,7 +37,7 @@ If a program get packaged fine, but the resulting application crashes, this most
       * [Dependency Walker](http://www.dependencywalker.com/)
       * [StraceNT](http://www.intellectualheaven.com/default.asp?BH=StraceNT)
 
- * If some data file (e.g. an icon or a language text) is missing, try to collect all data files, see Recipe/CollectDatafiles.
+ * If some data file (e.g. an icon or a language text) is missing, try to collect all data files, see [[Recipe Collect Data files]].
 
  * If some module is missing (e.g. you get an `ImportError`):
    * The module needs to be either in the archive `outPYZ*.pyz` or the current directory. Since the import fails, it most probably will be missing at both places.
