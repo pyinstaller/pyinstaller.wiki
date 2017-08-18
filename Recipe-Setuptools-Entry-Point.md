@@ -1,6 +1,6 @@
 ## Packaging from setuptools entry point
 
-setuptools/pkg_resources have a feature called [Automatic Script Creation](https://pythonhosted.org/setuptools/setuptools.html?highlight=creation#automatic-script-creation). If your Python package is using this feature to create console or gui scripts, you will have a hard time packaging this with PyInstaller. The reason for this is that the generated script basically looks like this one:
+`setuptools`/`pkg_resources` have a feature called [Automatic Script Creation](https://pythonhosted.org/setuptools/setuptools.html?highlight=creation#automatic-script-creation). If your Python package is using this feature to create console or gui scripts, you will have a hard time packaging this with PyInstaller. The reason for this is that the generated script basically looks like this one:
 
 ```python
 from pkg_resources import load_entry_point
@@ -48,10 +48,10 @@ def Entrypoint(dist, group, name,
     script_path = os.path.join(workpath, name + '-script.py')
     print "creating script for entry point", dist, group, name
     with open(script_path, 'w') as fh:
-        fh.write("import {0}\n".format(ep.module_name))
-        fh.write("{0}.{1}()\n".format(ep.module_name, '.'.join(ep.attrs)))
+        print("import", ep.module_name, file=fh)
+        print("%s.%s()" % (ep.module_name, '.'.join(ep.attrs)), file=fh)
         for package in packages:
-            fh.write("import {0}\n".format(package))
+            print ("import", package, file=fh)
 
     return Analysis([script_path] + scripts, pathex, hiddenimports, hookspath, excludes, runtime_hooks)
 ```
