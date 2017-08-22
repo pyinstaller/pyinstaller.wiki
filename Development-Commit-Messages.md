@@ -12,7 +12,7 @@
 
 * If you find yourself describing implementation details, this most probably should go into a source code comment.
 
-* Consider including motivation for the change, and contrasts its implementation with previous behaviour.
+* Consider including motivation for the change, and contrasts its implementation with previous behavior.
 
 * Bullet points are okay, too:
 ```
@@ -25,13 +25,18 @@
 
 ### Standard prefixes
 
-Please use one of our standard prefixes for the subject:
+Please state the "subsystem" this commit is related to as a prefix in the first line.
 
-* `Add` or `Add:` for new feature without a bug report
-* `Fix` or `Fix:` for small fixes without a bug report 
-* `Enh:` for enhancement without a bug report
-* `Issue #1234:` Modifications related to a issue. Use "Issue" instead of "Ticket", this saves one character :-)
-* `Clean` or `Clean:`  for modifications improving code structure, not changing !PyInstaller functionality
+Examples for "subsystems" are:
+* `Hooks:` For hook-related changes
+* `Bootloader:`, `Bootloader build:` for changes to the bootloader or it's build system
+* `depend:` for changes in the dependency detection parts (`PyInstaller/depend`)
+* `building:` for changes in the building part (`PyInstaller/building`)
+* `compat:`
+* `loader:`
+* `utils:`, `utils/hooks:`
+* `Tests`, `Test/CI`: For changes to the test suite (incl. requirements), resp. the CI.
+* `modulegraph`: changes related to `PyInstalelr/lib/modulegraph` resp.
 
 ### Please set the correct Author
 
