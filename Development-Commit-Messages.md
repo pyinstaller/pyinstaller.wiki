@@ -15,12 +15,13 @@
 * Consider including motivation for the change, and contrasts its implementation with previous behavior.
 
 * Bullet points are okay, too:
-```
-* Typically a hyphen or asterisk is used for the bullet, preceded by a
-  single space, with blank lines in between, but conventions vary here
+  ```
+  * Typically a hyphen or asterisk is used for the bullet, preceded by a
+    single space, with blank lines in between, but conventions vary here
 
-* Use a hanging indent.
-```
+  * Use a hanging indent.
+  ```
+
 * Do not start your commit message with a hash-mark (`#`) as git some git commands may dismiss these message. (See [this discussion](http://stackoverflow.com/questions/2788092/start-a-git-commit-message-with-a-hashmark) for details.)
 
 ### Standard prefixes
