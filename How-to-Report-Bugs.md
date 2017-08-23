@@ -16,20 +16,27 @@ If you submit enough information about your problem, we will be able to help you
 
 If a program get packaged fine, but the resulting application crashes, this most often is caused by missing files in the package. If you get `ImportErrors` or `File not found` messages, you can be very sure, this is the case.
 
- * Run your frozen program from a command window (shell) — instead of double-clicking on it — so you can see its output.
+ * Use a **virtual environment** (virtualenv or pyvenv) so you have a well-defined development environment.
 
- * Try packaging your program in `--onedir` mode. If this does work, but `--onefile` mode does not, this most times is an indicator for a problem within your application or one of the libraries you are using.
+ * Use the **latest development version**. Often issues are solved there already. Simply use `pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip` to install.
 
- * Try without UPX packaging, say: use the option `--noupx`. Some libraries are known to not work with this.
+ * Run your frozen program **from a command window (shell)** — instead of double-clicking on it — so you can see its output.
+
+ * Package your program in **`--onedir` mode**. If this does work, but `--onefile` mode does not, this most times is an indicator for a problem within your application or one of the libraries you are using.
+
+ * Package **without UPX**, say: use the option `--noupx` or set `upx=False` in your .spec-file. Some libraries are known to not work with this. And upx is known to have issues when compressing .dlls.
 
  * **Important:** *Never* use `--onefile` for debugging. Try solving the problem in `--onedir` mode. This is much easier since you can easily see what gets collected and digging into problems is much easier, too.
+
  * **Note:** The tool `pyi-archive_viewer` can be used to look into the packed application (the .exe file) and verify all required modules and data-files are there. You'll have to look into `outPYZ*.pyz`, too. Please see the the manual for [how to use pyi-archive_viewer](https://pythonhosted.org/PyInstaller/advanced-topics.html#using-pyi-archive-viewer).
 
- * Repackage you application in verbose/debug mode. For this, pass the option `--debug` to `pyi-makespec` or `pyinstaller` or use `EXE(..., debug=1, ...)` in your .spec file.
+ * Repackage you application in **verbose/debug mode**. For this, pass the option `--debug` to `pyi-makespec` or `pyinstaller` or use `EXE(..., debug=1, ...)` in your .spec file.
 
  * If you do not have any idea about _what_ is missing, try looking at the files and dlls your program is using.
+
    * On Unix/Linux use `strace -e trace=open` (or `... trace=file`) to see which files are fail reading.
      Mind redirecting stderr into a file (`2>/tmp/trace.log`).
+
    * On Windows use one of these tools:
       * Sysinternals [Process Explorer](http://technet.microsoft.com/de-de/sysinternals/bb896653),
         [ListDLLs](http://technet.microsoft.com/de-de/sysinternals/bb896656) or
