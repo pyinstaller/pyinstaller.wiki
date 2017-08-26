@@ -73,3 +73,16 @@ if __name__ == '__main__':
         except OSError as e:
             f.write('Failed: ' + str(e))
 ```
+
+There a behavior of exes produced with PyInstaller, specifically on Windows: the subprocess launched by subprocess.Popen inherits open filehandles from the parent, and _this includes the filehandle opened for the parent's own executable file_.
+
+What it means, is that if in your python code you want to create a new process and then terminate the parent, the parent doesn't disappear completely: there is still a lock remaining on the exe of the parent. One of the consequences is that you can't delete/modify the parent exe from the child's process (like, you can't use a child exe to update the first one).
+
+On Linux and Darwin you can get away with a simple call to subprocess.Popen. On windows you need to add the option `close_fds=True` in your subprocess.Popen call:
+
+```python
+import subprocess
+
+subprocess.Popen("myexecutable.exe", close_fds=True)
+""" Now my python code can exit, and no nothing of itself will remain lingering """
+```
