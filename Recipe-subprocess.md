@@ -74,7 +74,7 @@ if __name__ == '__main__':
             f.write('Failed: ' + str(e))
 ```
 ___
-### Exes created by PyInstaller let a lock lingering when terminating after creating a child process ###
+#### Exes created by PyInstaller on Windows let a lock lingering when terminating after creating a child process ####
 
 There a behavior of exes produced with PyInstaller, specifically on Windows: the subprocess launched by subprocess.Popen inherits open filehandles from the parent, and _this includes the filehandle opened for the parent's own executable file_.
 
