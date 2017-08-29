@@ -10,7 +10,7 @@ Please read [[Development Workflow]] and [[Development Commit Messages]].
 
 More information to come here.
 
-##Guidelines for commits
+## Guidelines for commits
 
 * **Commit often and in logical chunks**<br/>A commit should be one (and just one) logical unit. It  should be something that someone might want to patch or revert in its entirety, and never piecewise. If it could be useful in pieces, make separate commits.
 
