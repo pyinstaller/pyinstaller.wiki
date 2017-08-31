@@ -34,7 +34,7 @@ If a program get packaged fine, but the resulting application crashes, this most
 
  * If you do not have any idea about _what_ is missing, try looking at the files and dlls your program is using.
 
-   * On Unix/Linux use `strace -e trace=open` (or `... trace=file`) to see which files are fail reading.
+   * On Unix/Linux use `strace -f -e trace=open` (or `… trace=file`) to see which files are fail reading.
      Mind redirecting stderr into a file (`2>/tmp/trace.log`).
 
    * On Windows use one of these tools:
