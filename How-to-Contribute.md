@@ -4,6 +4,26 @@ you can help us (and the project) most if you are following some simple guidelin
 The higher the quality of your contribution, the less work we have incorporating them
 and the earlier we will be able to incorporate them :-)
 
+### How you can help
+
+Some ideas how you can help:
+
+* **Answer [support tickets](https://github.com/pyinstaller/pyinstaller/issues?q=is%3Aopen+is%3Aissue+label%3Asupport):** Often the user just needs to be pointed to the fitting section in the manual.
+
+* **Triage [issues](https://github.com/pyinstaller/pyinstaller/issues?q=is%3Aopen)**, which mean: read the report; ask the issue requester to provide missing information and to try with the latest development version; ensure there is a *minimal* example; ensure the issue-reporter followed all steps in [[If Things Go Wrong]] and [Make sure everything is packaged](How-to-Report-Bugs#make-sure-everything-is-packaged-correctly). If you are able reproduce the problem, and track down the bug, this would be a *great* help for the core-developers.
+
+* **Help improving the documentation:** There is a list of [documentation issues](https://github.com/pyinstaller/pyinstaller/issues?q=is%3Aopen+is%3Aissue+label%3Adocumentation) you can pick one from. Please provide a pull-request for your changes.
+
+* **Pick an [issue requesting a pull-request](https://github.com/pyinstaller/pyinstaller/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+a+PR%22)** and provide one.
+
+* **Review [pull requests](https://github.com/pyinstaller/pyinstaller/pulls):** Are the commit messages following the guideline [Development Commit Messages]; do all new files have a copyright-header (esp. for hooks this is often missing); is the code okay; etc.
+
+* Scan the [list of open issues](https://github.com/pyinstaller/pyinstaller/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue) and pick some task :-)
+
+Thanks!
+
+### More Details
+
 Some thing to keep in mind:
 * Supported Python version for PyInstaller 2.2 dev is Python 2.6 and 2.7. You code should be compatible with this version. For Python 3.x there is [python3 branch](https://github.com/pyinstaller/pyinstaller/tree/python3).
 * Please follow your commit guidelines at [[Development Commit Messages]].
