@@ -25,32 +25,32 @@ Thanks!
 ### More Details
 
 Some thing to keep in mind:
-* Supported Python version for PyInstaller 2.2 dev is Python 2.6 and 2.7. You code should be compatible with this version. For Python 3.x there is [python3 branch](https://github.com/pyinstaller/pyinstaller/tree/python3).
+* Supported Python version for PyInstaller 3.2.1 are Python 2.7, 3.3–3.5. You code should be compatible with this version. Python 3.6 will be supported in the next release (PyInstaller 3.3) and can already be tested from the current development version.
 * Please follow your commit guidelines at [[Development Commit Messages]].
 * Commit often and in logical chunks, see [Development guidelines for commits](Development#guidelines-for-commits).
-* Every `.py` file should contain comment header
-```python
-#-----------------------------------------------------------------------------
-# Copyright (c) 2005-2016, PyInstaller Development Team.
-#
-# Distributed under the terms of the GNU General Public License with exception
-# for distributing bootloader.
-#
-# The full license is in the file COPYING.txt, distributed with this software.
-#-----------------------------------------------------------------------------
-```
+* Every source file is expected to contain the copyright header:
+  ```
+  #-----------------------------------------------------------------------------
+  # Copyright (c) 2005-2016, PyInstaller Development Team.
+  #
+  # Distributed under the terms of the GNU General Public License with exception
+  # for distributing bootloader.
+  #
+  # The full license is in the file COPYING.txt, distributed with this software.
+  #-----------------------------------------------------------------------------
+  ```
 
-If you plan to contribute frequently, just ask for write access to the main git repository. We would be glad to welcome you in the team!
+* If you plan to contribute frequently, just ask for write access to the main git repository. We would be glad to welcome you in the team!
 
-And this is how it works:
+#### And this is how it works:
 
 * Create an account on https://github.com
 * Create a fork of project [pyinstaller/pyinstaller](https://github.com/pyinstaller/pyinstaller/)  on github.
 * Set up your git client by following [this documentation on github](http://help.github.com/set-up-git-redirect).
 * Clone your fork to your local machine.
-```bash
-git clone git@github.com:GIT_USERNAME/pyinstaller.git
-```
+  ```bash
+  git clone git@github.com:GIT_USERNAME/pyinstaller.git
+  ```
 * If you are going to implement a hook, start with creating a minimalistic build-test (see below).
    You will need to test your hook anyway, so why not use a build-test from the start?
 * Incorporate your changes into PyInstaller.
@@ -59,7 +59,7 @@ git clone git@github.com:GIT_USERNAME/pyinstaller.git
 * Create a pull request on github. 
 * For syncing your fork with the PyInstaller upstream repository see [syncing a fork at github](https://help.github.com/articles/syncing-a-fork)
 
-The test workflow:
+#### The test workflow
 
 * If those tests will be interactive (user has to click on a button), then it should go into 
    `./tests/interactive/`, test for hooks (and suchlike) go into `./tests/libraries/`.
@@ -71,18 +71,18 @@ The test workflow:
 * If your test depends on some libraries, append test name and required libraries to the list `self.MODULES`  in `./tests/runtests.py`.
 * If your test is just for a specific OS or Python version append your test name to the list `self.MIN_VERSION_OR_OS` in `./tests/runtests.py`.
 * To run a single test:
-```bash
-cd tests
-python runtests.py libraries/test_yourtestname
-```
+  ```bash
+  cd tests
+  python runtests.py libraries/test_yourtestname
+  ```
 * To run all tests:
-```bash
-cd tests
-python runtests.py 
-```
+  ```bash
+  cd tests
+  python runtests.py 
+  ```
 * To run all interactive tests:
-```bash
-cd tests
-python runtests.py -i
-```
+  ```bash
+  cd tests
+  python runtests.py -i
+  ```
 * Test success depends on zero exit status of created binary. 
