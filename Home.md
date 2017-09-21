@@ -1,6 +1,6 @@
 |News   | |
 |-------|--------------------------|
-**PyInstaller 3.2.1 is released** | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
+**PyInstaller 3.3 is released** | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
 | |Pull requests accepted only for [develop branch](https://github.com/pyinstaller/pyinstaller/tree/develop).|
 
 ## About ##
@@ -18,20 +18,20 @@ Look at the list of [[open bugs|https://github.com/pyinstaller/pyinstaller/issue
 
 ### Documentation
 
- * Manual for stable release 3.2.1: [HTML](https://pyinstaller.rtfd.io/), [PDF](https://rtfd.io/projects/pyinstaller/downloads/pdf/stable/)
+ * Manual for stable release 3.3: [HTML](https://pyinstaller.rtfd.io/), [PDF](https://rtfd.io/projects/pyinstaller/downloads/pdf/stable/)
  * Manual for development version: [HTML](https://pyinstaller.rtfd.org/latest/), [PDF](https://rtfd.io/projects/pyinstaller/downloads/pdf/latest/)
  * See the list of [[Supported Packages]]
  * Read our [[FAQ]] and have a look at the [[Recipes]]
  * If your packed application does not run as expected, please read [[If Things Go Wrong]]
 
 ### Downloads
-The latest stable version is [PyInstaller 3.2.1](https://pypi.python.org/pypi/PyInstaller/3.2.1). See the [Changelog](https://github.com/pyinstaller/pyinstaller/releases/tag/v3.2.1) for details.
+The latest stable version is [PyInstaller 3.3](https://pypi.python.org/pypi/PyInstaller/3.3). See the [Changelog](https://github.com/pyinstaller/pyinstaller/releases/tag/v3.3) for details.
 
 Install latest stable version by issuing the command
 ```bash
-pip install pyinstaller #  supports Python 2.7, 3.4—3.5
+pip install pyinstaller #  supports Python 2.7, 3.4—3.6
 ```
-or download directly from [the PyPI page](https://pypi.python.org/pypi/PyInstaller/3.2.1).
+or download directly from [the PyPI page](https://pypi.python.org/pypi/PyInstaller/3.3).
 
 To install the `develop` branch use
 ```
@@ -44,4 +44,4 @@ pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip
 
 branch | Python | ZIP | Github Branch
 ----|----|----|---
-develop | 2.7, 3.3—3.5 | [develop.zip](https://github.com/pyinstaller/pyinstaller/archive/develop.zip) | https://github.com/pyinstaller/pyinstaller/tree/develop
+develop | 2.7, 3.3—3.6 | [develop.zip](https://github.com/pyinstaller/pyinstaller/archive/develop.zip) | https://github.com/pyinstaller/pyinstaller/tree/develop
