@@ -168,12 +168,12 @@ Now we start with the main release process.
     a. Merge into branch `master`::
 
 	  git checkout master
-          git merge --no-ff -m "Finished release $version." release/$version
+          git merge --no-ff -m "Release $version." release/$version
 
     b. In case of a merge-conflict, resolve it using::
 
         git gui # In the context-menu select "Use Local Version"
-        git commit -m "Finished release $version."
+        git commit -m "Release $version."
 
     d. Tag and sign the release (we are using prefix ``v``)::
 
@@ -206,7 +206,7 @@ Now we start with the main release process.
 
     c. Copy there changelog for the current release. This should look
        like `this one
-       <https://github.com/pyinstaller/pyinstaller/releases/tag/3.0>`_
+       <https://github.com/pyinstaller/pyinstaller/releases/tag/3.3>`_
 
     d. Upload the `.tar.gz`- and `.zip`-archives and GPG-signatures
        that where uploaded to |PyInstaller@PyPI|_
@@ -214,7 +214,7 @@ Now we start with the main release process.
        Note: If you are using stuff like RequestBlocker or NoScript in
        your web-browser, mind to allow some additional access.
 
-17. At `readthedocs <https://readthedocs.org/dashboard/pyinstaller/versions/> verify that
+17. At `readthedocs <https://readthedocs.org/dashboard/pyinstaller/versions/>`_ verify that
     the new release tag as marked as "active".
 
 18. Add a new version-label for issues with color-code ``#ededed`` at
@@ -234,7 +234,7 @@ Now we are going to perform some **post-release** steps:
 
 20. Checkout the release-branch and forward it to master::
 
-       git checkout release/$version master
+       git checkout release/$version
        git reset --hard master
 
 21. Revert the version-related to the README (using the commit we remembered earlier)::
@@ -254,7 +254,7 @@ Now we are going to perform some **post-release** steps:
 23. Merge into branch `develop`::
 
       git checkout develop
-      git merge --no-ff -m "Finished release $version." release/$version
+      git merge --no-ff -m "Merge release $version into develop." release/$version
 
 24. Check the diffs: it should only be version related stuff::
 
