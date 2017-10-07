@@ -25,13 +25,13 @@ Thanks!
 ### More Details
 
 Some thing to keep in mind:
-* Supported Python version for PyInstaller 3.2.1 are Python 2.7, 3.3–3.5. You code should be compatible with this version. Python 3.6 will be supported in the next release (PyInstaller 3.3) and can already be tested from the current development version.
+* Supported Python versions for PyInstaller 3.3 are Python 2.7, 3.3–3.6. You code should be compatible with these versions.
 * Please follow your commit guidelines at [[Development Commit Messages]].
 * Commit often and in logical chunks, see [Development guidelines for commits](Development#guidelines-for-commits).
 * Every source file is expected to contain the copyright header:
   ```
   #-----------------------------------------------------------------------------
-  # Copyright (c) 2005-2016, PyInstaller Development Team.
+  # Copyright (c) 2005-2017, PyInstaller Development Team.
   #
   # Distributed under the terms of the GNU General Public License with exception
   # for distributing bootloader.
