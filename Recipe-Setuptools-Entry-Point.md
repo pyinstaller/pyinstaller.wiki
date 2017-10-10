@@ -46,7 +46,7 @@ def Entrypoint(dist, group, name,
     pathex = [ep.dist.location] + pathex
     # script name must not be a valid module name to avoid name clashes on import
     script_path = os.path.join(workpath, name + '-script.py')
-    print "creating script for entry point", dist, group, name
+    print ("creating script for entry point", dist, group, name)
     with open(script_path, 'w') as fh:
         print("import", ep.module_name, file=fh)
         print("%s.%s()" % (ep.module_name, '.'.join(ep.attrs)), file=fh)
