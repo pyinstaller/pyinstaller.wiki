@@ -16,7 +16,7 @@ Now instead of running `Analysis()` on your _script_, simply run `Entrypoint()` 
 a = Entrypoint('myCoolApp', 'console_scripts', 'myEntryPoint')
 ```
 
-`Entrypoint()` automatically creates and analyzes a script which basically does the same has the one shown on the top of this page – but using a syntax PyInstaller can analyze.
+`Entrypoint()` automatically creates and analyzes a script which basically does the same as the one shown on the top of this page – but using a syntax PyInstaller can analyze.
 
 For this to work, place the following snippet into your .spec file:
 ```python
