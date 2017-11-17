@@ -3,6 +3,10 @@
 **PyInstaller 3.3 is released** | **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]** |
 | |Pull requests accepted only for [develop branch](https://github.com/pyinstaller/pyinstaller/tree/develop).|
 
+**Parts of the wiki have been interated into the manual.
+Please see https://pyinstaller.readthedocs.io/en/latest/development/ **
+
+
 ## About ##
 
 PyInstaller is a program that converts (packages) Python programs into stand-alone executables, under Windows, Linux, Mac OS X, FreeBSD, Solaris and AIX. Many packages are supported "out of the box". Check our compatibility list of [[Supported Packages]]. For more details about PyInstaller see [About page](About).
