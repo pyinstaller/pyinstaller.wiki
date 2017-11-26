@@ -4,17 +4,19 @@ When using the `multiprocessing` module, you **must** call
 multiprocessing.freeze_support()
 ```
 
-straight after the `if __name__ == '__main__':` line of the main module. This change is sufficient for the default (--onedir) mode.
+straight after the `if __name__ == '__main__':` line of the main module.
 
 Please read the [Python library manual about multiprocessing.freeze_support](http://docs.python.org/library/multiprocessing.html#multiprocessing.freeze_support) for more information.
 
-## Multiprocessing code fails when using a --onefile executable on Windows
+## Additional code for PyInstaller < 3.3 and Windows
 
-NB: This problem is specific to Windows, which does not support `spawn()`. It does not occur on other (Posix) platforms like all flavors of Unix and Mac OS X.
+**As of PyInstaller 3.3. adding this code is not longer required, it is already added by a run-time hook.**
 
-For using python module _multiprocess_ on Windows, you need to extend your multiprocessing code as shown below. See [this thread](http://groups.google.com/group/pyinstaller/browse_thread/thread/92971b773203af57/0a2ac0a57ba7f3b0?hl=en#0a2ac0a57ba7f3b0) about the background and ticket https://github.com/pyinstaller/pyinstaller/issues/182 for more information.
+On Windows, Multiprocessing code fails when using a --onefile executable. This problem is specific to Windows, which does not support `spawn()`. It does not occur when using the default (--onedir) mode neither does it occur on other (Posix) platforms like all flavors of Unix and Mac OS X.
 
-This recipe requires PyInstaller 3.0 or later.
+For using python module `_multiprocess_` on Windows, you need to extend your multiprocessing code as shown below. See [this thread](http://groups.google.com/group/pyinstaller/browse_thread/thread/92971b773203af57/0a2ac0a57ba7f3b0?hl=en#0a2ac0a57ba7f3b0) about the background and ticket https://github.com/pyinstaller/pyinstaller/issues/182 for more information.
+
+This recipe requires PyInstaller 3.0 < 3.3.
 
 ```python
 import os
@@ -53,10 +55,10 @@ if sys.platform.startswith('win'):
 
     # Second override 'Popen' class with our modified version.
     forking.Popen = _Popen
+```
 
-
-# Example for testing multiprocessing.
-
+Example for testing multiprocessing:
+```
 import multiprocessing
 
 class SendeventProcess(multiprocessing.Process):
