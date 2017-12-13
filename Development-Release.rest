@@ -37,10 +37,13 @@ Preparation
    credentials in your `~/.pypirc` file, as `described in the Python
    Wiki <https://wiki.python.org/moin/TestPyPI>`_.
 
-   * In difference to this description, list `pypitest` *first*. This
-     will make `zest.releaser` push the release there first giving you
+   * In difference to that description, list `pypitest` *first*. This
+     will make `zest.releaser` push the release there first, giving you
      a chance for last minute fixes.
 
+2. Generate yourself a GnuPG/PGP key (if you do not have one already). 
+   Please search the internet for one of the many tutorials on
+   how to generate a new GnuGP key.
 
 .. _PyPI: https://pypi.python.org/
 .. _TestPyPI: https://testpypi.python.org/pypi
@@ -83,12 +86,18 @@ Full Release Process
 3. Ensure everything relevant is committed and tested. ``git stash``
    your local changes which should not go into the release.
 
-4. Recompile the binary bootloaders for every supported OS
-   (Win/Lin/OSX) and commit them. You may want to use the
-   ``Vagrantfile`` accompanying the bootloader sources to build for
-   other platforms.
+4. If necessary, recompile the binary bootloaders for every supported OS
+   and commit them. 
 
-   Push to github.
+   a. To learn if it is necessary to recompile the bootloaders you may use::
+
+        git log --oneline -- bootloader/ PyInstaller/bootloader/
+
+   b. You may want to use the ``Vagrantfile`` accompanying the
+      bootloader sources to build for other platforms. Have a look at
+      the ``bootloader/build.sh`` for details.
+
+   c. Push to github.
 
 5. Continuous integration tests should pass.
 
@@ -119,7 +128,7 @@ Now we start with the main release process.
 9. Rebuild the **man-pages** and commit them::
 
     make PYINSTALLER_DO_RELEASE=1 -C doc/ man
-    git commit -m "Rebuild man-pages for release $version" doc/
+    git commit -m "Doc: Rebuild man-pages for release $version" doc/
 
 
 10. Update **``doc/CHANGES.rst``** and **``doc/CREDITS.rst``**.
