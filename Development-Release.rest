@@ -184,20 +184,22 @@ Now we start with the main release process.
         git gui # In the context-menu select "Use Local Version"
         git commit -m "Release $version."
 
-    d. Tag and sign the release (we are using prefix ``v``)::
-
-        git tag -s v$version -m "PyInstaller $version"
-
-
 14. Run the release script ``release`` and it will do:
 
-    - create another (unsigned) tag for the released version
-    - create and sign source archives and uploads them to PyPI
+    - create a signed tag for the released version
+    - create and sign source archives 
+    - uploads them to PyPI
 
     ::
 
       release # zest.releaser command
-      git tag -d $version  # delete the additional tag
+
+    Note: Due to a bug in zest.releaser, the .asc will not be uploaded.
+       For now you need to run twine yourself like this::
+
+        cd /tmp/PyInstaller-v$version-*/gitclone/dist
+        twine -r testpypi upload PyInstaller-$version.tar.gz*
+        twine upload PyInstaller-$version.tar.gz*
 
     Submit to testpypi first! You can not change any file after you've
     uploaded it to PyPI!
@@ -226,7 +228,7 @@ Now we start with the main release process.
 17. At `readthedocs <https://readthedocs.org/dashboard/pyinstaller/versions/>`_ verify that
     the new release tag as marked as "active".
 
-18. Add a new version-label for issues with color-code ``#ededed`` at
+18. Add a new version-label (like `v3.3`) for issues with color-code ``#ededed`` at
     https://github.com/pyinstaller/pyinstaller/labels
 
 19. Update the `website <https://github.com/pyinstaller/pyinstaller.github.io>`_, 
