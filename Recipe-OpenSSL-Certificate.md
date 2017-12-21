@@ -8,7 +8,7 @@ from PyInstaller.utils.hooks.hookutils import exec_statement
 cert_datas = exec_statement("""
     import ssl
     print(ssl.get_default_verify_paths().cafile)""").strip().split()
-cert_datas = [(f, 'lib'), for f in cert_datas)
+cert_datas = [(f, 'lib') for f in cert_datas]
 ```
 Add the certificate files to the `Analysis` (use argument datas):
 ```python
