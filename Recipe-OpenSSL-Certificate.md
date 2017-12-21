@@ -4,7 +4,7 @@ This recipe is based on pull request [#1411](https://github.com/pyinstaller/pyin
 
 Put the following snippet into you .spec file (it collects certificates):
 ```python
-from PyInstaller.utils.hooks.hookutils import exec_statement
+from PyInstaller.utils.hooks import exec_statement
 cert_datas = exec_statement("""
     import ssl
     print(ssl.get_default_verify_paths().cafile)""").strip().split()
