@@ -29,3 +29,4 @@ Let us know if PyInstaller works for your project.
 * [Volatility Framework](https://code.google.com/p/volatility/) - An advanced memory forensics framework.
 * [Web Archiving Integration Layer (WAIL)](http://matkelly.com/wail/) ([src](https://github.com/machawk1/wail)) - Cross-platform PC-based personal web archiving suite wrapping Internet Archive's [Wayback](https://github.com/iipc/openwayback) and [Heritrix](https://github.com/internetarchive/heritrix3).
 * [Woo](https://launchpad.net/woo) - Framework primarily for mechanics granular materials.
+* [PySpeedTest](https://github.com/mishaturnbull/PySpeedTest) - A network speed tester that tests continually.
