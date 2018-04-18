@@ -14,7 +14,7 @@ If you submit enough information about your problem, we will be able to help you
 
 ### Make sure everything is packaged correctly
 
-If a program get packaged fine, but the resulting application crashes, this most often is caused by missing files in the package. If you get `ImportErrors` or `File not found` messages, you can be very sure, this is the case.
+If a program get packaged fine, but the resulting application crashes, this most often is caused by missing files in the package. If you get `ImportErrors` or `File not found` messages, you can be very sure this is the case.
 
  * Use a **virtual environment** (virtualenv or pyvenv) so you have a well-defined development environment.
 
