@@ -52,7 +52,7 @@ def Entrypoint(dist, group, name, **kwargs):
 
     return Analysis(
         [script_path] + kwargs.get('scripts', []),
-        **kwargs,
+        **kwargs
     )
 ```
 
