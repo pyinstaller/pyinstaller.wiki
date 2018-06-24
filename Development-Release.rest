@@ -198,8 +198,8 @@ Now we start with the main release process.
        For now you need to run twine yourself like this::
 
         cd /tmp/PyInstaller-v$version-*/gitclone/dist
-        twine -r testpypi upload PyInstaller-$version.tar.gz*
-        twine upload PyInstaller-$version.tar.gz*
+        twine upload -r testpypi --sign PyInstaller-$version.tar.gz*
+        twine upload --sign PyInstaller-$version.tar.gz*
 
     Submit to testpypi first! You can not change any file after you've
     uploaded it to PyPI!
