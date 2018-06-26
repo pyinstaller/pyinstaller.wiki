@@ -21,6 +21,6 @@ means.
 * [[Recipe Win Load External DLL]]
 * [[Recipe remove tkinter tcl]]
 * [[Recipe pytz zip file]]
-
+* [[Recipe OSX set default language and encoding]]
 
 To create a new recipe, create a [new wiki page](_new) with title like `Recipe XYZ` and add a link to the new recipe to this page.
