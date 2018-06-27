@@ -3,32 +3,13 @@ This page describes the release process for PyInstaller.
 Version Scheme
 ===================
 
-Regarding version scheme, PyInstaller conforms to `PEP440
-<https://www.python.org/dev/peps/pep-0440/>`_. The Version scheme looks
-like::
+PyInstaller conforms to the `PEP440 <https://www.python.org/dev/peps/pep-0440/>`_
+version scheme, which looks like: ``N.N[.N][.devN][+commit[.mod]]``. Some examples:
 
-    N.N[.N][.devN][+commit[.mod]]
-
-Releases::
-
-    3.0
-    3.0.1
-    3.1
-    3.1.1
-
-Prereleases::
-
-    3.0.dev0
-    3.0.1.dev1
-
-Source code from git::
-
-    3.1.1.dev0+9d0e0ad
-
-Source code from git with local modifications::
-
-    3.1.1.dev0+9d0e0ad.mod
-
+* Releases: ``3.0``, ``3.0.1``, ``3.1``, ``3.1.1``
+* Prereleases: ``3.0.dev0``, ``3.0.1.dev1``
+* Source code from git: ``3.1.1.dev0+9d0e0ad``
+* Source code from git with local modifications: ``3.1.1.dev0+9d0e0ad.mod``
 
 Preparation
 =============
