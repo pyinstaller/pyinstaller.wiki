@@ -52,6 +52,7 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 <tr><td>PyWin32</td><td>OK</td><td></td></tr>
 <tr><td>pywinauto</td><td>OK</td><td></td></tr>
 <tr><td>pywintypes</td><td>OK</td><td></td></tr>
+<tr><td>requests</td><td>OK</td><td></td></tr>
 <tr><td>SciPy</td><td>OK</td><td></td></tr>
 <tr><td>setuptools</td><td>OK</td><td></td></tr>
 <tr><td>SIP</td><td>OK</td><td></td></tr>
