@@ -29,24 +29,22 @@ codesign -s "Code Signing Test" MyAppName.app
 ## Common Issues
 Some common error messages of `codesign` utility and how to solve them.
 
-`code object is not signed at all`
+Issue: `code object is not signed at all`
 * Codesign requires by default to have all subcomponents (Frameworks, plugins, etc.) already signed independently. This means that any of your subcomponents are not signed.
 * With option `--deep` you can force codesign to sign even subcomponents.
 * You can find more information at:
   * https://stackoverflow.com/questions/17263967/codesign-of-dropbox-api-fails-in-xcode-4-6-3-code-object-is-not-signed-at-all
   * http://furbo.org/2013/10/17/code-signing-and-mavericks/
 
-`User interaction is not allowed.`
+Issue: `User interaction is not allowed.`
 * This basically means that _codesign_ utility is not allowed to access certificates stored in Keychain.
 * Enable access to Keychain:
-  
-  ```bash
+```bash
 security unlock-keychain ${HOME}/Library/Keychains/login.keychain
 ```
 
 * Verifies access to Keychain:
-  
-  ```bash
+```bash
 security show-keychain-info ${HOME}/Library/Keychains/login.keychain
 ```
 
@@ -57,6 +55,13 @@ security show-keychain-info ${HOME}/Library/Keychains/login.keychain
 * You can find more information at:
   * http://www.egeek.me/2013/02/23/jenkins-and-xcode-user-interaction-is-not-allowed/
   * https://stackoverflow.com/questions/577750/running-xcodebuild-from-a-forked-terminal/
+
+Issue:
+```bash
+file.app/Contents/MacOS/file: bundle format unrecognized, invalid, or unsuitable
+In subcomponent: file.app/Contents/MacOS/PyQt5/Qt/qml/QtQml/Models.2
+```
+* Your application is using Qt and its QML feature, check this page for more informations: [Recipe OSX Code Signing Qt](https://github.com/pyinstaller/pyinstaller/wiki/Recipe-OSX-Code-Signing-Qt).
 
 ## PyInstaller Fix Implementation
 PyInstaller breaks OSX code signing because it appends python code at the end of the binary. Appending data at the end of executable breaks the Mach-o format structure. `codesign` utility complains with the following messages.
