@@ -1,7 +1,7 @@
 There are different areas of typical problems which can occur when using PyInstaller. For fixing problems in your application,
 it is **critical** to understand this:
 
-1. **Some required modules, shared libs or data files are not frozen (packaged, bundled) into the resulting exec.**<br/> This kind of problems are to be solved within the _"freeze"_ phase by:
+1. **Some required modules, shared libs or data files are not frozen (packaged, bundled) into the resulting exec.**<br/> These kinds of problems can be solved within the _"freeze"_ phase by:
     * using `hiddenimport` in the `.spec`-file.
     * collecting files or modules within the `.spec`-file
     * implementing a new hook (or fixing an existing one)
