@@ -31,6 +31,8 @@ Preparation
 .. |PyInstaller@PyPI| replace:: PyInstaller at PyPI
 .. _PyInstaller@PyPI: https://pypi.python.org/pypi/PyInstaller
 
+3. Install the requirements listed in ``tests/requirements-developer.txt``.
+   You may want to use a virtual environment (and activate it).
 
 Doing a Prerelease
 ==========================
@@ -101,43 +103,33 @@ Now we start with the main release process.
 
    This will
 
+   - run some checks,
    - ask you a few questions - required version, ...
    - remove `.devN` from the version string
-   - update date and version in `doc/CHANGES.rst`
+   - update date, version and changes (from towncrier) in ``doc/CHANGES.rst``
 
 
-9. Rebuild the **man-pages** and commit them::
+9. Update **``doc/CHANGES.rst``** and **``doc/CREDITS.rst``**.
 
-    make PYINSTALLER_DO_RELEASE=1 -C doc/ man
-    git commit -m "Doc: Rebuild man-pages for release $version" doc/
+   Review `CHANGES.rst`` to ensure all relevant changes are mentioned.
+   Sort and clean up the entries.
 
+   Credits should be updated based on merged pull requests.
 
-10. Update **``doc/CHANGES.rst``** and **``doc/CREDITS.rst``**.
+   a. Check if the files are valid reStructuredText by running::
 
-    Where to look for possible changes? You can look in pull requests,
-    issues, commits, mailing list or even PyInstaller cli options
-    (new/removed options).
-
-    Credits should be updated based on merged pull requests.
-
-    a. Check if the files are valid reStructuredText by running::
-
-        rst2html doc/CHANGES.rst > /tmp/CHANGES.html
-        xdg-open /tmp/CHANGES.html  # opens file in your web-browser
+       rst2html doc/CHANGES.rst > /tmp/CHANGES.html
+       xdg-open /tmp/CHANGES.html  # opens file in your web-browser
       
     b. If everything is fine, commit::
 
-        git commit -m "Update CHANGES and CREDITS for release $version" doc/
+       git commit --amend doc/CHANGES.rst -C ORIG_HEAD
+       git commit -m "Update CREDITS for release $version" doc/CREDITS.rst
 
-
-11. In the **README**, update the URLs for the manual to point to
-    pythonhosted.org, the versions in the badge-images and related
-    links::
+10. In the **README**, update the URLs to include the current version
+    and verify the result::
 
          scripts/update-readme-versions.sh $version
-
-    a. Verify the result be running::
-
          git diff --color-words='.' README.rst
 
     b. Again, check if the files are valid reStructuredText by running::
@@ -150,8 +142,12 @@ Now we start with the main release process.
         git commit -m 'Update versions in README.' README.rst 
         README_CHANGE=$(git rev-parse --short HEAD) # remember this commit
 
-12. Adjust whatever else is required for the release *now*.
+11. Rebuild the **man-pages** and commit them::
 
+    make PYINSTALLER_DO_RELEASE=1 -C doc/ man
+    git commit -m "Doc: Rebuild man-pages for release $version" doc/
+
+12. Adjust whatever else is required for the release *now*.
 
 13. Complete the release:
 
