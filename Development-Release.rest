@@ -118,8 +118,8 @@ Now we start with the main release process.
 
    a. Check if the files are valid reStructuredText by running::
 
-       rst2html doc/CHANGES.rst > /tmp/CHANGES.html
-       xdg-open /tmp/CHANGES.html  # opens file in your web-browser
+       make -C doc/ html
+       xdg-open doc/_build/html/CHANGES.html  # opens file in your web-browser
       
     b. If everything is fine, commit::
 
