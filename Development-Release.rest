@@ -175,8 +175,8 @@ Now we start with the main release process.
        For now you need to run twine yourself like this::
 
         cd /tmp/PyInstaller-v$version-*/gitclone/dist
-        twine upload -r testpypi --sign PyInstaller-$version.tar.gz*
-        twine upload --sign PyInstaller-$version.tar.gz*
+        twine upload -r testpypi --sign PyInstaller-$version*.{whl,tar.gz}*
+        twine upload --sign PyInstaller-$version*.{whl,tar.gz}*
 
     Submit to testpypi first! You can not change any file after you've
     uploaded it to PyPI!
@@ -190,13 +190,11 @@ Now we start with the main release process.
     a. Go to the `PyInstaller tags page
        <https://github.com/pyinstaller/pyinstaller/tags>`_
 
-    b. Edit the latest `tag` details.
+    b. Edit the latest `tag` details. Just point to the Changelog in the manual::
 
-    c. Copy there changelog for the current release. This should look
-       like `this one
-       <https://github.com/pyinstaller/pyinstaller/releases/tag/3.3>`_
+         See https://pyinstaller.readthedocs.io/en/vVERSION/CHANGES.html for Changelog.
 
-    d. Upload the `.tar.gz`- and `.zip`-archives and GPG-signatures
+    c. Upload the `.tar.gz`- and `.zip`-archives and GPG-signatures
        that where uploaded to |PyInstaller@PyPI|_
 
        Note: If you are using stuff like RequestBlocker or NoScript in
@@ -204,8 +202,10 @@ Now we start with the main release process.
 
 17. At `readthedocs <https://readthedocs.org/dashboard/pyinstaller/versions/>`_ verify that
     the new release tag as marked as "active".
+    If the current tag is missing, manually rebuild "latest" on the
+    `Builds <thttps://readthedocs.org/projects/pyinstaller/builds/>`_ page.
 
-18. Add a new version-label (like `v3.3`) for issues with color-code ``#ededed`` at
+18. At Github add a new version-label (like `v3.3`) for issues with color-code ``#ededed`` at
     https://github.com/pyinstaller/pyinstaller/labels
 
 19. Update the `website <https://github.com/pyinstaller/pyinstaller.github.io>`_, 
