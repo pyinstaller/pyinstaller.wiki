@@ -62,5 +62,9 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 <tr><td><a href="https://www.torproject.org/projects/obfsproxy.html.en">obfsproxy</a></td><td>OK</td><td>Works with PyInstaller 2.1+ developmental branch.</td></tr>
 <tr><td>chatterbot</td><td>erro</td><td></td></tr>
 <tr><td>pyecharts</td><td>erro</td><td></td></tr>
+<tr><td>selenium</td><td>OK</td><td></td></tr>
+<tr><td>splinter</td><td>OK</td><td></td></tr>
+<tr><td>six</td><td>OK</td><td></td></tr>
+<tr><td>pyaes</td><td>OK</td><td></td></tr>
 
 </table>
