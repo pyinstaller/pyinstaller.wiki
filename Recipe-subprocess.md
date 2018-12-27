@@ -97,7 +97,7 @@ This behavior is Windows specific and does not respect "PATH" loading order, the
 
 More details on [issue 3795](https://github.com/pyinstaller/pyinstaller/issues/3795).
 Possible fix: call this shim early in your program:
-```
+```python
 import sys
 if sys.platform == "win32":
     import ctypes
