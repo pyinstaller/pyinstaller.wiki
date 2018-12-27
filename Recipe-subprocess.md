@@ -90,3 +90,16 @@ import subprocess
 subprocess.Popen("myexecutable.exe", close_fds=True)
 """Now my Python code can exit, and none of its file handles will remain open."""
 ```
+## Windows DLL loading order
+In the bootloader, PyInstaller calls [SetDllDirectory](https://docs.microsoft.com/en-us/windows/desktop/api/winbase/nf-winbase-setdlldirectorya) for some ctypes module to work as expected.
+
+This behavior is Windows specific and does not respect "PATH" loading order, the PyInstaller Dlls will be loaded **first**, regardless of **PATH**.
+
+More details on [issue 3795](https://github.com/pyinstaller/pyinstaller/issues/3795).
+Possible fix: call this shim early in your program:
+```
+import sys
+if sys.platform == "win32":
+    import ctypes
+    ctypes.windll.kernel32.SetDllDirectoryA(None)
+```
