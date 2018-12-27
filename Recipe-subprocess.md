@@ -1,3 +1,7 @@
+# Windows workarounds
+
+## Invoking
+
 Calling `subprocess.Popen` or one its its variants requires care when using Pyinstaller; [issue 1339](https://github.com/pyinstaller/pyinstaller/issues/1339) gives an example of these difficulties. The following function provides workarounds for several common problems in Windows:
 * `subprocess.Popen` will pop up a command window by default when run from Pyinstaller with the `--noconsole` option.
 * Windows doesn't search the path by default.
@@ -73,18 +77,16 @@ if __name__ == '__main__':
         except OSError as e:
             f.write('Failed: ' + str(e))
 ```
-___
-#### Exes created by PyInstaller on Windows let a lock lingering when terminating after creating a child process ####
 
-There a behavior of exes produced with PyInstaller, specifically on Windows: the subprocess launched by subprocess.Popen inherits open filehandles from the parent, and _this includes the filehandle opened for the parent's own executable file_.
+## Dangling file handles
 
-What it means, is that if in your python code you want to create a new process and then terminate the parent, the parent doesn't disappear completely: there is still a lock remaining on the exe of the parent. One of the consequences is that you can't delete/modify the parent exe from the child's process (like, you can't use a child exe to update the first one).
+On Windows under PyInstaller, the subprocess launched by `subprocess.Popen` inherits open filehandles from the parent, and _this includes the filehandle opened for the parent's own executable file_. Therefore, if your Python code (the parent) creates a new process (the child), then the parent terminates, the parent doesn't disappear completely: there is still a lock remaining on the `.exe` of the parent. One of the consequences is that you can't delete/modify the parent `.exe` from the child's process (like, you can't use a child `.exe` to update the first one).
 
-On Linux and Darwin you can get away with a simple call to subprocess.Popen. On windows you need to add the option `close_fds=True` in your subprocess.Popen call:
+On Linux and Darwin you can get away with a simple call to `subprocess.Popen`. On Windows you need to add the option `close_fds=True` in your `subprocess.Popen` call:
 
 ```python
 import subprocess
 
 subprocess.Popen("myexecutable.exe", close_fds=True)
-""" Now my python code can exit, and no nothing of itself will remain lingering """
+"""Now my Python code can exit, and none of its file handles will remain open."""
 ```
