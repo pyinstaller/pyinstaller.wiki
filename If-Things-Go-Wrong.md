@@ -13,7 +13,7 @@ it is **critical** to understand this:
 2. **You application can not import some module, list modules, find data files, etc.**<br/>This kind of problems has to be solved within our application by:
 
     * adapting your application to be frozen (see the manual)
-    * If generic parts of your application are effected (e.g. commonly used packages like Tkinter, GTK, QT), adding a runtime-hook will help others users
+    * If generic parts of your application are affected (e.g. commonly used packages like Tkinter, GTK, QT), adding a runtime-hook will help others users
 
 Prior to solving _"Type 2"_ problems, you need to ensure there are no _"Type 1"_ problems. You first of all you need to find out which type of problem you are facing. See [Before submitting a report](How-to-Report-Bugs#before-submitting-a-report) for how to do this.
 
