@@ -1,6 +1,6 @@
 ## Packaging from setuptools entry point
 
-`setuptools`/`pkg_resources` have a feature called [Automatic Script Creation](https://pythonhosted.org/setuptools/setuptools.html?highlight=creation#automatic-script-creation). If your Python package is using this feature to create console or gui scripts, you will have a hard time packaging this with PyInstaller. The reason for this is that the generated script basically looks like this one:
+`setuptools`/`pkg_resources` have a feature called [Automatic Script Creation](https://setuptools.readthedocs.io/en/latest/setuptools.html#automatic-script-creation). If your Python package is using this feature to create console or gui scripts, you will have a hard time packaging this with PyInstaller. The reason for this is that the generated script basically looks like this one:
 
 ```python
 from pkg_resources import load_entry_point
