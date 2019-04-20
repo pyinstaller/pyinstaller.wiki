@@ -26,6 +26,7 @@ Let us know if PyInstaller works for your project.
 * [Playscii](http://vectorpoem.com/playscii/) - an ASCII art and game creation tool.
 * [Promethease](http://www.promethease.com) - Tool to build a report based on [SNPedia](http://www.snpedia.com/) and a file of genotypes.
 * [PyCAM](http://pycam.sourceforge.net/) - Toolpath Generator for 3-Axis CNC Machining
+* [PyCompress](http://pycompress.github.io/) - A lossless image compression tool, ideal for people looking to cut down image sizes for efficient use on the web.
 * [PyLANs](https://launchpad.net/pylans) - A peer-2-peer virtual lan (VPN) program.
 * [PySpeedTest](https://github.com/mishaturnbull/PySpeedTest) - A network speed tester that tests continually.
 * [PyUpdater](https://github.com/JMSwag/PyUpdater) - Pyinstaller Auto Update Framework.
