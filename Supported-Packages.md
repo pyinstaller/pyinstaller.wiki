@@ -48,6 +48,7 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 <tr><td><a href="http://pythonnet.sourceforge.net/">Python for .NET</a></td><td>OK</td><td>Reported to work correctly with 2.0.</td></tr>
 <tr><td>PySide</td><td>partial</td><td>Qt plugins are not handled.</td></tr>
 <tr><td>pandas</td><td>OK</td><td></td></tr>
+<tr><td>python-chess</td><td>OK</td><td>Tested on Linux and Windows</td></tr>
 <tr><td>pytz</td><td>OK</td><td></td></tr>
 <tr><td>PyWin32</td><td>OK</td><td></td></tr>
 <tr><td>pywinauto</td><td>OK</td><td></td></tr>
