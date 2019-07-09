@@ -74,7 +74,7 @@ Full Release Process
 
    a. To learn if it is necessary to recompile the bootloaders you may use::
 
-        git log --oneline -- bootloader/ PyInstaller/bootloader/
+        git log --oneline master..HEAD -- bootloader/ PyInstaller/bootloader/
 
    b. You may want to use the ``Vagrantfile`` accompanying the
       bootloader sources to build for other platforms. Have a look at
@@ -92,7 +92,7 @@ Now we start with the main release process.
 
       version=3.1
 
-7. Create the **release branch**::
+7. Create the **release branch** ::
 
       git checkout -b release/$version
 
@@ -106,24 +106,30 @@ Now we start with the main release process.
    - run some checks,
    - ask you a few questions - required version, ...
    - remove `.devN` from the version string
-   - update date, version and changes (from towncrier) in ``doc/CHANGES.rst``
+   - update date, version and changes (using towncrier) in ``doc/CHANGES.rst``
 
+8. **Review ``CHANGES.rst``** to ensure all relevant changes are mentioned.
 
-9. Update **``doc/CHANGES.rst``** and **``doc/CREDITS.rst``**.
-
-   Review `CHANGES.rst`` to ensure all relevant changes are mentioned.
    Sort and clean up the entries.
 
-   Credits should be updated based on merged pull requests.
+   a. Check if the file is valid reStructuredText by running::
 
-   a. Check if the files are valid reStructuredText by running::
-
-       make -C doc/ html
-       xdg-open doc/_build/html/CHANGES.html  # opens file in your web-browser
+         make -C doc/ html
+         xdg-open doc/_build/html/CHANGES.html  # opens file in your web-browser
       
-    b. If everything is fine, commit::
+   b. If everything is fine, commit::
 
-       git commit --amend doc/CHANGES.rst -C ORIG_HEAD
+         git commit --amend doc/CHANGES.rst -C ORIG_HEAD
+
+9. Update **``doc/CREDITS.rst``**.
+
+   Credits should be updated based on merged pull requests::
+
+      git shortlog --summary --numbered master..HEAD
+
+   Ensure the file is valid reStructuredText by running and,
+   if everything is fine, commit::
+
        git commit -m "Update CREDITS for release $version" doc/CREDITS.rst
 
 10. In the **README**, update the URLs to include the current version
@@ -134,18 +140,18 @@ Now we start with the main release process.
 
     b. Again, check if the files are valid reStructuredText by running::
 
-        rst2html README.rst > /tmp/README.html
-        xdg-open /tmp/README.html  # opens file in your web-browser
+          rst2html.py README.rst > /tmp/README.html
+          xdg-open /tmp/README.html  # opens file in your web-browser
 
     c. If everything is fine, commit::
 
-        git commit -m 'Update versions in README.' README.rst 
-        README_CHANGE=$(git rev-parse --short HEAD) # remember this commit
+          git commit -m 'Update versions in README.' README.rst 
+          README_CHANGE=$(git rev-parse --short HEAD) # remember this commit
 
 11. Rebuild the **man-pages** and commit them::
 
     make PYINSTALLER_DO_RELEASE=1 -C doc/ man
-    git commit -m "Doc: Rebuild man-pages for release $version" doc/
+    git commit -m "Doc: Rebuild man-pages for release $version." doc/
 
 12. Adjust whatever else is required for the release *now*.
 
@@ -169,19 +175,15 @@ Now we start with the main release process.
 
     ::
 
+      export PYINSTALLER_CODESIGNING_ID=$(git config --get user.signingkey)
       release # zest.releaser command
-
-    Note: Due to a bug in zest.releaser, the .asc will not be uploaded.
-       For now you need to run twine yourself like this::
-
-        cd /tmp/PyInstaller-v$version-*/gitclone/dist
-        twine upload -r testpypi --sign PyInstaller-$version*.{whl,tar.gz}*
-        twine upload --sign PyInstaller-$version*.{whl,tar.gz}*
 
     Submit to testpypi first! You can not change any file after you've
     uploaded it to PyPI!
 
-15. Push the  changes::
+    Remember the checkout location ``release`` reports.
+
+15. Push the changes::
 
        git push --follow-tags origin master
 
@@ -194,16 +196,19 @@ Now we start with the main release process.
 
          See https://pyinstaller.readthedocs.io/en/vVERSION/CHANGES.html for Changelog.
 
-    c. Upload the `.tar.gz`- and `.zip`-archives and GPG-signatures
+    c. Upload the `.tar.gz` archives and GPG-signatures
        that where uploaded to |PyInstaller@PyPI|_
+
+       You can find these file in the `dist/` directory of the
+       checkout location ``release`` reported (see above).
 
        Note: If you are using stuff like RequestBlocker or NoScript in
        your web-browser, mind to allow some additional access.
 
-17. At `readthedocs <https://readthedocs.org/dashboard/pyinstaller/versions/>`_ verify that
+17. At `readthedocs <https://readthedocs.org/projects/pyinstaller/versions/>`_ verify that
     the new release tag as marked as "active".
     If the current tag is missing, manually rebuild "latest" on the
-    `Builds <thttps://readthedocs.org/projects/pyinstaller/builds/>`_ page.
+    `Builds <https://readthedocs.org/projects/pyinstaller/builds/>`_ page.
 
 18. At Github add a new version-label (like `v3.3`) for issues with color-code ``#ededed`` at
     https://github.com/pyinstaller/pyinstaller/labels
