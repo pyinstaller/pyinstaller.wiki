@@ -34,12 +34,10 @@ Many Python packages conditionally import some other packages. So to achieve sli
 
 1. **What about `.egg` files?**<br/> PyInstaller fully supports .egg files: they are bundled as-is. In one-dir mode, you will see them on the filesystem; in one-file mode, they will be unpacked within the temporary directory along with dynamic libraries. This is actually a workaround, but it is better than nothing, and makes sure that all .egg features (eg: entry points, pkg_resources, etc.) work correctly. Notice that PyInstaller **does** inspect .egg files at build-time and correctly looks for dependencies they have.
 
-2. **What about [pkg_resources](http://peak.telecommunity.com/DevCenter/PkgResources)?**<br/> `pkg_resources` is currently not supported by PyInstaller. This means that an application using a library which uses the the `pkg_resources` API will probably not work out of the box. The only situation in which it works is when it's being used on .egg files (see above). For details follow [issue #183](https://github.com/pyinstaller/pyinstaller/issues/183).
-
-3. **If I make an executable with Pyinstaller, is it still possible to import new things that are on the `PYTHONPATH`?**<br/>
+2. **If I make an executable with Pyinstaller, is it still possible to import new things that are on the `PYTHONPATH`?**<br/>
 No and yes. `PYTHONPATH` is ignored, but you could evaluate it yourself and add the paths to sys.path. This is strongly discouraged, though, as it may lead to conflicts and thus problems which are very hard to track down.
 
-4. **If I make an executable with Pyinstaller, how can I run another Python script?**<br/>
+3. **If I make an executable with Pyinstaller, how can I run another Python script?**<br/>
 *Q: I have created an executable with Pyinstaller. My program tries to run another Python script using `subprocess.Popen(['python', 'myscript.py'])` (or something like that). When I run the executable on a machine where python is not installed, I get an error like "command python is not recognised".*<br/>
 A: You can not run an external Python script, as PyInstaller does not provide a `python` executable. You have some options to work around this: a) make an executable out of the other script, too, b) install Python on the target machine (in which case PyInstaller would be some kind of superfluous), c) import the other script as a module and run the functionality from the first script, or d) `fork` your program and import and run the other script in the forked process.
 
