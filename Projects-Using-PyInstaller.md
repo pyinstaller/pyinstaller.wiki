@@ -1,6 +1,7 @@
 Let us know if PyInstaller works for your project.
 
 * [ActivityWatch](https://github.com/ActivityWatch/activitywatch) - cross-platform automated time-tracking application with a focus on extendability and privacy. 
+* [AppStudio](https://www.appstudio.dev) - A complete dev environment for making iOS, Android and Desktop apps, programmed in JavaScript or BASIC.
 * [Bitmask](https://leap.se/git/bitmask_client.git) - desktop client for the services offered by the [LEAP Platform](https://leap.se/de/docs/platform)
 * [Borg Backup](https://borgbackup.github.io/) - a deduplicating backup program supporting compression and authenticated encryption.
 * [Conan.io](https://conan.io/) - C/C++ portable package manager for developers.
