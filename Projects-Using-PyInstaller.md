@@ -23,6 +23,7 @@ Let us know if PyInstaller works for your project.
 * [MCEdit](http://www.mcedit.net/) - Open source world editor for the popular game Minecraft.
 * [monitowl-agent](https://github.com/whitehats/monitowl-agent) - [MonitOwl.com](http://monitowl.com) Agent software.
 * [OpenLP](http://openlp.org/) - Free church presentation software, or lyrics projection software.
+* [Persepolis Download Manager](https://persepolisdm.github.io/) - Persepolis is a download manager & a GUI for Aria2. It's written in Python.
 * [pdfposter, pdfbook, pdfjoin](http://pythonhosted.org/pdftools.pdfposter/)
 * [Playscii](http://vectorpoem.com/playscii/) - an ASCII art and game creation tool.
 * [Promethease](http://www.promethease.com) - Tool to build a report based on [SNPedia](http://www.snpedia.com/) and a file of genotypes.
