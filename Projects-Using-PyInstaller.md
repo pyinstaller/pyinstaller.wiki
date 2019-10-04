@@ -32,6 +32,7 @@ Let us know if PyInstaller works for your project.
 * [PyLANs](https://launchpad.net/pylans) - A peer-2-peer virtual lan (VPN) program.
 * [PySpeedTest](https://github.com/mishaturnbull/PySpeedTest) - A network speed tester that tests continually.
 * [PyUpdater](https://github.com/JMSwag/PyUpdater) - Pyinstaller Auto Update Framework.
+* [SciHubEVA](https://github.com/leovan/SciHubEVA) - A Cross Platform Sci-Hub GUI Application.
 * [SOFA](http://www.sofastatistics.com/) - User-friendly, open-source statistics, analysis, and reporting package.
 * [Symphytum](https://github.com/giowck/symphytum) - Easy-to-use personal database software.
 * [Volatility Framework](https://code.google.com/p/volatility/) - An advanced memory forensics framework.
