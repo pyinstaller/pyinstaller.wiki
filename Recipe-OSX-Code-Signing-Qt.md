@@ -122,7 +122,7 @@ def main(args: List[str]) -> int:
             for file in move_contents_to_resources(folder):
                 try:
                     fix_dll(file)
-                except ValueError:
+                except (ValueError, IsADirectoryError):
                     continue
             shutil.rmtree(folder)
             create_symlink(folder)
