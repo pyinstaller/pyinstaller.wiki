@@ -16,9 +16,10 @@ Content of the **fix_app_qt_folder_names_for_codesign.py** file:
 import os
 import shutil
 import sys
-from macholib.MachO import MachO
 from pathlib import Path
 from typing import Generator, List, Optional
+
+from macholib.MachO import MachO
 
 
 def create_symlink(folder: Path) -> None:
@@ -30,7 +31,7 @@ def create_symlink(folder: Path) -> None:
     # PyQt5/Qt/qml/QtQml/Models.2
     root = str(sibbling).partition("Contents")[2].lstrip("/")
     # ../../../../
-    backward = "../" * (root.count("/") + 1)
+    backward = "../" * len(root.split("/"))
     # ../../../../Resources/PyQt5/Qt/qml/QtQml/Models.2
     good_path = f"{backward}Resources/{root}"
 
@@ -61,7 +62,7 @@ def fix_dll(dll: Path) -> None:
     # Resources/PyQt5/Qt/qml/QtQuick/Controls.2/Fusion
     root = str(dll.parent).partition("Contents")[2][1:]
     # /../../../../../../..
-    backward = "/.." * (root.count("/") + 1)
+    backward = "/.." * len(root.split("/"))
     # /../../../../../../../MacOS
     good_path = f"{backward}/MacOS"
 
@@ -82,7 +83,7 @@ def find_problematic_folders(folder: Path) -> Generator[Path, None, None]:
         if not path.is_dir() or path.is_symlink():
             # Skip simlinks as they are allowed (even with a dot)
             continue
-        if path.name == "qml":
+        if "." in path.name:
             yield path
         else:
             yield from find_problematic_folders(path)
@@ -99,6 +100,7 @@ def move_contents_to_resources(folder: Path) -> Generator[Path, None, None]:
             yield from move_contents_to_resources(path)
         else:
             sibbling = Path(str(path).replace("MacOS", "Resources"))
+            sibbling.parent.mkdir(parents=True, exist_ok=True)
             shutil.move(path, sibbling)
             yield sibbling
 
@@ -107,7 +109,6 @@ def main(args: List[str]) -> int:
     """
     Fix the application to allow codesign (NXDRIVE-1301).
     Take one or more .app as arguments: "Nuxeo Drive.app".
-
     To overall process will:
         - move problematic folders from MacOS to Resources
         - fix the DLLs lookup paths
@@ -119,7 +120,10 @@ def main(args: List[str]) -> int:
         path = Path(app) / "Contents" / "MacOS"
         for folder in find_problematic_folders(path):
             for file in move_contents_to_resources(folder):
-                fix_dll(file)
+                try:
+                    fix_dll(file)
+                except ValueError:
+                    continue
             shutil.rmtree(folder)
             create_symlink(folder)
             print(f" !! Fixed {folder}")
@@ -129,4 +133,4 @@ def main(args: List[str]) -> int:
 if __name__ == "__main__":
     sys.exit(main(sys.argv[1:]))
 ```
-Usage: `python3.6 fix_app_qt_folder_names_for_codesign.py myapp.app`
+Usage: `python3 fix_app_qt_folder_names_for_codesign.py myapp.app`
