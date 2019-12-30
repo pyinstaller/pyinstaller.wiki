@@ -12,7 +12,7 @@ It takes one or more .app as arguments. The overall process will:
 
 Content of the **fix_app_qt_folder_names_for_codesign.py** file:
 ```python
-# coding: utf-8
+# -*- coding: utf-8 -*-
 import os
 import shutil
 import sys
@@ -31,7 +31,7 @@ def create_symlink(folder: Path) -> None:
     # PyQt5/Qt/qml/QtQml/Models.2
     root = str(sibbling).partition("Contents")[2].lstrip("/")
     # ../../../../
-    backward = "../" * len(root.split("/"))
+    backward = "../" * (root.count("/") + 1)
     # ../../../../Resources/PyQt5/Qt/qml/QtQml/Models.2
     good_path = f"{backward}Resources/{root}"
 
@@ -62,7 +62,7 @@ def fix_dll(dll: Path) -> None:
     # Resources/PyQt5/Qt/qml/QtQuick/Controls.2/Fusion
     root = str(dll.parent).partition("Contents")[2][1:]
     # /../../../../../../..
-    backward = "/.." * len(root.split("/"))
+    backward = "/.." * (root.count("/") + 1)
     # /../../../../../../../MacOS
     good_path = f"{backward}/MacOS"
 
@@ -96,7 +96,7 @@ def move_contents_to_resources(folder: Path) -> Generator[Path, None, None]:
     for path in folder.iterdir():
         if path.is_symlink():
             continue
-        if path.is_dir():
+        if path.name == "qml":
             yield from move_contents_to_resources(path)
         else:
             sibbling = Path(str(path).replace("MacOS", "Resources"))
