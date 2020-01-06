@@ -40,3 +40,8 @@ Let us know if PyInstaller works for your project.
 * [Watchmaker](https://github.com/plus3it/watchmaker) - Utility to help bring systems into compliance with DISA STIGs.
 * [Web Archiving Integration Layer (WAIL)](http://matkelly.com/wail/) ([src](https://github.com/machawk1/wail)) - Cross-platform PC-based personal web archiving suite wrapping Internet Archive's [Wayback](https://github.com/iipc/openwayback) and [Heritrix](https://github.com/internetarchive/heritrix3).
 * [Woo](https://launchpad.net/woo) - Framework primarily for mechanics granular materials.
+
+# Companies using PyInstaller
+
+* [Docker] - In [Docker Compose](https://github.com/docker/compose).
+* [Nuxeo] - In [Nuxeo Drive](https://github.com/nuxeo/nuxeo-drive).
