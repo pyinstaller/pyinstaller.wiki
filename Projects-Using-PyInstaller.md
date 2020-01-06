@@ -43,5 +43,5 @@ Let us know if PyInstaller works for your project.
 
 # Companies using PyInstaller
 
-* [Docker] - In [Docker Compose](https://github.com/docker/compose).
-* [Nuxeo] - In [Nuxeo Drive](https://github.com/nuxeo/nuxeo-drive).
+* [Docker](https://www.docker.com/) ([Crunchbase](https://www.crunchbase.com/organization/docker)) - In [Docker Compose](https://github.com/docker/compose).
+* [Nuxeo](https://www.nuxeo.com/) ([Crunchbase](https://www.crunchbase.com/organization/nuxeo)) - In [Nuxeo Drive](https://github.com/nuxeo/nuxeo-drive).
