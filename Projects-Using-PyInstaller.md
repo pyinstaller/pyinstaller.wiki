@@ -10,6 +10,7 @@ Let us know if PyInstaller works for your project.
 * [Encompass](https://github.com/mazaclub/encompass) - Lightweight Multicoin, extendable wallet
 * [Flintrock](https://github.com/nchammas/flintrock) - A command-line tool for launching Apache Spark clusters.
 * [fman](https://fman.io) - Dual-pane file manager for Windows, Mac and Linux. Based on PyQt.
+* [Gaphor](https://github.com/gaphor/gaphor) - The simple modeling tool.
 * [GNUmed](http://www.gnumed.org/) - Open source Electronic Medical Record software.
 * [Gourmet Recipe Manager](http://thinkle.github.io/gourmet/) - A recipe-organizer.
 * [GRR Rapid Response](https://github.com/google/grr) - An incident response framework focused on remote live forensics.
