@@ -45,4 +45,6 @@ Let us know if PyInstaller works for your project.
 # Companies using PyInstaller
 
 * [Docker](https://www.docker.com/) ([Crunchbase](https://www.crunchbase.com/organization/docker)) - In [Docker Compose](https://github.com/docker/compose).
+* [CarbonBlack](https://www.carbonblack.com/) - in approx. 20 project, esp. "connectors"
+* Google - in e.g. [GRR Rapid Response](https://github.com/google/grr)
 * [Nuxeo](https://www.nuxeo.com/) ([Crunchbase](https://www.crunchbase.com/organization/nuxeo)) - In [Nuxeo Drive](https://github.com/nuxeo/nuxeo-drive).
