@@ -150,8 +150,8 @@ Now we start with the main release process.
 
 11. Rebuild the **man-pages** and commit them::
 
-    make PYINSTALLER_DO_RELEASE=1 -C doc/ man
-    git commit -m "Doc: Rebuild man-pages for release $version." doc/
+      make PYINSTALLER_DO_RELEASE=1 -C doc/ man
+      git commit -m "Doc: Rebuild man-pages for release $version." doc/
 
 12. Adjust whatever else is required for the release *now*.
 
