@@ -15,6 +15,7 @@ Let us know if PyInstaller works for your project.
 * [Gourmet Recipe Manager](http://thinkle.github.io/gourmet/) - A recipe-organizer.
 * [GRR Rapid Response](https://github.com/google/grr) - An incident response framework focused on remote live forensics.
 * [GSDView](https://github.com/avalentino/gsdview) - A viewer for geo-spatial data.
+* [Hitomi Downloader](https://github.com/KurtBestor/Hitomi-Downloader) - Desktop application to download images/videos/music/text from various sites.
 * [isk-daemon](https://github.com/ricardocabral/iskdaemon) - Open source database server capable of adding content-based (visual) image searching to any image related website or software.
 * [Infection Monkey](www.infectionmonkey.com) - Open source breach and attack simulation tool. Agent runs on Linux and Windows machines.
 * [Jpylyzer](https://github.com/openpreserve/jpylyzer) - JP2 (JPEG 2000 Part 1) validator and properties extractor.
