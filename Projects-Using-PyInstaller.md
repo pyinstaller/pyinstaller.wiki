@@ -43,6 +43,7 @@ Let us know if PyInstaller works for your project.
 * [Watchmaker](https://github.com/plus3it/watchmaker) - Utility to help bring systems into compliance with DISA STIGs.
 * [Web Archiving Integration Layer (WAIL)](http://matkelly.com/wail/) ([src](https://github.com/machawk1/wail)) - Cross-platform PC-based personal web archiving suite wrapping Internet Archive's [Wayback](https://github.com/iipc/openwayback) and [Heritrix](https://github.com/internetarchive/heritrix3).
 * [Woo](https://launchpad.net/woo) - Framework primarily for mechanics granular materials.
+* [NVIDIA Auto Installer for Fedora](https://github.com/t0xic0der/nvidia-auto-installer-for-fedora/) - A CLI tool which lets you install proprietary NVIDIA drivers and much more easily on Fedora 32 and above ([Read more](https://ask.fedoraproject.org/t/tool-nvidia-easy-automatic-driver-installer-for-fedora-32-workstation-or-above/7279))
 
 # Companies using PyInstaller
 
