@@ -34,8 +34,8 @@ Preparation
 3. Install the requirements listed in ``tests/requirements-developer.txt``.
    You may want to use a virtual environment (and activate it).
 
-Doing a Prerelease
-==========================
+Doing a Prerelease (out-dated)
+===============================
 
 Prerelease is useful if you want to publish PyInstaller to PyPI_ for
 testing. This prereleases might be installed by users. This command
@@ -45,7 +45,7 @@ PyInstaller`.
 * Run the following script. It will asks you a few questions. It also
   creates git tag, tarball and uploads tarball to PyPI::
 
-      ./scripts/do_release
+      ./scripts/do_release  # needs to be reviewed!
 
 * Increment `devN` version number in file `./PyInstaller/__init__.py`.
   For example `3.0.dev6 -> 3.0.dev7`
@@ -85,7 +85,7 @@ Full Release Process
 5. Continuous integration tests should pass.
 
 
-Now we start with the main release process.
+**Now we start with the main release process:**
 
 
 6. Set a shell variable to be able to copy-and-paste the remaining snippets, e.g.::
@@ -143,7 +143,12 @@ Now we start with the main release process.
           rst2html.py README.rst > /tmp/README.html
           xdg-open /tmp/README.html  # opens file in your web-browser
 
-    c. If everything is fine, commit::
+    c. Check if PyPI will accept the Readme and the distribution is fine::
+
+          python setup.py sdist --dist-dir=/tmp/pyi-$version
+          twine check /tmp/pyi-$version/*
+
+    d. If everything is fine, commit::
 
           git commit -m 'Update versions in README.' README.rst 
           README_CHANGE=$(git rev-parse --short HEAD) # remember this commit
@@ -167,19 +172,18 @@ Now we start with the main release process.
         git gui # In the context-menu select "Use Local Version"
         git commit -m "Release $version."
 
-14. Run the release script ``release`` and it will do:
-
-    - create a signed tag for the released version
-    - create and sign source archives 
-    - uploads them to PyPI
-
-    ::
+14. *Tag and upload release* by running::
 
       export PYINSTALLER_CODESIGNING_ID=$(git config --get user.signingkey)
       release # zest.releaser command
 
-    Submit to testpypi first! You can not change any file after you've
-    uploaded it to PyPI!
+    This will:
+    - create a signed tag for the released version
+    - create and sign source archive(s)
+    - upload them to TestPyPI and PyPI
+
+    Submit to `testpypi <https://test.pypi.org>`_ first! 
+    You can not change any file after you've uploaded it to PyPI!
 
     Remember the checkout location ``release`` reports.
 
