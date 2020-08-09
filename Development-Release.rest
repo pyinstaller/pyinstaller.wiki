@@ -172,12 +172,13 @@ Full Release Process
         git gui # In the context-menu select "Use Local Version"
         git commit -m "Release $version."
 
-14. *Tag and upload release* by running::
+14. **Tag and upload release** by running::
 
       export PYINSTALLER_CODESIGNING_ID=$(git config --get user.signingkey)
       release # zest.releaser command
 
     This will:
+
     - create a signed tag for the released version
     - create and sign source archive(s)
     - upload them to TestPyPI and PyPI
@@ -196,9 +197,10 @@ Full Release Process
     a. Go to the `PyInstaller tags page
        <https://github.com/pyinstaller/pyinstaller/tags>`_
 
-    b. Edit the latest `tag` details. Just point to the Changelog in the manual::
+    b. Edit the latest `tag` details. Just point to the Changelog in the manual:
 
-         See https://pyinstaller.readthedocs.io/en/vVERSION/CHANGES.html for Changelog.
+         You can find a detailed list of changes in this release in the
+         [change log section of the manual](https://pyinstaller.readthedocs.io/en/v4.0/CHANGES.html).
 
     c. Upload the `.tar.gz` archives and GPG-signatures
        that where uploaded to |PyInstaller@PyPI|_
@@ -206,15 +208,17 @@ Full Release Process
        You can find these file in the `dist/` directory of the
        checkout location ``release`` reported (see above).
 
-       Note: If you are using stuff like RequestBlocker or NoScript in
-       your web-browser, mind to allow some additional access.
+       Note: If you are using privacy protecting add-ons
+       like RequestBlocker or NoScript 
+       in your web-browser,
+       mind to allow some additional access.
 
 17. At `readthedocs <https://readthedocs.org/projects/pyinstaller/versions/>`_ verify that
     the new release tag as marked as "active".
     If the current tag is missing, manually rebuild "latest" on the
     `Builds <https://readthedocs.org/projects/pyinstaller/builds/>`_ page.
 
-18. At Github add a new version-label (like `v3.3`) for issues with color-code ``#ededed`` at
+18. At Github add a new version-label (like `version:4.1`) for issues with color-code ``#ededed`` at
     https://github.com/pyinstaller/pyinstaller/labels
 
 19. Update the `website <https://github.com/pyinstaller/pyinstaller.github.io>`_, 
@@ -262,6 +266,7 @@ Now we are going to perform some **post-release** steps:
        git push --follow-tags origin develop master
        git branch -d release/$version
 
+
 Hotfix Release Process
 =============================
 
@@ -287,7 +292,6 @@ Hotfix Release Process
 
 
 9. Normally there is no need to rebuild the manual.
-
 
 
 13. Complete the release:
