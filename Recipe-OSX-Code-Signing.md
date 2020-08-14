@@ -20,10 +20,9 @@ App bundles created by PyInstaller can be code signed on OS X.
    </plist>
    ```
 1. Use your certificate name in the following command to sign the .app bundle that pyinstaller created:
-
-  ```
-codesign -s "Code Signing Test" MyAppName.app
-```
+   ```
+   codesign -s "Code Signing Test" MyAppName.app
+   ```
 
 ## Common Issues
 Some common error messages of `codesign` utility and how to solve them.
