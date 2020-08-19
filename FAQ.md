@@ -61,7 +61,7 @@ A: You can not run an external Python script, as PyInstaller does not provide a 
    * [MacPorts](https://www.macports.org/)
    * [Homebrew](http://mxcl.github.com/homebrew/)
    * [pyenv](https://github.com/yyuu/pyenv)
-     * You would need to specify `PYTHON_CONFIGURE_OPTS="--enable-shared"` when building a Python version for PyInstaller
+     * You would need to specify `PYTHON_CONFIGURE_OPTS="--enable-framework"` when building a Python version for PyInstaller
 
 2. **Created binary does not work on Mac OS X and I get message like**<br/>`This program needs access to the screen. Please run with 'pythonw', not 'python', and only when you are logged in on the main display of your Mac.`<br/>This happens when you develop a GUI application for Mac. For GUI applications you need to use the precompiled bootloader linked with graphical Mac OS Xlibraries. You could do that with option `--windowed`.
 
