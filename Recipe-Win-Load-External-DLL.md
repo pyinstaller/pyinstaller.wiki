@@ -11,13 +11,17 @@ import ctypes
 import os
 import sys
 
-# Override dll search path.
-ctypes.windll.kernel32.SetDllDirectoryW(YOUR_PATH_WITH_EXTERNAL_DLL)
-# Init code to load external dll
-ctypes.CDLL('library.dll')
-# ...
-# Restore dll search path.
-ctypes.windll.kernel32.SetDllDirectoryW(sys._MEIPASS)
+if hasattr(sys, '_MEIPASS'): # if _MEIPASS is used by pyinstaller
+    # Override dll search path.
+    ctypes.windll.kernel32.SetDllDirectoryW(YOUR_PATH_WITH_EXTERNAL_DLL)
+    # Init code to load external dll
+    ctypes.CDLL('library.dll')
+    # ...
+    # Restore dll search path.
+    ctypes.windll.kernel32.SetDllDirectoryW(sys._MEIPASS)
+else: # otherwise, just use LoadLibrary straight ahead
+    ctypes.CDLL('library.dll')
+    # ...
 ```
 
 ## Links
