@@ -5,6 +5,7 @@ Let us know if PyInstaller works for your project.
 * [Bitmask](https://leap.se/git/bitmask_client.git) - desktop client for the services offered by the [LEAP Platform](https://leap.se/de/docs/platform)
 * [Borg Backup](https://borgbackup.github.io/) - a deduplicating backup program supporting compression and authenticated encryption.
 * [Conan.io](https://conan.io/) - C/C++ portable package manager for developers.
+* [Crispy](https://github.com/mretegan/crispy) - A graphical user interface to perform spectroscopy calculations.
 * [CurveExpert](http://www.curveexpert.net/) - A cross-platform solution for curve fitting and data analysis.
 * [Docker Compose](https://docs.docker.com/compose/) - A tool for defining and running multi-container Docker applications.
 * [Encompass](https://github.com/mazaclub/encompass) - Lightweight Multicoin, extendable wallet
