@@ -9,6 +9,7 @@ Let us know if PyInstaller works for your project.
 * [CurveExpert](http://www.curveexpert.net/) - A cross-platform solution for curve fitting and data analysis.
 * [Docker Compose](https://docs.docker.com/compose/) - A tool for defining and running multi-container Docker applications.
 * [Encompass](https://github.com/mazaclub/encompass) - Lightweight Multicoin, extendable wallet
+* [EteSync DAV](https://github.com/etesync/etesync-dav) - A DAV bridge for EteSync - an end-to-end encrypted sync for you data
 * [Flintrock](https://github.com/nchammas/flintrock) - A command-line tool for launching Apache Spark clusters.
 * [fman](https://fman.io) - Dual-pane file manager for Windows, Mac and Linux. Based on PyQt.
 * [Gaphor](https://github.com/gaphor/gaphor) - The simple modeling tool.
@@ -50,5 +51,6 @@ Let us know if PyInstaller works for your project.
 
 * [Docker](https://www.docker.com/) ([Crunchbase](https://www.crunchbase.com/organization/docker)) - In [Docker Compose](https://github.com/docker/compose).
 * [CarbonBlack](https://www.carbonblack.com/) - in approx. 20 project, esp. "connectors"
+* [EteSync](https://www.etesync.com) - in the EteSync DAV bridge.
 * Google - in e.g. [GRR Rapid Response](https://github.com/google/grr)
 * [Nuxeo](https://www.nuxeo.com/) ([Crunchbase](https://www.crunchbase.com/organization/nuxeo)) - In [Nuxeo Drive](https://github.com/nuxeo/nuxeo-drive).
