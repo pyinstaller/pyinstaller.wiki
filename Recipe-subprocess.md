@@ -2,7 +2,7 @@
 
 ## Invoking
 
-Calling `subprocess.Popen` or one its its variants requires care when using Pyinstaller; [issue 1339](https://github.com/pyinstaller/pyinstaller/issues/1339) gives an example of these difficulties. The following function provides workarounds for several common problems in Windows:
+Calling `subprocess.Popen` or one of its variants requires care when using Pyinstaller; [issue 1339](https://github.com/pyinstaller/pyinstaller/issues/1339) gives an example of these difficulties. The following function provides workarounds for several common problems in Windows:
 * `subprocess.Popen` will pop up a command window by default when run from Pyinstaller with the `--noconsole` option.
 * Windows doesn't search the path by default.
 * Running this from the binary produced by Pyinstaller with the `--noconsole` option requires redirecting everything (stdin, stdout, stderr) to avoid an `OSError` exception: "[Error 6] the handle is invalid."
