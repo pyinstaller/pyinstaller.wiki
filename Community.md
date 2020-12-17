@@ -16,16 +16,22 @@ For information about the _"core"_ development, including tools and processes, p
 
 ### Mailing List
 
- * [PyInstaller Mailing List](http://groups-beta.google.com/group/PyInstaller), also available at [Gmane](http://dir.gmane.org/gmane.co
-mp.python.pyinstaller), [The Mail Archive](http://www.mail-archive.com/pyinstaller@googlegroups.com/) and [Nabble](http://pyinstaller.4
-7505.n6.nabble.com/)
- * To subscribe to the mailing list, send an empty e-mail to [pyinstaller+subscribe@googlegroups.com](mailto:pyinstaller+subscribe@goog
-legroups.com) (you don't need a Google account)
+ * [PyInstaller Mailing List][Mailing List], also available at [Gmane][Gname link], [The Mail Archive][Mail Archive] and [Nabble][Nabble link]
+ * To subscribe to the mailing list, send an empty e-mail to [pyinstaller+subscribe@googlegroups.com][Mailing List Email] *(you don't need a Google account)*
+
+
+[Gname link]: http://dir.gmane.org/gmane.comp.python.pyinstaller
+[Mailing List]: http://groups-beta.google.com/group/PyInstaller
+[Mail Archive]: http://www.mail-archive.com/pyinstaller@googlegroups.com/
+[Nabble link]: http://pyinstaller.47505.n6.nabble.com/
+[Mailing List Email]: mailto:pyinstaller+subscribe@googlegroups.com
 
 ### IRC Channel
 
-* IRC channel **#pyinstaller** at [freenode](http://freenode.net/), also available online at [IRC webchat](http://webchat.freenode.net/
-?channels=pyinstaller&prompt=1)
+* IRC channel **#pyinstaller** at [freenode][freenode], also available online at [IRC webchat][IRC chat]
+
+[freenode]: http://freenode.net/
+[IRC chat]: http://webchat.freenode.net/?channels=pyinstaller&prompt=1
 
 ### Maintainers
 
