@@ -97,7 +97,7 @@ Full Release Process
       git checkout -b release/$version
 
 
-8. **Update versions** in Source-code, Changelog, etc.::
+8. **Update versions** and changelog in Source-code, Changelog, etc.::
 
       prerelease # zest.releaser command
 
@@ -119,7 +119,7 @@ Full Release Process
       
    b. If everything is fine, commit::
 
-         git commit --amend doc/CHANGES.rst -C ORIG_HEAD
+         git commit --amend doc/CHANGES.rst -C HEAD
 
 9. Update **``doc/CREDITS.rst``**.
 
@@ -145,7 +145,7 @@ Full Release Process
 
     c. Check if PyPI will accept the Readme and the distribution is fine::
 
-          python setup.py sdist --dist-dir=/tmp/pyi-$version
+          python3 setup.py sdist --dist-dir=/tmp/pyi-$version
           twine check /tmp/pyi-$version/*
 
     d. If everything is fine, commit::
@@ -175,6 +175,7 @@ Full Release Process
 14. **Tag and upload release** by running::
 
       export PYINSTALLER_CODESIGNING_ID=$(git config --get user.signingkey)
+      echo $PYINSTALLER_CODESIGNING_ID
       release # zest.releaser command
 
     This will:
