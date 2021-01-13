@@ -1,6 +1,6 @@
 ### News
 
-* The latest stable version is [PyInstaller 4.1](https://pypi.python.org/pypi/PyInstaller). See the [Changelog](https://pyinstaller.readthedocs.io/en/stable/CHANGES.html) for details.
+* The latest stable version is [PyInstaller 4.2](https://pypi.python.org/pypi/PyInstaller). See the [Changelog](https://pyinstaller.readthedocs.io/en/stable/CHANGES.html) for details.
 * Parts of the wiki have been integrated into the [manual](https://pyinstaller.readthedocs.io/en/latest/). So if you are missing text which have been here earlier, please check there.
 
 **If you have problems to get your application running, please have a look at [[If Things Go Wrong]] and [[How to Report Bugs]]**
