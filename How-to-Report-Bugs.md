@@ -39,7 +39,7 @@ If a program get packaged fine, but the resulting application crashes, this most
 
    * On Windows use one of these tools:
       * Sysinternals [Process Monitor](http://technet.microsoft.com/de-de/sysinternals/bb896645) — use the "Not Found" search —,
-      * Sysinternals [Process Explorer](http://technet.microsoft.com/de-de/sysinternals/bb896653) or
+        [Process Explorer](http://technet.microsoft.com/de-de/sysinternals/bb896653) or
         [ListDLLs](http://technet.microsoft.com/de-de/sysinternals/bb896656)
       * [Dependency Walker](http://www.dependencywalker.com/)
 
