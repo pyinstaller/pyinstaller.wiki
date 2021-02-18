@@ -38,11 +38,11 @@ If a program get packaged fine, but the resulting application crashes, this most
      Mind redirecting stderr into a file (`2>/tmp/trace.log`).
 
    * On Windows use one of these tools:
-      * Sysinternals [Process Explorer](http://technet.microsoft.com/de-de/sysinternals/bb896653),
-        [ListDLLs](http://technet.microsoft.com/de-de/sysinternals/bb896656) or
-        [Process Monitor](http://technet.microsoft.com/de-de/sysinternals/bb896645)
+      * Sysinternals [Process Monitor](http://technet.microsoft.com/de-de/sysinternals/bb896645) — use the "Not Found" search —,
+      * Sysinternals [Process Explorer](http://technet.microsoft.com/de-de/sysinternals/bb896653) or
+        [ListDLLs](http://technet.microsoft.com/de-de/sysinternals/bb896656)
       * [Dependency Walker](http://www.dependencywalker.com/)
-      * [StraceNT](http://www.intellectualheaven.com/default.asp?BH=StraceNT)
+
 
  * If some data file (e.g. an icon or a language text) is missing, try to collect all data files, see [[Recipe Collect Data files]].
 
