@@ -27,6 +27,7 @@ Let us know if PyInstaller works for your project.
 * [Legendary](https://github.com/derrod/legendary) - A free and open-source replacement for the Epic Games Launcher.
 * [MCEdit](http://www.mcedit.net/) - Open source world editor for the popular game Minecraft.
 * [monitowl-agent](https://github.com/whitehats/monitowl-agent) - [MonitOwl.com](http://monitowl.com) Agent software.
+* [mitmproxy](https://github.com/mitmproxy/mitmproxy) - An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.
 * [Nuxeo Drive](https://github.com/nuxeo/nuxeo-drive) - Cross-platform desktop synchronization client for Nuxeo (PyQt/QML).
 * [OpenLP](http://openlp.org/) - Free church presentation software, or lyrics projection software.
 * [Persepolis Download Manager](https://persepolisdm.github.io/) - Persepolis is a download manager & a GUI for Aria2. It's written in Python.
