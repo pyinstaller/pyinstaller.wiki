@@ -21,6 +21,7 @@ Let us know if PyInstaller works for your project.
 * [isk-daemon](https://github.com/ricardocabral/iskdaemon) - Open source database server capable of adding content-based (visual) image searching to any image related website or software.
 * [Infection Monkey](www.infectionmonkey.com) - Open source breach and attack simulation tool. Agent runs on Linux and Windows machines.
 * [Jpylyzer](https://github.com/openpreserve/jpylyzer) - JP2 (JPEG 2000 Part 1) validator and properties extractor.
+* [Kanmail](https://kanmail.io) - an email client that works like a kanban board
 * [Keep or Sweep](http://keeporsweep.net) - Randomly declutter your digital life!
 * [Kindle Comic Converter](https://kcc.iosphe.re/) - Comic and manga converter for e-book readers.
 * [Kivy](http://kivy.org) - Cross-platform Python Framework for NUI Development.
