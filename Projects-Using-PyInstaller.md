@@ -42,6 +42,7 @@ Let us know if PyInstaller works for your project.
 * [PyUpdater](https://github.com/JMSwag/PyUpdater) - Pyinstaller Auto Update Framework.
 * [SciHubEVA](https://github.com/leovan/SciHubEVA) - A Cross Platform Sci-Hub GUI Application.
 * [SOFA](http://www.sofastatistics.com/) - User-friendly, open-source statistics, analysis, and reporting package.
+* [SpotifyLyrics](https://github.com/SimonIT/spotifylyrics) - Fetches and displays lyrics to currently playing song in Spotify, Tidal and VLC
 * [Symphytum](https://github.com/giowck/symphytum) - Easy-to-use personal database software.
 * [Volatility Framework](https://code.google.com/p/volatility/) - An advanced memory forensics framework.
 * [Watchmaker](https://github.com/plus3it/watchmaker) - Utility to help bring systems into compliance with DISA STIGs.
