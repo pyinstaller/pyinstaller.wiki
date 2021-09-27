@@ -19,7 +19,7 @@ Let us know if PyInstaller works for your project.
 * [GSDView](https://github.com/avalentino/gsdview) - A viewer for geo-spatial data.
 * [Hitomi Downloader](https://github.com/KurtBestor/Hitomi-Downloader) - Desktop application to download images/videos/music/text from various sites.
 * [isk-daemon](https://github.com/ricardocabral/iskdaemon) - Open source database server capable of adding content-based (visual) image searching to any image related website or software.
-* [Infection Monkey](www.infectionmonkey.com) - Open source breach and attack simulation tool. Agent runs on Linux and Windows machines.
+* [Infection Monkey](https://www.infectionmonkey.com) - Open source breach and attack simulation tool. Agent runs on Linux and Windows machines.
 * [Jpylyzer](https://github.com/openpreserve/jpylyzer) - JP2 (JPEG 2000 Part 1) validator and properties extractor.
 * [Kanmail](https://kanmail.io) - an email client that works like a kanban board
 * [Keep or Sweep](http://keeporsweep.net) - Randomly declutter your digital life!
@@ -29,6 +29,7 @@ Let us know if PyInstaller works for your project.
 * [MCEdit](http://www.mcedit.net/) - Open source world editor for the popular game Minecraft.
 * [monitowl-agent](https://github.com/whitehats/monitowl-agent) - [MonitOwl.com](http://monitowl.com) Agent software.
 * [mitmproxy](https://github.com/mitmproxy/mitmproxy) - An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.
+* [MusicBrainz Picard](https://picard.musicbrainz.org/) - A cross platform media file tagger using the MusicBrainz crowdsourced database to tag e.g. music files.
 * [Nuxeo Drive](https://github.com/nuxeo/nuxeo-drive) - Cross-platform desktop synchronization client for Nuxeo (PyQt/QML).
 * [OpenLP](http://openlp.org/) - Free church presentation software, or lyrics projection software.
 * [Persepolis Download Manager](https://persepolisdm.github.io/) - Persepolis is a download manager & a GUI for Aria2. It's written in Python.
