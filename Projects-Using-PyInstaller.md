@@ -26,6 +26,7 @@ Let us know if PyInstaller works for your project.
 * [Kindle Comic Converter](https://kcc.iosphe.re/) - Comic and manga converter for e-book readers.
 * [Kivy](http://kivy.org) - Cross-platform Python Framework for NUI Development.
 * [Legendary](https://github.com/derrod/legendary) - A free and open-source replacement for the Epic Games Launcher.
+* [Macast](https://github.com/xfangfang/Macast) - A cross-platform application which using mpv as DLNA Media Renderer.
 * [MCEdit](http://www.mcedit.net/) - Open source world editor for the popular game Minecraft.
 * [monitowl-agent](https://github.com/whitehats/monitowl-agent) - [MonitOwl.com](http://monitowl.com) Agent software.
 * [mitmproxy](https://github.com/mitmproxy/mitmproxy) - An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.
