@@ -27,6 +27,3 @@ import os
 if getattr(sys, 'frozen', False):
     os.environ['SSL_CERT_FILE'] = os.path.join(sys._MEIPASS, 'lib', 'cert.pem')
 ```
-
-### `SSL_CERT_FILE` will be changed if Certificate not found when using `certifi`
-Since PyInstaller 3.5, there is a runtime hook for `certifi`. If you are using `certifi` in your codebase, `SSL_CERT_FILE` will be updated if cafile could not find by `ssl`. Please check https://github.com/pyinstaller/pyinstaller/pull/3952. If this behavior conflicts with your code, you should reset `SSL_CERT_FILE` in program start.
