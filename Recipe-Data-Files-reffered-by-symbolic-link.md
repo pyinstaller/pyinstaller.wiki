@@ -1,5 +1,5 @@
 In case your data files are referred to by symbolic link (a common practice to enable build-time customizations), the directory which is the target of the symbolic link has to be explicitly collected.  
-let's say that you have a web app that has a static directory with some files and a child directory resources that contains other files which are referred to by a symbolic link:
+let's say that you have a web app that has a `static` directory with some files and a child directory `resources` that contains other files which are referred to by a symbolic link:
 
 ```
 static
@@ -11,7 +11,7 @@ static
 		 └── ...
 ```
 
-a regular directive in the spec file which collects the parent (static):
+a regular directive in the `spec file` which collects the parent (`static`):
 
 ```python
 # spec file snippet
@@ -25,7 +25,7 @@ datas=[('app/templates', 'templates'),
 )
 ```
 
-won't collect the build time resources directory.
+won't collect the build time `resources` directory.
 the solution is to explicitly collect this directory as well
 
 ```python
