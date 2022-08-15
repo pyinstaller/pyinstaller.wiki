@@ -1,4 +1,4 @@
-In case your data files are referred to by symbolic link (a common practice to enable build-time customizations), the parent directory which has to be explicitly collected.  
+In case your data files are referred to by symbolic link (a common practice to enable build-time customizations), the directory which is the target of the symbolic link has to be explicitly collected.  
 let's say that you have a web app that has a static directory with some files and a child directory resources that contains other files which are referred to by a symbolic link:
 
 ```
