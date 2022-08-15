@@ -22,5 +22,6 @@ means.
 * [[Recipe remove tkinter tcl]]
 * [[Recipe pytz zip file]]
 * [[Recipe OSX set default language and encoding]]
+* [[Recipe Data Files reffered by symbolic link]]
 
 To create a new recipe, create a [new wiki page](_new) with title like `Recipe XYZ` and add a link to the new recipe to this page.
