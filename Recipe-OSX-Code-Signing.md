@@ -1,3 +1,8 @@
+> $$\color{red}{\text{Note from maintainer}}$$
+>
+> This guide appears to be long out of date. Self signed certificates are no longer allowed.
+> Users tell me good things about [this recipe](https://gist.github.com/txoof/0636835d3cc65245c6288b2374799c43) instead.
+
 App bundles created by PyInstaller can be code signed on OS X.
 ## Create self-signed certificate for codesign
 1. Use Apple Keychain utility: Open Applications > Utilities > Keychain Access.
