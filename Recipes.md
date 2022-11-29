@@ -13,6 +13,7 @@ means.
 * [[Recipe Gtk Application]]
 * [[Recipe Multiprocessing]]
 * [[Recipe OpenSSL Certificate]]
+* [Recipe Deploying to macOS App Store](https://github.com/nyavramov/python_app_mac_app_store)
 * [[Recipe OSX Code Signing]]
 * [[Recipe PyQt4 API Version]]
 * [[Recipe Setuptools Entry Point]]
