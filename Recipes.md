@@ -18,6 +18,7 @@ means.
 * [[Recipe PyQt4 API Version]]
 * [[Recipe Setuptools Entry Point]]
 * [[Recipe Subprocess]]
+* [[Recipe to make with skimage lazy loading]]
 * [[Recipe Win Code Signing]]
 * [[Recipe Win Load External DLL]]
 * [[Recipe remove tkinter tcl]]
