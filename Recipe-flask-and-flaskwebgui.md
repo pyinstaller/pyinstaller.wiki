@@ -28,7 +28,7 @@ In the following a flaskwebgui app.py example is shown. The pure flask version (
 ```
 import os
 from flask import Flask, escape, render_template, request, session
-# import webbrowser
+# use flask app as desktop app automatically starting browser
 from flaskwebgui import FlaskUI
 ...
 app = Flask(__name__)
