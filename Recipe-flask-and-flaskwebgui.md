@@ -44,6 +44,6 @@ os.chdir(app.root_path)
 # webbrowser.open('http://localhost:8080')
 # app.run(host='0.0.0.0', port=8080)
   
-# flaskwebgui version (desktop app for flask including browser)
+# flaskwebgui version (desktop app for flask including browser start)
 FlaskUI(app=app, server="flask", port=8080).run()
 ```
