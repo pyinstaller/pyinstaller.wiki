@@ -18,7 +18,7 @@ _@linux/mac users: This works well with windows (please add linux and mac specif
 
 # Make current path usable within packaged flask app
 In order to use the directories “static” and “templates” (subdirectories of app.py directory) as flask is expecting it, change the current directory to package root directory.
-`os.chdir(app.root_path)`
+```os.chdir(app.root_path)```
 
 # Example flask/flaskwebgui app
 
@@ -43,6 +43,6 @@ os.chdir(app.root_path)
 # webbrowser.open('http://localhost:8080')
 # app.run(host='0.0.0.0', port=8080)
   
-# flaskwebgui version (flaskwebgui version)
+# flaskwebgui version (desktop app for flask including browser)
 FlaskUI(app=app, server="flask", port=8080).run()
 ```
