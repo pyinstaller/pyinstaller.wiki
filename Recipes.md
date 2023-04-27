@@ -26,5 +26,6 @@ means.
 * [[Recipe OSX set default language and encoding]]
 * [[Recipe Data Files reffered by symbolic link]]
 * [[Recipe ERROR NoneType has no attribute]]
+* [[Recipe flask and flaskwebgui]]
 
 To create a new recipe, create a [new wiki page](_new) with title like `Recipe XYZ` and add a link to the new recipe to this page.
