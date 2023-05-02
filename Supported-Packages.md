@@ -18,6 +18,7 @@ This list is largely incomplete. You are encouraged to try anyway. If you find a
 <tr><td>Django</td><td>OK</td><td>see [[Recipe Executable From Django]]</td></tr>
 <tr><td>docutils</td><td>OK</td><td></td></tr>
 <tr><td>ElementTree</td><td>OK</td><td></td></tr>
+<tr><td>flask incl. flaskwebgui</td><td>OK</td><td>see [[Recipe-flask-and-flaskwebgui]]</td></tr>
 <tr><td>Filelike</td><td>OK</td><td></td></tr>
 <tr><td>gadfly</td><td>OK</td><td></td></tr>
 <tr><td>Greenlet</td><td>OK</td><td></td></tr>
