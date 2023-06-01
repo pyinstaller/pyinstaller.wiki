@@ -5,7 +5,7 @@ it is **critical** to understand this:
     * using `hiddenimport` in the `.spec`-file.
     * collecting files or modules within the `.spec`-file
     * implementing a new hook (or fixing an existing one)
-    * ensure you have all required *shared libraries* on the local system.  This is especially important if the local system is something like a Docker image running in a CI setup.  Note that [`pip` does not install all such dependencies, for example for PyQt.](https://github.com/pyinstaller/pyinstaller/issues/4970#issuecomment-670845012) -------- How do we do this?
+    * ensure you have all required *shared libraries* on the local system.  This is especially important if the local system is something like a Docker image running in a CI setup.  Note that [`pip` does not install all such dependencies, for example for PyQt.](https://github.com/pyinstaller/pyinstaller/issues/4970#issuecomment-670845012)
     * fixing a bug in PyInstaller.<br/><br/>
 
     To check if all your files are frozen, use `utils/archive_viewer.py`. See
